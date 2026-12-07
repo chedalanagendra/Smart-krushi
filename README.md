@@ -28,6 +28,17 @@ A responsive, front-end smart farming dashboard built with plain HTML, CSS and J
 - `index.html` — page structure
 - `style.css` — dashboard styling and responsive layout
 - `script.js` — interactions, translations and calculations
+- `voice-agent.css` — scoped floating voice widget and transcript drawer styles
+- `voice-agent.js` — bilingual (English & Telugu) speech recognition, text-to-speech, and grounded chat client
+- `api/voice-agent.js` — serverless `POST /api/voice-agent` handler with server-side `GEMINI_API_KEY` / `OPENAI_API_KEY` support and grounded fallback
+- `api/tts.js` — serverless `POST /api/tts` audio synthesis endpoint (supports `GOOGLE_TTS_API_KEY`, `OPENAI_API_KEY`, or zero-key server audio fallback)
+- `server.js` — optional local Node server serving static files, `/api/voice-agent`, and `/api/tts`
+
+## Bilingual Voice Agent Setup
+- The floating microphone widget in the bottom-right corner supports **Auto**, **English (`en-IN`)**, and **Telugu (`te-IN`)** modes, plus a typed fallback inside the transcript drawer.
+- **Telugu voice in desktop Chrome/Firefox**: Windows desktop Chrome does not ship a Telugu (`te-IN`) system voice by default. To hear real spoken Telugu audio in any browser, run `node server.js` inside the `Smart-krushi` folder and open `http://127.0.0.1:3000` (or open in Microsoft Edge, which includes a built-in Telugu voice).
+- When deployed on a serverless host (e.g., Vercel), set `GEMINI_API_KEY`, `OPENAI_API_KEY`, or `GOOGLE_TTS_API_KEY` as **server environment variables**—never in client-side JavaScript.
+- To add more personal bio details about yourself for visitors to ask about, update `SITE_KNOWLEDGE.owner` in `api/voice-agent.js` and `voice-agent.js`.
 
 ## Important limitations and safety notes
 - This is a front-end learning/demo project. It does not have a real backend or secure authentication.

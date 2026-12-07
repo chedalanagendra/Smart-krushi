@@ -1440,7 +1440,8 @@ body {
   color: var(--muted);
 }
 
-.analyzer-controls select {
+.analyzer-controls select,
+.analyzer-controls input {
   width: 100%;
   border: 1px solid var(--line-strong);
   background: #ffffff;
@@ -1453,9 +1454,69 @@ body {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.analyzer-controls select:focus {
+.analyzer-controls select:focus,
+.analyzer-controls input:focus {
   border-color: var(--green-mid);
   box-shadow: 0 0 0 3px rgba(31, 94, 64, 0.12);
+}
+
+.pesticide-panel {
+  margin-bottom: 20px;
+}
+
+.pesticide-band-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid transparent;
+}
+
+.pesticide-band-pill.is-green {
+  background: #e6f5ea;
+  color: #166534;
+  border-color: #b7e4c7;
+}
+
+.pesticide-band-pill.is-blue {
+  background: #e8f1fd;
+  color: #1d4ed8;
+  border-color: #bfd7fb;
+}
+
+.pesticide-band-pill.is-yellow {
+  background: #fff4dd;
+  color: #8f5c09;
+  border-color: #f0d394;
+}
+
+.pesticide-band-pill.is-red {
+  background: #fdeceb;
+  color: #9b2c25;
+  border-color: #f4bdb8;
+}
+
+.pesticide-ocr-details {
+  grid-column: 1 / -1;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface-warm);
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.pesticide-ocr-details summary {
+  color: var(--green);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pesticide-ocr-details p {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+  color: var(--muted);
 }
 
 .analyzer-submit-btn {

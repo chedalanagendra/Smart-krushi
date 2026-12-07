@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@500;600;700;800&family=Noto+Serif+Telugu:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="voice-agent.css" />
 </head>
 <body>
   <div class="site-shell">
@@ -67,6 +68,7 @@
         <a class="nav-link" href="#season-planner"><span>✦</span><span data-i18n="aiPlannerNav">AI Season Planner</span></a>
         <a class="nav-link" href="#profit"><span>₹</span><span data-i18n="profit">Profit calculator</span></a>
         <a class="nav-link" href="#pests"><span>⌁</span><span data-i18n="pests">Pest guide</span></a>
+        <a class="nav-link" href="#pesticide-analyzer"><span>🧪</span><span data-i18n="pesticideNav">AI Medicine Analyzer</span></a>
         <a class="nav-link" href="#schemes"><span>♙</span><span data-i18n="schemes">Govt. schemes</span></a>
       </nav>
       <div class="sidebar-bottom">
@@ -405,59 +407,22 @@
         <div class="machinery-notice" role="note" data-i18n="machineryNotice">Before hiring or buying, compare total cost, field size, crop suitability, fuel or power needs, safety features, spare parts, and local servicing. Check current assistance with your state agriculture department.</div>
       </section>
 
-      <!-- Section 2: Soil Health & Profit Calculator -->
+      <!-- Section 2: Soil Health Portal & Profit Calculator -->
       <section class="content-grid">
         <div class="panel" id="soil">
           <div class="panel-heading">
             <div>
               <p class="eyebrow" data-i18n="soilInsights">SOIL INSIGHTS · SHC GUIDE</p>
-              <h2 data-i18n="soilHealthCalculator">Soil health calculator</h2>
+              <h2 data-i18n="soilHealthCalculator">Official Soil Health Portal</h2>
             </div>
             <span class="panel-emoji">🪴</span>
           </div>
-          <p class="muted small" data-i18n="soilIntro">Enter values from your Soil Health Card report to check parameter status and indicative fertilizer guidance.</p>
-          <form id="soilForm" class="form-grid">
-            <label>
-              <span data-i18n="selectCrop">Crop</span>
-              <select id="soilCrop">
-                <option value="rice" data-i18n="cropRice">Rice (Paddy)</option>
-                <option value="wheat" data-i18n="cropWheat">Wheat</option>
-                <option value="maize" data-i18n="cropMaize">Maize</option>
-                <option value="cotton" data-i18n="cropCotton">Cotton</option>
-                <option value="groundnut" data-i18n="cropGroundnut">Groundnut</option>
-                <option value="vegetables" data-i18n="cropVeg">Vegetables / Chilli</option>
-                <option value="pulses" data-i18n="cropPulses">Pulses</option>
-              </select>
-            </label>
-            <label><span data-i18n="landArea">Land area (acres)</span><input type="number" id="soilArea" min="0.1" step="0.1" value="1" required></label>
-            <label><span data-i18n="soilPhLabel">pH (0–14)</span><input type="number" id="soilPh" min="0" max="14" step="0.1" value="6.8" required></label>
-            <label><span data-i18n="soilEcLabel">EC (dS/m)</span><input type="number" id="soilEc" min="0" step="0.01" value="0.45" required></label>
-            <label><span data-i18n="soilOcLabel">Organic Carbon (%)</span><input type="number" id="soilOc" min="0" max="10" step="0.01" value="0.55" required></label>
-            <label><span data-i18n="soilNLabel">Nitrogen (kg/ha)</span><input type="number" id="soilN" min="0" step="1" value="280" required></label>
-            <label><span data-i18n="soilPLabel">Phosphorus (kg/ha)</span><input type="number" id="soilP" min="0" step="1" value="22" required></label>
-            <label><span data-i18n="soilKLabel">Potassium (kg/ha)</span><input type="number" id="soilK" min="0" step="1" value="180" required></label>
-            <details class="soil-micro-details span-two">
-              <summary data-i18n="soilMicroToggle">Optional: Secondary & Micro-nutrients (S, Zn, Fe, Cu, Mn, B)</summary>
-              <div class="form-grid compact-grid soil-micro-grid">
-                <label><span>Sulphur (S, ppm)</span><input type="number" id="soilS" min="0" step="0.1" value="14"></label>
-                <label><span>Zinc (Zn, ppm)</span><input type="number" id="soilZn" min="0" step="0.01" value="0.80"></label>
-                <label><span>Iron (Fe, ppm)</span><input type="number" id="soilFe" min="0" step="0.1" value="6.5"></label>
-                <label><span>Copper (Cu, ppm)</span><input type="number" id="soilCu" min="0" step="0.01" value="0.50"></label>
-                <label><span>Manganese (Mn, ppm)</span><input type="number" id="soilMn" min="0" step="0.1" value="3.5"></label>
-                <label><span>Boron (B, ppm)</span><input type="number" id="soilB" min="0" step="0.01" value="0.60"></label>
-              </div>
-            </details>
-            <button class="primary-button full span-two" type="submit" data-i18n="analyzeSoil">Calculate soil health & fertilizer</button>
-          </form>
-          <div id="soilResult" class="result-box soil-result-box" aria-live="polite">
-            <span class="result-icon">◉</span>
-            <span data-i18n="soilHint">Your soil summary will appear here.</span>
-          </div>
+          <p class="muted small" data-i18n="soilIntro">Visit the official Soil Health Portal to access Soil Health Card services and soil testing information.</p>
           <div class="soil-portal-bar">
-            <span class="muted small" data-i18n="soilPortalNote">Need an official Soil Health Card or STCR calculation?</span>
-            <a class="soil-portal-link" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener" data-i18n="openShcPortal">Official Soil Health Portal ↗</a>
+            <span class="muted small" data-i18n="soilPortalNote">Official Government of India Soil Health Card services</span>
+            <a class="soil-portal-link" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener" data-i18n="openShcPortal">Open Official Soil Health Portal</a>
+            <a class="soil-portal-link" href="https://www.google.com/maps/search/soil+testing+lab+near+me/" target="_blank" rel="noopener" data-i18n="findNearbySoilLabs">Find nearby soil testing centres</a>
           </div>
-          <p class="footnote" data-i18n="soilDisclaimer">Indicative educational ranges modeled on Soil Health Card parameters. Nutrient categories vary by soil, crop, and lab method—follow your official Soil Health Card or KVK recommendation.</p>
         </div>
 
         <div class="panel" id="profit">
@@ -626,6 +591,49 @@
         </div>
       </section>
 
+      <!-- AI Medicine Analyzer -->
+      <section class="panel pesticide-panel" id="pesticide-analyzer">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow" data-i18n="pesticideEyebrow">AI CROP CARE · MEDICINE &amp; SAFETY</p>
+            <h2 data-i18n="pesticideTitle">AI Medicine Analyzer</h2>
+          </div>
+          <span class="panel-emoji">🧪</span>
+        </div>
+        <p class="muted small" data-i18n="pesticideIntro">Enter the active ingredient printed on a bottle, or attach a label photo. Learn what the product is generally used for and what to verify on its label before use.</p>
+
+        <form id="pesticideAnalyzerForm" class="analyzer-controls pesticide-controls">
+          <label>
+            <span data-i18n="pesticideQueryLabel">Medicine name / active ingredient</span>
+            <input id="pesticideQuery" type="text" placeholder="e.g. Mancozeb, Imidacloprid, Trichoderma" data-i18n-placeholder="pesticideQueryPh" autocomplete="off" required>
+          </label>
+          <button class="primary-button analyzer-submit-btn" id="analyzePesticideBtn" type="submit" data-i18n="analyzePesticideBtn">Identify this medicine</button>
+        </form>
+        <button class="text-button medicine-demo-button" id="medicineDemoButton" type="button">Try demo analysis · Mancozeb sample</button>
+
+        <div class="plant-image-actions">
+          <label class="plant-image-button" for="pesticideCameraInput" data-i18n="takeLabelPhoto">📷 Scan bottle / label</label>
+          <label class="plant-image-button secondary" for="pesticideGalleryInput" data-i18n="uploadLabelPhoto">🖼 Upload label photo</label>
+          <input id="pesticideCameraInput" class="visually-hidden" type="file" accept="image/*" capture="environment" aria-label="Take a photo of the pesticide or medicine bottle label">
+          <input id="pesticideGalleryInput" class="visually-hidden" type="file" accept="image/*" aria-label="Upload a pesticide or medicine label photo">
+        </div>
+
+        <div class="plant-image-preview" id="pesticideImagePreview" hidden>
+          <img id="pesticideImage" alt="Selected pesticide or medicine label photo">
+          <div class="plant-preview-meta">
+            <strong id="pesticidePhotoName" data-i18n="selectedLabelPhoto">Selected medicine label photo</strong>
+            <small id="pesticidePhotoHint" data-i18n="labelPhotoHint">Reading bottle label…</small>
+            <button class="text-button" id="removePesticideImage" type="button" data-i18n="removePhotoLabel">Remove photo</button>
+          </div>
+        </div>
+
+        <div class="result-box pest-result" id="pesticideResult" aria-live="polite">
+          <span class="result-icon">🧪</span>
+          <span data-i18n="pesticideHint">Enter a medicine name or active ingredient to learn its general use and label safety checks.</span>
+        </div>
+        <p class="footnote" data-i18n="pesticideDisclaimer">General reference only, not a diagnosis or product recommendation. Use a product only if its label lists your crop and target; follow the label dose, safety directions, and harvest waiting period, and ask your local KVK if unsure.</p>
+      </section>
+
       <!-- Section 4: Featured Government Schemes Band -->
       <section class="panel schemes-panel" id="schemes">
         <div class="panel-heading">
@@ -761,6 +769,97 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Bilingual Voice Agent Widget (English & Telugu) -->
+  <aside class="va-widget" id="voiceAgentWidget" aria-label="Bilingual voice assistant">
+    <section class="va-drawer" id="vaDrawer" role="dialog" aria-label="Voice assistant transcript and chat" hidden>
+      <header class="va-header">
+        <div class="va-header-top">
+          <div class="va-title-wrap">
+            <div class="va-avatar" aria-hidden="true">🎙️</div>
+            <div>
+              <h3 id="vaTitle">RythuMitra Voice Guide</h3>
+              <span class="va-state-label" id="vaHeaderState">Ready · Ask in English or Telugu</span>
+            </div>
+          </div>
+          <div class="va-header-controls">
+            <button type="button" class="va-icon-btn" id="vaMuteBtn" aria-label="Mute spoken replies" aria-pressed="false" title="Mute / Unmute voice">🔊</button>
+            <button type="button" class="va-icon-btn" id="vaClearBtn" aria-label="Clear transcript" title="Clear transcript">↺</button>
+            <button type="button" class="va-icon-btn" id="vaCloseBtn" aria-label="Close voice panel" title="Close">×</button>
+          </div>
+        </div>
+        <div class="va-header-bar">
+          <div class="va-lang-group" role="radiogroup" aria-label="Voice assistant language">
+            <button type="button" class="va-lang-btn active" data-va-lang="auto" role="radio" aria-checked="true">Auto</button>
+            <button type="button" class="va-lang-btn" data-va-lang="en" role="radio" aria-checked="false">EN</button>
+            <button type="button" class="va-lang-btn" data-va-lang="te" role="radio" aria-checked="false">TE</button>
+          </div>
+          <button type="button" class="va-stop-inline" id="vaStopInlineBtn" hidden>■ Stop</button>
+        </div>
+      </header>
+
+      <div class="va-banner" id="vaBanner" role="status" aria-live="polite" hidden></div>
+
+      <div class="va-messages" id="vaMessages" aria-live="polite">
+        <div class="va-welcome" id="vaWelcome">
+          <p id="vaWelcomeText">Ask me about this website, its farming tools, or its creator in English or Telugu. Speak with the microphone or type below.</p>
+          <div class="va-chips" id="vaQuickChips">
+            <button type="button" class="va-chip" data-va-prompt="What does this website do?">What does this website do?</button>
+            <button type="button" class="va-chip" data-va-prompt="ఈ వెబ్‌సైట్ ఏమి చేస్తుంది?">ఈ వెబ్‌సైట్ ఏమి చేస్తుంది?</button>
+            <button type="button" class="va-chip" data-va-prompt="Who built this website?">Who built this website?</button>
+            <button type="button" class="va-chip" data-va-prompt="నేల ఆరోగ్యం మరియు ధరలు ఎలా చూడాలి?">నేల ఆరోగ్యం, ధరలు ఎలా చూడాలి?</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="va-interim" id="vaInterim" hidden></div>
+
+      <form class="va-composer" id="vaComposer">
+        <input class="va-input" id="vaTextInput" type="text" maxlength="500" placeholder="Ask in English or Telugu…" aria-label="Type your question in English or Telugu" autocomplete="off" />
+        <button type="button" class="va-inline-mic" id="vaInlineMicBtn" aria-label="Start voice input" title="Speak">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="2" width="6" height="11" rx="3"></rect>
+            <path d="M5 10a7 7 0 0 0 14 0"></path>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+          </svg>
+        </button>
+        <button type="submit" class="va-send-btn" id="vaSendBtn" aria-label="Send message" title="Send">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <div class="va-dock">
+      <div class="va-status-pill" id="vaStatusPill" data-state="idle" hidden>
+        <span class="va-status-dot" aria-hidden="true"></span>
+        <span id="vaStatusText">Ready</span>
+      </div>
+      <button type="button" class="va-dock-btn va-stop-fab" id="vaStopFabBtn" aria-label="Stop listening or speaking" title="Stop" hidden>
+        <span aria-hidden="true">■</span>
+        <span id="vaStopFabLabel">Stop</span>
+      </button>
+      <button type="button" class="va-dock-btn" id="vaDockMuteBtn" aria-label="Mute spoken replies" aria-pressed="false" title="Mute / Unmute">🔊</button>
+      <button type="button" class="va-dock-btn" id="vaToggleDrawerBtn" aria-expanded="false" aria-controls="vaDrawer" aria-label="Open voice transcript panel" title="Open transcript & chat">💬</button>
+      <button type="button" class="va-mic-fab" id="vaMicFab" data-state="idle" aria-label="Start voice assistant" title="Tap to speak">
+        <svg class="va-mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="2" width="6" height="11" rx="3"></rect>
+          <path d="M5 10a7 7 0 0 0 14 0"></path>
+          <line x1="12" y1="17" x2="12" y2="21"></line>
+          <line x1="8" y1="21" x2="16" y2="21"></line>
+        </svg>
+        <div class="va-think-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="va-wave-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      </button>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
   <script src="script.js"></script>
+  <script src="voice-agent.js"></script>
 </body>
 </html>
+

@@ -2,15 +2,15 @@ const $ = (id) => document.getElementById(id);
 const translations = {
   en: {
     workspace:"WORKSPACE",overview:"Overview",weather:"Weather",marketPrices:"Current market prices",crop:"Crop advisor",soil:"Soil health",aiPlannerNav:"AI Season Planner",profit:"Profit calculator",pests:"AI Pest Analyzer",schemes:"Govt. schemes",
-    grow:"Grow with confidence",growText:"Small steps today can build a healthier harvest tomorrow.",farmWorkspace:"YOUR FARM WORKSPACE",goodDay:"Good day, farmer",welcomeText:"Make informed decisions with simple tools for your farm.",seasonReady:"A BETTER WAY TO FARM",heroTitle:"Plan well. Grow more.<br>Harvest with confidence.",heroText:"Bring weather, crop planning and farm calculations together in one place.",exploreTools:"Explore farm tools",weatherStatus:"Weather status",cropPlanning:"Crop planning",planAhead:"Plan ahead",cropPlanningSub:"Find crops for your conditions",soilCheck:"Soil check",testYourSoil:"Test your soil",soilSub:"Understand pH and nutrients",farmEconomics:"Farm economics",knowYourNumbers:"Know your numbers",profitSub:"Estimate cost and returns",quickAccess:"QUICK ACCESS",farmTools:"Your farm tools",toolsNote:"Practical tools, all in one place",weatherForecast:"Weather forecast",weatherCardText:"Check local conditions",cropAdvisor:"Crop advisor",cropCardText:"Explore suitable crops",soilCalculator:"Soil health check",soilCardText:"Review soil readings",profitEstimator:"Profit estimator",profitCardText:"Estimate your farm returns",localConditions:"LOCAL CONDITIONS",weatherDashboard:"Weather dashboard",liveData:"LIVE DATA",getWeather:"Get weather",humidity:"Humidity",wind:"Wind",rain:"Rain",weatherNote:"Forecasts are guidance only. Check local advisories before farm operations.",planningAssistant:"PLANNING ASSISTANT",cropRecommendation:"Crop recommendation",cropIntro:"Choose your conditions to see crops that may be worth exploring.",soilType:"Soil type",waterAvailability:"Water availability",season:"Season",findCrops:"Find crop ideas",cropResultHint:"Your crop ideas will appear here.",cropDisclaimer:"Indicative ideas only. Confirm local suitability, seed variety and sowing window with a KVK or agriculture officer.",soilInsights:"SOIL INSIGHTS · SHC GUIDE",soilHealthCalculator:"Soil health calculator",soilIntro:"Enter values from your Soil Health Card report to check parameter status and indicative fertilizer guidance.",soilEcLabel:"EC (dS/m)",soilOcLabel:"Organic Carbon (%)",soilMicroToggle:"Optional: Secondary & Micro-nutrients (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"Calculate soil health & fertilizer",soilHint:"Your soil summary will appear here.",soilPortalNote:"Need an official Soil Health Card or STCR calculation?",openShcPortal:"Official Soil Health Portal ↗",soilDisclaimer:"Indicative educational ranges modeled on Soil Health Card parameters. Nutrient categories vary by soil, crop, and lab method—follow your official Soil Health Card or KVK recommendation.",farmEconomicsLabel:"FARM ECONOMICS",profitCalculator:"Profit calculator",profitIntro:"Estimate a crop's income after your listed expenses.",landArea:"Land area (acres)",yieldPerAcre:"Yield per acre (kg)",pricePerKg:"Selling price (₹/kg)",totalCosts:"Total costs (₹)",calculateProfit:"Calculate estimate",estimatedRevenue:"Estimated revenue",estimatedProfit:"Estimated net result",profitDisclaimer:"An estimate, not a price guarantee. Excludes costs you have not entered and market fluctuations.",seasonPlanner:"AI SEASON PLANNER",aiSeasonPlanner:"AI Farming Season Planner",aiPlannerIntro:"AI guide on what to do in farming across the full crop cycle, plus daily advice in Telugu.",selectCrop:"Crop",generatePlan:"Get AI Plan",aiPlannerDisclaimer:"AI guidance provides general seasonal schedules. Adjust sowing, fertilizer and irrigation with your local KVK or agriculture officer.",plantProtection:"AI PLANT PROTECTION · DIAGNOSTICS",pestGuide:"AI Pest & Disease Analyzer",pestIntro:"Upload a leaf photo for visual scan or select your crop and observed symptom for instant AI-guided pest & disease diagnosis.",observedSymptom:"Observed symptom",analyzeSymptomsBtn:"Analyze Crop & Symptoms",takePhotoLabel:"📷 Take leaf photo",uploadGalleryLabel:"🖼 Upload from gallery",removePhotoLabel:"Remove photo",viewGuidance:"View guidance",pestHint:"Upload a leaf photo or choose a symptom above to run the AI Pest & Disease Analyzer.",pestDisclaimer:"AI analyzer results are indicative guidance, not confirmed lab diagnoses. Verify with a local KVK or agriculture officer before applying treatments.",supportForFarmers:"SUPPORT FOR FARMERS",governmentSchemes:"Government schemes & resources",schemeKisan:"Official information and beneficiary services for eligible farmer families.",schemeInsurance:"Crop insurance information, notifications and farmer services.",schemeSoil:"Learn about soil testing and soil health card services.",schemeDisclaimer:"Eligibility, benefits and application windows can change. Verify details on the official portal or with your agriculture department.",footerText:"Built to make farm information easier to explore.",backTop:"Back to top ↑",farmerAccount:"FARMER ACCOUNT",farmerAccountTitle:"Farmer account",accountSignInHint:"Sign in to save your profile",marketIntro:"Compare reported mandi wholesale prices by state and crop. Prices are daily reports in rupees per quintal, so check the report date before making a sale decision.",marketEmptyHint:"Choose a state and commodity to load prices.",symOptAuto:"Auto-detect from photo / General check",symOptSpots:"Brown / black spots or lesions on leaves",symOptYellowing:"Yellowing between veins or pale leaves",symOptCurl:"Curled, puckered leaves or tiny insects",symOptHoles:"Chewed holes, ragged edges, or caterpillars",symOptPowdery:"White powdery coating or fuzzy mold",symOptWilt:"Sudden wilting, stem rot, or base browning",chipSpots:"🍂 Leaf spots",chipYellowing:"💛 Yellowing",chipCurl:"🌀 Leaf curl / aphids",chipHoles:"🐛 Caterpillars / holes",chipPowdery:"❄️ Powdery mildew",chipWilt:"🥀 Wilting / rot",selectedLeafPhoto:"Selected leaf photo",visualScanHint:"Visual foliage scan completed. You can refine crop or symptom above.",schemeKusum:"Information on solar pumps and solarisation support for agricultural power needs.",schemeEnam:"Explore the electronic national market platform for agricultural commodities and participating mandis.",schemeInfra:"Financing information for eligible post-harvest infrastructure and community farming asset projects.",schemeNatural:"Learn about government support and training resources for natural farming practices.",officialWebsite:"Official website ↗",brandTagline:"RYTHUMITRA · YOUR FARMING FRIEND",weatherPlaceholder:"Enter village or city (e.g. Visakhapatnam)",marketEyebrow:"AGMARKNET · రైతు మార్కెట్ సమాచారం",marketStateLabel:"State / రాష్ట్రం",marketCommodityLabel:"Commodity / పంట",marketSearchBtn:"Get prices / ధరలు చూడండి",thMarket:"Market / మార్కెట్",thDistrict:"District / జిల్లా",thVariety:"Variety / రకం",thMin:"Min / కనిష్ఠం",thModal:"Modal / మధ్యస్థం",thMax:"Max / గరిష్ఠం",thDate:"Date / తేదీ",marketSourceNote:"Source: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">Government of India Open Data (AGMARKNET)</a>, accessed through a public API mirror. Prices are mandi-reported daily wholesale rates, not guaranteed farm-gate offers.",cropRice:"Rice (Paddy)",cropWheat:"Wheat",cropMaize:"Maize",cropCotton:"Cotton",cropGroundnut:"Groundnut",cropVeg:"Vegetables / Chilli",cropPulses:"Pulses",soilPhLabel:"pH (0–14)",soilNLabel:"Nitrogen (kg/ha)",soilPLabel:"Phosphorus (kg/ha)",soilKLabel:"Potassium (kg/ha)",seasonKharif:"Kharif (Monsoon)",seasonRabi:"Rabi (Winter)",seasonZaid:"Zaid (Mar–Jun)",schemeTitleKisan:"PM-KISAN",schemeTitleFasal:"PM Fasal Bima Yojana",schemeTitleShc:"Soil Health Card",schemeTitleKusum:"PM-KUSUM",schemeTitleEnam:"e-NAM",schemeTitleInfra:"Agriculture Infrastructure Fund",schemeTitleNatural:"National Mission on Natural Farming",phName:"Your name",phMobile:"10-digit mobile number",phPassword:"At least 4 characters",welcomeBack:"Welcome back",authIntro:"Create a local demo profile or sign in on this device.",login:"Login",register:"Register",fullName:"Full name",mobileNumber:"Mobile number",password:"Password",logout:"Log out",authWarning:"Demo only: profile details are stored in this browser. Do not use a real password or sensitive personal information. This is not secure production authentication."
+    grow:"Grow with confidence",growText:"Small steps today can build a healthier harvest tomorrow.",farmWorkspace:"YOUR FARM WORKSPACE",goodDay:"Good day, farmer",welcomeText:"Make informed decisions with simple tools for your farm.",seasonReady:"A BETTER WAY TO FARM",heroTitle:"Plan well. Grow more.<br>Harvest with confidence.",heroText:"Bring weather, crop planning and farm calculations together in one place.",exploreTools:"Explore farm tools",weatherStatus:"Weather status",cropPlanning:"Crop planning",planAhead:"Plan ahead",cropPlanningSub:"Find crops for your conditions",soilCheck:"Soil check",testYourSoil:"Test your soil",soilSub:"Understand pH and nutrients",farmEconomics:"Farm economics",knowYourNumbers:"Know your numbers",profitSub:"Estimate cost and returns",quickAccess:"QUICK ACCESS",farmTools:"Your farm tools",toolsNote:"Practical tools, all in one place",weatherForecast:"Weather forecast",weatherCardText:"Check local conditions",cropAdvisor:"Crop advisor",cropCardText:"Explore suitable crops",soilCalculator:"Soil health check",soilCardText:"Review soil readings",profitEstimator:"Profit estimator",profitCardText:"Estimate your farm returns",localConditions:"LOCAL CONDITIONS",weatherDashboard:"Weather dashboard",liveData:"LIVE DATA",getWeather:"Get weather",humidity:"Humidity",wind:"Wind",rain:"Rain",weatherNote:"Forecasts are guidance only. Check local advisories before farm operations.",planningAssistant:"PLANNING ASSISTANT",cropRecommendation:"Crop recommendation",cropIntro:"Choose your conditions to see crops that may be worth exploring.",soilType:"Soil type",waterAvailability:"Water availability",season:"Season",findCrops:"Find crop ideas",cropResultHint:"Your crop ideas will appear here.",cropDisclaimer:"Indicative ideas only. Confirm local suitability, seed variety and sowing window with a KVK or agriculture officer.",soilInsights:"SOIL INSIGHTS · SHC GUIDE",soilHealthCalculator:"Official Soil Health Portal",soilIntro:"Visit the official Soil Health Portal to access Soil Health Card services and soil testing information.",soilEcLabel:"EC (dS/m)",soilOcLabel:"Organic Carbon (%)",soilMicroToggle:"Optional: Secondary & Micro-nutrients (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"Calculate soil health & fertilizer",soilHint:"Your soil summary will appear here.",soilPortalNote:"Official Government of India Soil Health Card services",openShcPortal:"Open Official Soil Health Portal",findNearbySoilLabs:"Find nearby soil testing centres",soilDisclaimer:"Indicative educational ranges modeled on Soil Health Card parameters. Nutrient categories vary by soil, crop, and lab method—follow your official Soil Health Card or KVK recommendation.",farmEconomicsLabel:"FARM ECONOMICS",profitCalculator:"Profit calculator",profitIntro:"Estimate a crop's income after your listed expenses.",landArea:"Land area (acres)",yieldPerAcre:"Yield per acre (kg)",pricePerKg:"Selling price (₹/kg)",totalCosts:"Total costs (₹)",calculateProfit:"Calculate estimate",estimatedRevenue:"Estimated revenue",estimatedProfit:"Estimated net result",profitDisclaimer:"An estimate, not a price guarantee. Excludes costs you have not entered and market fluctuations.",seasonPlanner:"AI SEASON PLANNER",aiSeasonPlanner:"AI Farming Season Planner",aiPlannerIntro:"AI guide on what to do in farming across the full crop cycle, plus daily advice in Telugu.",selectCrop:"Crop",generatePlan:"Get AI Plan",aiPlannerDisclaimer:"AI guidance provides general seasonal schedules. Adjust sowing, fertilizer and irrigation with your local KVK or agriculture officer.",plantProtection:"AI PLANT PROTECTION · DIAGNOSTICS",pestGuide:"AI Pest & Disease Analyzer",pestIntro:"Upload a leaf photo for visual scan or select your crop and observed symptom for instant AI-guided pest & disease diagnosis.",observedSymptom:"Observed symptom",analyzeSymptomsBtn:"Analyze Crop & Symptoms",takePhotoLabel:"📷 Take leaf photo",uploadGalleryLabel:"🖼 Upload from gallery",removePhotoLabel:"Remove photo",viewGuidance:"View guidance",pestHint:"Upload a leaf photo or choose a symptom above to run the AI Pest & Disease Analyzer.",pestDisclaimer:"AI analyzer results are indicative guidance, not confirmed lab diagnoses. Verify with a local KVK or agriculture officer before applying treatments.",supportForFarmers:"SUPPORT FOR FARMERS",governmentSchemes:"Government schemes & resources",schemeKisan:"Official information and beneficiary services for eligible farmer families.",schemeInsurance:"Crop insurance information, notifications and farmer services.",schemeSoil:"Learn about soil testing and soil health card services.",schemeDisclaimer:"Eligibility, benefits and application windows can change. Verify details on the official portal or with your agriculture department.",footerText:"Built to make farm information easier to explore.",backTop:"Back to top ↑",farmerAccount:"FARMER ACCOUNT",farmerAccountTitle:"Farmer account",accountSignInHint:"Sign in to save your profile",marketIntro:"Compare reported mandi wholesale prices by state and crop. Prices are daily reports in rupees per quintal, so check the report date before making a sale decision.",marketEmptyHint:"Choose a state and commodity to load prices.",symOptAuto:"Auto-detect from photo / General check",symOptSpots:"Brown / black spots or lesions on leaves",symOptYellowing:"Yellowing between veins or pale leaves",symOptCurl:"Curled, puckered leaves or tiny insects",symOptHoles:"Chewed holes, ragged edges, or caterpillars",symOptPowdery:"White powdery coating or fuzzy mold",symOptWilt:"Sudden wilting, stem rot, or base browning",chipSpots:"🍂 Leaf spots",chipYellowing:"💛 Yellowing",chipCurl:"🌀 Leaf curl / aphids",chipHoles:"🐛 Caterpillars / holes",chipPowdery:"❄️ Powdery mildew",chipWilt:"🥀 Wilting / rot",selectedLeafPhoto:"Selected leaf photo",visualScanHint:"Visual foliage scan completed. You can refine crop or symptom above.",schemeKusum:"Information on solar pumps and solarisation support for agricultural power needs.",schemeEnam:"Explore the electronic national market platform for agricultural commodities and participating mandis.",schemeInfra:"Financing information for eligible post-harvest infrastructure and community farming asset projects.",schemeNatural:"Learn about government support and training resources for natural farming practices.",officialWebsite:"Official website ↗",brandTagline:"RYTHUMITRA · YOUR FARMING FRIEND",weatherPlaceholder:"Enter village or city (e.g. Visakhapatnam)",marketEyebrow:"AGMARKNET · రైతు మార్కెట్ సమాచారం",marketStateLabel:"State / రాష్ట్రం",marketCommodityLabel:"Commodity / పంట",marketSearchBtn:"Get prices / ధరలు చూడండి",thMarket:"Market / మార్కెట్",thDistrict:"District / జిల్లా",thVariety:"Variety / రకం",thMin:"Min / కనిష్ఠం",thModal:"Modal / మధ్యస్థం",thMax:"Max / గరిష్ఠం",thDate:"Date / తేదీ",marketSourceNote:"Source: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">Government of India Open Data (AGMARKNET)</a>, accessed through a public API mirror. Prices are mandi-reported daily wholesale rates, not guaranteed farm-gate offers.",cropRice:"Rice (Paddy)",cropWheat:"Wheat",cropMaize:"Maize",cropCotton:"Cotton",cropGroundnut:"Groundnut",cropVeg:"Vegetables / Chilli",cropPulses:"Pulses",soilPhLabel:"pH (0–14)",soilNLabel:"Nitrogen (kg/ha)",soilPLabel:"Phosphorus (kg/ha)",soilKLabel:"Potassium (kg/ha)",seasonKharif:"Kharif (Monsoon)",seasonRabi:"Rabi (Winter)",seasonZaid:"Zaid (Mar–Jun)",schemeTitleKisan:"PM-KISAN",schemeTitleFasal:"PM Fasal Bima Yojana",schemeTitleShc:"Soil Health Card",schemeTitleKusum:"PM-KUSUM",schemeTitleEnam:"e-NAM",schemeTitleInfra:"Agriculture Infrastructure Fund",schemeTitleNatural:"National Mission on Natural Farming",phName:"Your name",phMobile:"10-digit mobile number",phPassword:"At least 4 characters",welcomeBack:"Welcome back",authIntro:"Create a local demo profile or sign in on this device.",login:"Login",register:"Register",fullName:"Full name",mobileNumber:"Mobile number",password:"Password",logout:"Log out",authWarning:"Demo only: profile details are stored in this browser. Do not use a real password or sensitive personal information. This is not secure production authentication."
   },
   te: {
     workspace:"పని ప్రదేశం",overview:"సారాంశం",weather:"వాతావరణం",marketPrices:"మార్కెట్ ధరలు",crop:"పంట సలహా",soil:"నేల ఆరోగ్యం",aiPlannerNav:"AI సీజన్ ప్లానర్",profit:"లాభాల లెక్క",pests:"AI చీడపీడల విశ్లేషణ",schemes:"ప్రభుత్వ పథకాలు",
-    grow:"ధైర్యంగా సాగు చేయండి",growText:"ఈరోజు చిన్న అడుగులు రేపటి మంచి పంటకు దారి తీస్తాయి.",farmWorkspace:"మీ వ్యవసాయ వేదిక",goodDay:"నమస్కారం రైతు గారూ",welcomeText:"మీ వ్యవసాయానికి సరళమైన సాధనాలతో సమాచార నిర్ణయాలు తీసుకోండి.",seasonReady:"వ్యవసాయానికి మెరుగైన మార్గం",heroTitle:"మంచి ప్రణాళిక. మెరుగైన దిగుబడి.<br>నమ్మకంగా పంట కోయండి.",heroText:"వాతావరణం, పంట ప్రణాళిక, వ్యవసాయ లెక్కలు ఒకే చోట.",exploreTools:"వ్యవసాయ సాధనాలు చూడండి",weatherStatus:"వాతావరణ స్థితి",cropPlanning:"పంట ప్రణాళిక",planAhead:"ముందుగా ప్రణాళిక",cropPlanningSub:"మీ పరిస్థితులకు తగిన పంటలు చూడండి",soilCheck:"నేల పరీక్ష",testYourSoil:"మీ నేలను పరీక్షించండి",soilSub:"pH మరియు పోషకాలను తెలుసుకోండి",farmEconomics:"వ్యవసాయ ఆర్థికం",knowYourNumbers:"మీ లెక్కలు తెలుసుకోండి",profitSub:"ఖర్చు, ఆదాయం అంచనా",quickAccess:"త్వరిత ప్రాప్తి",farmTools:"మీ వ్యవసాయ సాధనాలు",toolsNote:"అన్ని ఉపయోగకరమైన సాధనాలు ఒకేచోట",weatherForecast:"వాతావరణ సూచన",weatherCardText:"స్థానిక పరిస్థితులు చూడండి",cropAdvisor:"పంట సలహా",cropCardText:"తగిన పంటలను చూడండి",soilCalculator:"నేల ఆరోగ్య పరీక్ష",soilCardText:"నేల వివరాలు పరిశీలించండి",profitEstimator:"లాభాల అంచనా",profitCardText:"వ్యవసాయ ఆదాయం అంచనా",localConditions:"స్థానిక పరిస్థితులు",weatherDashboard:"వాతావరణ డాష్‌బోర్డ్",liveData:"ప్రత్యక్ష సమాచారం",getWeather:"వాతావరణం చూడండి",humidity:"తేమ",wind:"గాలి",rain:"వర్షం",weatherNote:"ఇవి సూచనలు మాత్రమే. వ్యవసాయ పనులకు ముందు స్థానిక సూచనలు పరిశీలించండి.",planningAssistant:"ప్రణాళిక సహాయకుడు",cropRecommendation:"పంట సిఫార్సు",cropIntro:"పంట ఆలోచనల కోసం మీ పరిస్థితులను ఎంచుకోండి.",soilType:"నేల రకం",waterAvailability:"నీటి లభ్యత",season:"సీజన్",findCrops:"పంటలు సూచించండి",cropResultHint:"మీ పంట సూచనలు ఇక్కడ కనిపిస్తాయి.",cropDisclaimer:"ఇవి ప్రాథమిక సూచనలు మాత్రమే. స్థానిక KVK లేదా వ్యవసాయ అధికారిని సంప్రదించండి.",soilInsights:"నేల వివరాలు · SHC గైడ్",soilHealthCalculator:"నేల ఆరోగ్య కాలిక్యులేటర్",soilIntro:"మీ సాయిల్ హెల్త్ కార్డ్ నివేదికలోని విలువలను నమోదు చేసి పోషక స్థితి, ఎరువుల అంచనా చూడండి.",soilEcLabel:"EC (dS/m)",soilOcLabel:"సేంద్రీయ కర్బనం (%)",soilMicroToggle:"ఐచ్ఛికం: ద్వితీయ, సూక్ష్మ పోషకాలు (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"నేల ఆరోగ్యం & ఎరువులు లెక్కించండి",soilHint:"నేల సారాంశం ఇక్కడ కనిపిస్తుంది.",soilPortalNote:"అధికారిక సాయిల్ హెల్త్ కార్డు లేదా STCR సిఫార్సు కావాలా?",openShcPortal:"అధికారిక SHC పోర్టల్ ↗",soilDisclaimer:"ఇవి సాయిల్ హెల్త్ కార్డు ప్రమాణాల ఆధారంగా సూచనాత్మక అంచనాలు మాత్రమే. అధికారిక నివేదిక లేదా KVK సలహాను అనుసరించండి.",farmEconomicsLabel:"వ్యవసాయ ఆర్థికం",profitCalculator:"లాభాల కాలిక్యులేటర్",profitIntro:"ఖర్చుల తర్వాత పంట ఆదాయాన్ని అంచనా వేయండి.",landArea:"భూమి విస్తీర్ణం (ఎకరాలు)",yieldPerAcre:"ఎకరాకు దిగుబడి (కిలోలు)",pricePerKg:"అమ్మకపు ధర (₹/కిలో)",totalCosts:"మొత్తం ఖర్చులు (₹)",calculateProfit:"లెక్కించండి",estimatedRevenue:"అంచనా ఆదాయం",estimatedProfit:"అంచనా నికర ఫలితం",profitDisclaimer:"ఇది అంచనా మాత్రమే. నమోదు చేయని ఖర్చులు, మార్కెట్ మార్పులు ఇందులో లేవు.",seasonPlanner:"AI సీజన్ ప్లానర్",aiSeasonPlanner:"AI వ్యవసాయ సీజన్ ప్లానర్",aiPlannerIntro:"పంట సాగులో ఏ సమయంలో ఏమి చేయాలో AI మార్గదర్శకం మరియు తెలుగులో రోజువారీ సలహా.",selectCrop:"పంట",generatePlan:"AI ప్లాన్ చూడండి",aiPlannerDisclaimer:"AI సూచనలు సాధారణ సీజన్ ప్రణాళికలు మాత్రమే. స్థానిక KVK లేదా వ్యవసాయ అధికారి సలహాతో మార్పులు చేసుకోండి.",plantProtection:"AI మొక్కల రక్షణ · విశ్లేషణ",pestGuide:"AI చీడపీడలు & వ్యాధుల విశ్లేషణ",pestIntro:"ఆకు ఫోటోను అప్‌లోడ్ చేయండి లేదా పంట మరియు లక్షణాన్ని ఎంచుకుని AI ద్వారా తక్షణ సూచనలు పొందండి.",observedSymptom:"కనిపించిన లక్షణం",analyzeSymptomsBtn:"పంట & లక్షణాన్ని విశ్లేషించండి",takePhotoLabel:"📷 ఆకు ఫోటో తీయండి",uploadGalleryLabel:"🖼 గ్యాలరీ నుండి ఎంచుకోండి",removePhotoLabel:"ఫోటో తొలగించండి",viewGuidance:"సూచనలు చూడండి",pestHint:"AI చీడపీడల విశ్లేషణ కోసం ఆకు ఫోటో అప్‌లోడ్ చేయండి లేదా పై లక్షణాన్ని ఎంచుకోండి.",pestDisclaimer:"AI విశ్లేషణ ప్రాథమిక సూచనలు మాత్రమే, ప్రయోగశాల నిర్ధారణ కాదు. మందులు వాడే ముందు స్థానిక KVK లేదా వ్యవసాయ అధికారిని సంప్రదించండి.",supportForFarmers:"రైతులకు మద్దతు",governmentSchemes:"ప్రభుత్వ పథకాలు మరియు వనరులు",schemeKisan:"అర్హులైన రైతు కుటుంబాల కోసం అధికారిక సమాచారం, సేవలు.",schemeInsurance:"పంట బీమా సమాచారం మరియు రైతు సేవలు.",schemeSoil:"నేల పరీక్ష మరియు సాయిల్ హెల్త్ కార్డు సేవలు.",schemeDisclaimer:"అర్హతలు, ప్రయోజనాలు మారవచ్చు. అధికారిక పోర్టల్‌లో నిర్ధారించండి.",footerText:"వ్యవసాయ సమాచారాన్ని సులభంగా అందించడానికి రూపొందించబడింది.",backTop:"పైకి వెళ్లండి ↑",farmerAccount:"రైతు ఖాతా",farmerAccountTitle:"రైతు ఖాతా",accountSignInHint:"ప్రొఫైల్ కోసం సైన్ ఇన్ చేయండి",marketIntro:"రాష్ట్రం మరియు పంట వారీగా మండీ హోల్‌సేల్ ధరలను పోల్చండి. ఇవి క్వింటాల్‌కు రోజువారీ నివేదికలు కాబట్టి విక్రయానికి ముందు తేదీని పరిశీలించండి.",marketEmptyHint:"ధరలు చూడటానికి రాష్ట్రం మరియు పంటను ఎంచుకోండి.",symOptAuto:"ఫోటో నుండి గుర్తించండి / సాధారణ తనిఖీ",symOptSpots:"ఆకులపై గోధుమ / నలుపు మచ్చలు",symOptYellowing:"ఆకుల ఈనెల మధ్య పసుపు రంగు / పాలిపోవడం",symOptCurl:"ముడుచుకున్న ఆకులు లేదా చిన్న పురుగులు",symOptHoles:"ఆకులపై రంధ్రాలు లేదా గొంగళి పురుగులు",symOptPowdery:"తెల్లని పొడి పూత లేదా బూజు",symOptWilt:"అకస్మాత్తుగా వాడిపోవడం లేదా కాండం కుళ్లడం",chipSpots:"🍂 ఆకు మచ్చలు",chipYellowing:"💛 పసుపు రంగు",chipCurl:"🌀 ఆకు ముడత / పేను",chipHoles:"🐛 గొంగళి పురుగులు",chipPowdery:"❄️ బూజు తెగులు",chipWilt:"🥀 వాడిపోవడం / కుళ్లు",selectedLeafPhoto:"ఎంచుకున్న ఆకు ఫోటో",visualScanHint:"ఆకు స్కాన్ పూర్తయింది. పైన పంట లేదా లక్షణాన్ని మార్చి చూడవచ్చు.",schemeKusum:"వ్యవసాయ విద్యుత్ అవసరాలకు సోలార్ పంపులు మరియు సోలార్ సబ్సిడీ సమాచారం.",schemeEnam:"వ్యవసాయ ఉత్పత్తుల ఆన్‌లైన్ జాతీయ మార్కెట్ (e-NAM) మరియు మండీల వివరాలు.",schemeInfra:"పంట కోత తర్వాత నిల్వ, ప్రాసెసింగ్ మౌలిక సదుపాయాల కోసం రుణ సదుపాయం.",schemeNatural:"ప్రకృతి వ్యవసాయ పద్ధతుల కోసం ప్రభుత్వ మద్దతు మరియు శిక్షణ వనరులు.",officialWebsite:"అధికారిక వెబ్‌సైట్ ↗",brandTagline:"రైతు మిత్ర · మీ వ్యవసాయ నేస్తం",weatherPlaceholder:"గ్రామం లేదా నగరం పేరు నమోదు చేయండి (ఉదా. విశాఖపట్నం)",marketEyebrow:"AGMARKNET · రైతు మార్కెట్ సమాచారం",marketStateLabel:"రాష్ట్రం",marketCommodityLabel:"పంట",marketSearchBtn:"ధరలు చూడండి",thMarket:"మార్కెట్",thDistrict:"జిల్లా",thVariety:"రకం",thMin:"కనిష్ఠం",thModal:"మధ్యస్థం",thMax:"గరిష్ఠం",thDate:"తేదీ",marketSourceNote:"మూలం: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">భారత ప్రభుత్వ ఓపెన్ డేటా (AGMARKNET)</a>, పబ్లిక్ API ద్వారా. ఇవి రోజువారీ మండీ హోల్‌సేల్ ధరలు మాత్రమే.",cropRice:"వరి (ధాన్యం)",cropWheat:"గోధుమ",cropMaize:"మొక్కజొన్న",cropCotton:"పత్తి",cropGroundnut:"వేరుశనగ",cropVeg:"కూరగాయలు / మిరప",cropPulses:"పప్పుధాన్యాలు",soilPhLabel:"pH (0–14)",soilNLabel:"నత్రజని (kg/ha)",soilPLabel:"భాస్వరం (kg/ha)",soilKLabel:"పొటాషియం (kg/ha)",seasonKharif:"ఖరీఫ్ (వర్షాకాలం)",seasonRabi:"రబీ (శీతాకాలం)",seasonZaid:"జైద్ (వేసవి: మార్చి–జూన్)",schemeTitleKisan:"పీఎం-కిసాన్ (PM-KISAN)",schemeTitleFasal:"పీఎం ఫసల్ బీమా యోజన",schemeTitleShc:"సాయిల్ హెల్త్ కార్డ్",schemeTitleKusum:"పీఎం-కుసుమ్ (PM-KUSUM)",schemeTitleEnam:"ఈ-నామ్ (e-NAM)",schemeTitleInfra:"వ్యవసాయ మౌలిక సదుపాయాల నిధి",schemeTitleNatural:"జాతీయ ప్రకృతి వ్యవసాయ మిషన్",phName:"మీ పేరు",phMobile:"10 అంకెల మొబైల్ నంబర్",phPassword:"కనీసం 4 అక్షరాలు",welcomeBack:"మళ్లీ స్వాగతం",authIntro:"ఈ పరికరంలో డెమో ప్రొఫైల్ సృష్టించండి లేదా లాగిన్ అవ్వండి.",login:"లాగిన్",register:"నమోదు",fullName:"పూర్తి పేరు",mobileNumber:"మొబైల్ నంబర్",password:"పాస్‌వర్డ్",logout:"లాగ్ అవుట్",authWarning:"డెమో మాత్రమే: వివరాలు ఈ బ్రౌజర్‌లో నిల్వ ఉంటాయి. నిజమైన పాస్‌వర్డ్ లేదా సున్నితమైన వివరాలు ఉపయోగించవద్దు."
+    grow:"ధైర్యంగా సాగు చేయండి",growText:"ఈరోజు చిన్న అడుగులు రేపటి మంచి పంటకు దారి తీస్తాయి.",farmWorkspace:"మీ వ్యవసాయ వేదిక",goodDay:"నమస్కారం రైతు గారూ",welcomeText:"మీ వ్యవసాయానికి సరళమైన సాధనాలతో సమాచార నిర్ణయాలు తీసుకోండి.",seasonReady:"వ్యవసాయానికి మెరుగైన మార్గం",heroTitle:"మంచి ప్రణాళిక. మెరుగైన దిగుబడి.<br>నమ్మకంగా పంట కోయండి.",heroText:"వాతావరణం, పంట ప్రణాళిక, వ్యవసాయ లెక్కలు ఒకే చోట.",exploreTools:"వ్యవసాయ సాధనాలు చూడండి",weatherStatus:"వాతావరణ స్థితి",cropPlanning:"పంట ప్రణాళిక",planAhead:"ముందుగా ప్రణాళిక",cropPlanningSub:"మీ పరిస్థితులకు తగిన పంటలు చూడండి",soilCheck:"నేల పరీక్ష",testYourSoil:"మీ నేలను పరీక్షించండి",soilSub:"pH మరియు పోషకాలను తెలుసుకోండి",farmEconomics:"వ్యవసాయ ఆర్థికం",knowYourNumbers:"మీ లెక్కలు తెలుసుకోండి",profitSub:"ఖర్చు, ఆదాయం అంచనా",quickAccess:"త్వరిత ప్రాప్తి",farmTools:"మీ వ్యవసాయ సాధనాలు",toolsNote:"అన్ని ఉపయోగకరమైన సాధనాలు ఒకేచోట",weatherForecast:"వాతావరణ సూచన",weatherCardText:"స్థానిక పరిస్థితులు చూడండి",cropAdvisor:"పంట సలహా",cropCardText:"తగిన పంటలను చూడండి",soilCalculator:"నేల ఆరోగ్య పరీక్ష",soilCardText:"నేల వివరాలు పరిశీలించండి",profitEstimator:"లాభాల అంచనా",profitCardText:"వ్యవసాయ ఆదాయం అంచనా",localConditions:"స్థానిక పరిస్థితులు",weatherDashboard:"వాతావరణ డాష్‌బోర్డ్",liveData:"ప్రత్యక్ష సమాచారం",getWeather:"వాతావరణం చూడండి",humidity:"తేమ",wind:"గాలి",rain:"వర్షం",weatherNote:"ఇవి సూచనలు మాత్రమే. వ్యవసాయ పనులకు ముందు స్థానిక సూచనలు పరిశీలించండి.",planningAssistant:"ప్రణాళిక సహాయకుడు",cropRecommendation:"పంట సిఫార్సు",cropIntro:"పంట ఆలోచనల కోసం మీ పరిస్థితులను ఎంచుకోండి.",soilType:"నేల రకం",waterAvailability:"నీటి లభ్యత",season:"సీజన్",findCrops:"పంటలు సూచించండి",cropResultHint:"మీ పంట సూచనలు ఇక్కడ కనిపిస్తాయి.",cropDisclaimer:"ఇవి ప్రాథమిక సూచనలు మాత్రమే. స్థానిక KVK లేదా వ్యవసాయ అధికారిని సంప్రదించండి.",soilInsights:"నేల వివరాలు · SHC గైడ్",soilHealthCalculator:"Official Soil Health Portal",soilIntro:"మీ సాయిల్ హెల్త్ కార్డ్ నివేదికలోని విలువలను నమోదు చేసి పోషక స్థితి, ఎరువుల అంచనా చూడండి.",soilEcLabel:"EC (dS/m)",soilOcLabel:"సేంద్రీయ కర్బనం (%)",soilMicroToggle:"ఐచ్ఛికం: ద్వితీయ, సూక్ష్మ పోషకాలు (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"నేల ఆరోగ్యం & ఎరువులు లెక్కించండి",soilHint:"నేల సారాంశం ఇక్కడ కనిపిస్తుంది.",soilPortalNote:"Official Government of India Soil Health Card services",openShcPortal:"Open Official Soil Health Portal",findNearbySoilLabs:"Find nearby soil testing centres",soilDisclaimer:"ఇవి సాయిల్ హెల్త్ కార్డు ప్రమాణాల ఆధారంగా సూచనాత్మక అంచనాలు మాత్రమే. అధికారిక నివేదిక లేదా KVK సలహాను అనుసరించండి.",farmEconomicsLabel:"వ్యవసాయ ఆర్థికం",profitCalculator:"లాభాల కాలిక్యులేటర్",profitIntro:"ఖర్చుల తర్వాత పంట ఆదాయాన్ని అంచనా వేయండి.",landArea:"భూమి విస్తీర్ణం (ఎకరాలు)",yieldPerAcre:"ఎకరాకు దిగుబడి (కిలోలు)",pricePerKg:"అమ్మకపు ధర (₹/కిలో)",totalCosts:"మొత్తం ఖర్చులు (₹)",calculateProfit:"లెక్కించండి",estimatedRevenue:"అంచనా ఆదాయం",estimatedProfit:"అంచనా నికర ఫలితం",profitDisclaimer:"ఇది అంచనా మాత్రమే. నమోదు చేయని ఖర్చులు, మార్కెట్ మార్పులు ఇందులో లేవు.",seasonPlanner:"AI సీజన్ ప్లానర్",aiSeasonPlanner:"AI వ్యవసాయ సీజన్ ప్లానర్",aiPlannerIntro:"పంట సాగులో ఏ సమయంలో ఏమి చేయాలో AI మార్గదర్శకం మరియు తెలుగులో రోజువారీ సలహా.",selectCrop:"పంట",generatePlan:"AI ప్లాన్ చూడండి",aiPlannerDisclaimer:"AI సూచనలు సాధారణ సీజన్ ప్రణాళికలు మాత్రమే. స్థానిక KVK లేదా వ్యవసాయ అధికారి సలహాతో మార్పులు చేసుకోండి.",plantProtection:"AI మొక్కల రక్షణ · విశ్లేషణ",pestGuide:"AI చీడపీడలు & వ్యాధుల విశ్లేషణ",pestIntro:"ఆకు ఫోటోను అప్‌లోడ్ చేయండి లేదా పంట మరియు లక్షణాన్ని ఎంచుకుని AI ద్వారా తక్షణ సూచనలు పొందండి.",observedSymptom:"కనిపించిన లక్షణం",analyzeSymptomsBtn:"పంట & లక్షణాన్ని విశ్లేషించండి",takePhotoLabel:"📷 ఆకు ఫోటో తీయండి",uploadGalleryLabel:"🖼 గ్యాలరీ నుండి ఎంచుకోండి",removePhotoLabel:"ఫోటో తొలగించండి",viewGuidance:"సూచనలు చూడండి",pestHint:"AI చీడపీడల విశ్లేషణ కోసం ఆకు ఫోటో అప్‌లోడ్ చేయండి లేదా పై లక్షణాన్ని ఎంచుకోండి.",pestDisclaimer:"AI విశ్లేషణ ప్రాథమిక సూచనలు మాత్రమే, ప్రయోగశాల నిర్ధారణ కాదు. మందులు వాడే ముందు స్థానిక KVK లేదా వ్యవసాయ అధికారిని సంప్రదించండి.",supportForFarmers:"రైతులకు మద్దతు",governmentSchemes:"ప్రభుత్వ పథకాలు మరియు వనరులు",schemeKisan:"అర్హులైన రైతు కుటుంబాల కోసం అధికారిక సమాచారం, సేవలు.",schemeInsurance:"పంట బీమా సమాచారం మరియు రైతు సేవలు.",schemeSoil:"నేల పరీక్ష మరియు సాయిల్ హెల్త్ కార్డు సేవలు.",schemeDisclaimer:"అర్హతలు, ప్రయోజనాలు మారవచ్చు. అధికారిక పోర్టల్‌లో నిర్ధారించండి.",footerText:"వ్యవసాయ సమాచారాన్ని సులభంగా అందించడానికి రూపొందించబడింది.",backTop:"పైకి వెళ్లండి ↑",farmerAccount:"రైతు ఖాతా",farmerAccountTitle:"రైతు ఖాతా",accountSignInHint:"ప్రొఫైల్ కోసం సైన్ ఇన్ చేయండి",marketIntro:"రాష్ట్రం మరియు పంట వారీగా మండీ హోల్‌సేల్ ధరలను పోల్చండి. ఇవి క్వింటాల్‌కు రోజువారీ నివేదికలు కాబట్టి విక్రయానికి ముందు తేదీని పరిశీలించండి.",marketEmptyHint:"ధరలు చూడటానికి రాష్ట్రం మరియు పంటను ఎంచుకోండి.",symOptAuto:"ఫోటో నుండి గుర్తించండి / సాధారణ తనిఖీ",symOptSpots:"ఆకులపై గోధుమ / నలుపు మచ్చలు",symOptYellowing:"ఆకుల ఈనెల మధ్య పసుపు రంగు / పాలిపోవడం",symOptCurl:"ముడుచుకున్న ఆకులు లేదా చిన్న పురుగులు",symOptHoles:"ఆకులపై రంధ్రాలు లేదా గొంగళి పురుగులు",symOptPowdery:"తెల్లని పొడి పూత లేదా బూజు",symOptWilt:"అకస్మాత్తుగా వాడిపోవడం లేదా కాండం కుళ్లడం",chipSpots:"🍂 ఆకు మచ్చలు",chipYellowing:"💛 పసుపు రంగు",chipCurl:"🌀 ఆకు ముడత / పేను",chipHoles:"🐛 గొంగళి పురుగులు",chipPowdery:"❄️ బూజు తెగులు",chipWilt:"🥀 వాడిపోవడం / కుళ్లు",selectedLeafPhoto:"ఎంచుకున్న ఆకు ఫోటో",visualScanHint:"ఆకు స్కాన్ పూర్తయింది. పైన పంట లేదా లక్షణాన్ని మార్చి చూడవచ్చు.",schemeKusum:"వ్యవసాయ విద్యుత్ అవసరాలకు సోలార్ పంపులు మరియు సోలార్ సబ్సిడీ సమాచారం.",schemeEnam:"వ్యవసాయ ఉత్పత్తుల ఆన్‌లైన్ జాతీయ మార్కెట్ (e-NAM) మరియు మండీల వివరాలు.",schemeInfra:"పంట కోత తర్వాత నిల్వ, ప్రాసెసింగ్ మౌలిక సదుపాయాల కోసం రుణ సదుపాయం.",schemeNatural:"ప్రకృతి వ్యవసాయ పద్ధతుల కోసం ప్రభుత్వ మద్దతు మరియు శిక్షణ వనరులు.",officialWebsite:"అధికారిక వెబ్‌సైట్ ↗",brandTagline:"రైతు మిత్ర · మీ వ్యవసాయ నేస్తం",weatherPlaceholder:"గ్రామం లేదా నగరం పేరు నమోదు చేయండి (ఉదా. విశాఖపట్నం)",marketEyebrow:"AGMARKNET · రైతు మార్కెట్ సమాచారం",marketStateLabel:"రాష్ట్రం",marketCommodityLabel:"పంట",marketSearchBtn:"ధరలు చూడండి",thMarket:"మార్కెట్",thDistrict:"జిల్లా",thVariety:"రకం",thMin:"కనిష్ఠం",thModal:"మధ్యస్థం",thMax:"గరిష్ఠం",thDate:"తేదీ",marketSourceNote:"మూలం: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">భారత ప్రభుత్వ ఓపెన్ డేటా (AGMARKNET)</a>, పబ్లిక్ API ద్వారా. ఇవి రోజువారీ మండీ హోల్‌సేల్ ధరలు మాత్రమే.",cropRice:"వరి (ధాన్యం)",cropWheat:"గోధుమ",cropMaize:"మొక్కజొన్న",cropCotton:"పత్తి",cropGroundnut:"వేరుశనగ",cropVeg:"కూరగాయలు / మిరప",cropPulses:"పప్పుధాన్యాలు",soilPhLabel:"pH (0–14)",soilNLabel:"నత్రజని (kg/ha)",soilPLabel:"భాస్వరం (kg/ha)",soilKLabel:"పొటాషియం (kg/ha)",seasonKharif:"ఖరీఫ్ (వర్షాకాలం)",seasonRabi:"రబీ (శీతాకాలం)",seasonZaid:"జైద్ (వేసవి: మార్చి–జూన్)",schemeTitleKisan:"పీఎం-కిసాన్ (PM-KISAN)",schemeTitleFasal:"పీఎం ఫసల్ బీమా యోజన",schemeTitleShc:"సాయిల్ హెల్త్ కార్డ్",schemeTitleKusum:"పీఎం-కుసుమ్ (PM-KUSUM)",schemeTitleEnam:"ఈ-నామ్ (e-NAM)",schemeTitleInfra:"వ్యవసాయ మౌలిక సదుపాయాల నిధి",schemeTitleNatural:"జాతీయ ప్రకృతి వ్యవసాయ మిషన్",phName:"మీ పేరు",phMobile:"10 అంకెల మొబైల్ నంబర్",phPassword:"కనీసం 4 అక్షరాలు",welcomeBack:"మళ్లీ స్వాగతం",authIntro:"ఈ పరికరంలో డెమో ప్రొఫైల్ సృష్టించండి లేదా లాగిన్ అవ్వండి.",login:"లాగిన్",register:"నమోదు",fullName:"పూర్తి పేరు",mobileNumber:"మొబైల్ నంబర్",password:"పాస్‌వర్డ్",logout:"లాగ్ అవుట్",authWarning:"డెమో మాత్రమే: వివరాలు ఈ బ్రౌజర్‌లో నిల్వ ఉంటాయి. నిజమైన పాస్‌వర్డ్ లేదా సున్నితమైన వివరాలు ఉపయోగించవద్దు."
   },
   hi: {
     workspace:"कार्य क्षेत्र",overview:"अवलोकन",weather:"मौसम",marketPrices:"बाजार भाव",crop:"फसल सलाहकार",soil:"मिट्टी का स्वास्थ्य",aiPlannerNav:"AI सीज़न प्लानर",profit:"लाभ कैलकुलेटर",pests:"AI कीट व रोग विश्लेषक",schemes:"सरकारी योजनाएँ",
-    grow:"आत्मविश्वास से खेती करें",growText:"आज के छोटे कदम कल बेहतर फसल दे सकते हैं।",farmWorkspace:"आपका कृषि कार्यक्षेत्र",goodDay:"नमस्ते किसान",welcomeText:"खेती के लिए सरल साधनों से सोच-समझकर निर्णय लें।",seasonReady:"खेती का बेहतर तरीका",heroTitle:"अच्छी योजना। बेहतर उपज।<br>आत्मविश्वास से फसल लें।",heroText:"मौसम, फसल योजना और खेती की गणना एक ही जगह।",exploreTools:"कृषि साधन देखें",weatherStatus:"मौसम की स्थिति",cropPlanning:"फसल योजना",planAhead:"पहले से योजना बनाएँ",cropPlanningSub:"अपनी स्थिति के अनुसार फसलें देखें",soilCheck:"मिट्टी जाँच",testYourSoil:"मिट्टी की जाँच करें",soilSub:"pH और पोषक तत्व समझें",farmEconomics:"खेती का अर्थशास्त्र",knowYourNumbers:"अपना हिसाब जानें",profitSub:"लागत और आय का अनुमान",quickAccess:"त्वरित पहुँच",farmTools:"आपके कृषि साधन",toolsNote:"उपयोगी साधन, एक ही जगह",weatherForecast:"मौसम पूर्वानुमान",weatherCardText:"स्थानीय मौसम देखें",cropAdvisor:"फसल सलाहकार",cropCardText:"उपयुक्त फसलें देखें",soilCalculator:"मिट्टी स्वास्थ्य जाँच",soilCardText:"मिट्टी के आँकड़े देखें",profitEstimator:"लाभ अनुमान",profitCardText:"खेती की आय का अनुमान",localConditions:"स्थानीय स्थिति",weatherDashboard:"मौसम डैशबोर्ड",liveData:"लाइव डेटा",getWeather:"मौसम देखें",humidity:"नमी",wind:"हवा",rain:"बारिश",weatherNote:"पूर्वानुमान केवल मार्गदर्शन है। खेती के काम से पहले स्थानीय सलाह देखें।",planningAssistant:"योजना सहायक",cropRecommendation:"फसल सुझाव",cropIntro:"फसल के विकल्प देखने के लिए अपनी स्थिति चुनें।",soilType:"मिट्टी का प्रकार",waterAvailability:"पानी की उपलब्धता",season:"मौसम",findCrops:"फसल सुझाव पाएँ",cropResultHint:"फसल सुझाव यहाँ दिखाई देंगे।",cropDisclaimer:"ये केवल प्रारंभिक सुझाव हैं। स्थानीय कृषि विज्ञान केंद्र या कृषि अधिकारी से पुष्टि करें।",soilInsights:"मिट्टी की जानकारी · SHC गाइड",soilHealthCalculator:"मिट्टी स्वास्थ्य कैलकुलेटर",soilIntro:"पोषक तत्वों की स्थिति और अनुमानित उर्वरक सलाह देखने के लिए अपने सॉइल हेल्थ कार्ड के मान दर्ज करें।",soilEcLabel:"EC (dS/m)",soilOcLabel:"ऑर्गेनिक कार्बन (%)",soilMicroToggle:"वैकल्पिक: द्वितीयक और सूक्ष्म पोषक तत्व (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"मिट्टी स्वास्थ्य व उर्वरक निकालें",soilHint:"मिट्टी का सारांश यहाँ दिखाई देगा।",soilPortalNote:"अधिकारिक सॉइल हेल्थ कार्ड या STCR गणना चाहिए?",openShcPortal:"अधिकारिक SHC पोर्टल ↗",soilDisclaimer:"ये सॉइल हेल्थ कार्ड मानकों पर आधारित केवल शैक्षिक अनुमान हैं। अंतिम उपयोग के लिए अपने आधिकारिक कार्ड या KVK की सलाह मानें।",farmEconomicsLabel:"खेती का अर्थशास्त्र",profitCalculator:"लाभ कैलकुलेटर",profitIntro:"खर्च घटाकर फसल की आय का अनुमान लगाएँ।",landArea:"भूमि क्षेत्र (एकड़)",yieldPerAcre:"प्रति एकड़ उपज (किग्रा)",pricePerKg:"बिक्री मूल्य (₹/किग्रा)",totalCosts:"कुल लागत (₹)",calculateProfit:"अनुमान निकालें",estimatedRevenue:"अनुमानित आय",estimatedProfit:"अनुमानित शुद्ध परिणाम",profitDisclaimer:"यह अनुमान है, कीमत की गारंटी नहीं। दर्ज न किए गए खर्च और बाजार बदलाव शामिल नहीं हैं।",seasonPlanner:"AI सीज़न प्लानर",aiSeasonPlanner:"AI कृषि सीज़न प्लानर",aiPlannerIntro:"खेती के पूरे चक्र के लिए AI मार्गदर्शन और तेलुगु में दैनिक कृषि सलाह।",selectCrop:"फसल",generatePlan:"AI प्लान देखें",aiPlannerDisclaimer:"AI मार्गदर्शन सामान्य मौसमी उदाहरण हैं। स्थानीय कृषि विज्ञान केंद्र या अधिकारी की सलाह से निर्णय लें।",plantProtection:"AI पौध सुरक्षा · निदान",pestGuide:"AI कीट व रोग विश्लेषक",pestIntro:"पत्ती की फोटो अपलोड करें या अपनी फसल और लक्षण चुनकर तुरंत AI-आधारित कीट व रोग विश्लेषण प्राप्त करें।",observedSymptom:"दिखने वाला लक्षण",analyzeSymptomsBtn:"फसल व लक्षण का विश्लेषण करें",takePhotoLabel:"📷 पत्ती की फोटो लें",uploadGalleryLabel:"🖼 गैलरी से अपलोड करें",removePhotoLabel:"फोटो हटाएँ",viewGuidance:"सलाह देखें",pestHint:"AI कीट व रोग विश्लेषण चलाने के लिए पत्ती की फोटो अपलोड करें या ऊपर लक्षण चुनें।",pestDisclaimer:"AI विश्लेषक के परिणाम केवल प्रारंभिक मार्गदर्शन हैं, प्रयोगशाला पुष्टि नहीं। उपचार से पहले स्थानीय KVK या कृषि अधिकारी से सलाह लें।",supportForFarmers:"किसानों के लिए सहायता",governmentSchemes:"सरकारी योजनाएँ और संसाधन",schemeKisan:"पात्र किसान परिवारों के लिए आधिकारिक जानकारी और सेवाएँ।",schemeInsurance:"फसल बीमा की जानकारी और किसान सेवाएँ।",schemeSoil:"मिट्टी जाँच और सॉइल हेल्थ कार्ड सेवाओं की जानकारी।",schemeDisclaimer:"पात्रता और लाभ बदल सकते हैं। आधिकारिक पोर्टल पर पुष्टि करें।",footerText:"कृषि जानकारी को आसानी से उपलब्ध कराने के लिए बनाया गया।",backTop:"ऊपर जाएँ ↑",farmerAccount:"किसान खाता",farmerAccountTitle:"किसान खाता",accountSignInHint:"प्रोफ़ाइल के लिए साइन इन करें",marketIntro:"राज्य और फसल के अनुसार मंडी थोक भावों की तुलना करें। ये प्रति क्विंटल दैनिक रिपोर्ट हैं, इसलिए बिक्री से पहले रिपोर्ट की तारीख जाँच लें।",marketEmptyHint:"भाव देखने के लिए राज्य और फसल चुनें।",symOptAuto:"फोटो से स्वतः पहचानें / सामान्य जाँच",symOptSpots:"पत्तियों पर भूरे या काले धब्बे",symOptYellowing:"शिराओं के बीच पीलापन या हल्की पत्तियाँ",symOptCurl:"मुड़ी हुई पत्तियाँ या छोटे रस चूसक कीट",symOptHoles:"चबाए हुए छेद, कटे किनारे या इल्लियाँ",symOptPowdery:"सफेद चूर्ण जैसी परत या फफूंदी",symOptWilt:"अचानक मुरझाना या तना सड़न",chipSpots:"🍂 पत्ती धब्बे",chipYellowing:"💛 पीलापन",chipCurl:"🌀 पत्ती मुड़ना / माहू",chipHoles:"🐛 इल्ली / छेद",chipPowdery:"❄️ चूर्णिल आसिता",chipWilt:"🥀 मुरझाना / सड़न",selectedLeafPhoto:"चुनी गई पत्ती की फोटो",visualScanHint:"पत्ती का विज़ुअल स्कैन पूरा हुआ। आप ऊपर फसल या लक्षण बदल सकते हैं।",schemeKusum:"कृषि बिजली आवश्यकताओं के लिए सोलर पंप और सौर ऊर्जा सहायता की जानकारी।",schemeEnam:"कृषि जिंसों और भाग लेने वाली मंडियों के लिए इलेक्ट्रॉनिक राष्ट्रीय बाजार मंच।",schemeInfra:"फसल कटाई के बाद की संरचना और सामुदायिक कृषि परियोजनाओं हेतु वित्तपोषण जानकारी।",schemeNatural:"प्राकृतिक खेती के लिए सरकारी सहायता और प्रशिक्षण संसाधनों की जानकारी।",officialWebsite:"अधिकारिक वेबसाइट ↗",brandTagline:"रैतुमित्र · आपका कृषि साथी",weatherPlaceholder:"गाँव या शहर का नाम लिखें (जैसे विशाखापट्टनम)",marketEyebrow:"AGMARKNET · किसान बाजार जानकारी",marketStateLabel:"राज्य",marketCommodityLabel:"फसल",marketSearchBtn:"भाव देखें",thMarket:"मंडी",thDistrict:"जिला",thVariety:"किस्म",thMin:"न्यूनतम",thModal:"मॉडल",thMax:"अधिकतम",thDate:"दिनांक",marketSourceNote:"स्रोत: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">भारत सरकार ओपन डेटा (AGMARKNET)</a>, पब्लिक API के माध्यम से। ये दैनिक मंडी थोक भाव हैं।",cropRice:"धान (चावल)",cropWheat:"गेहूँ",cropMaize:"मक्का",cropCotton:"कपास",cropGroundnut:"मूँगफली",cropVeg:"सब्जियाँ / मिर्च",cropPulses:"दलहन",soilPhLabel:"pH (0–14)",soilNLabel:"नाइट्रोजन (kg/ha)",soilPLabel:"फॉस्फोरस (kg/ha)",soilKLabel:"पोटाश (kg/ha)",seasonKharif:"खरीफ (मानसून)",seasonRabi:"रबी (सर्दियाँ)",seasonZaid:"जायद (मार्च–जून)",schemeTitleKisan:"पीएम-किसान (PM-KISAN)",schemeTitleFasal:"पीएम फसल बीमा योजना",schemeTitleShc:"सॉइल हेल्थ कार्ड",schemeTitleKusum:"पीएम-कुसुम (PM-KUSUM)",schemeTitleEnam:"ई-नाम (e-NAM)",schemeTitleInfra:"कृषि अवसंरचना कोष",schemeTitleNatural:"राष्ट्रीय प्राकृतिक खेती मिशन",phName:"आपका नाम",phMobile:"10 अंकों का मोबाइल नंबर",phPassword:"कम से कम 4 अक्षर",welcomeBack:"वापस स्वागत है",authIntro:"इस डिवाइस पर डेमो प्रोफ़ाइल बनाएँ या लॉगिन करें।",login:"लॉगिन",register:"रजिस्टर",fullName:"पूरा नाम",mobileNumber:"मोबाइल नंबर",password:"पासवर्ड",logout:"लॉग आउट",authWarning:"केवल डेमो: विवरण इसी ब्राउज़र में सहेजे जाते हैं। असली पासवर्ड या संवेदनशील जानकारी न डालें।"
+    grow:"आत्मविश्वास से खेती करें",growText:"आज के छोटे कदम कल बेहतर फसल दे सकते हैं।",farmWorkspace:"आपका कृषि कार्यक्षेत्र",goodDay:"नमस्ते किसान",welcomeText:"खेती के लिए सरल साधनों से सोच-समझकर निर्णय लें।",seasonReady:"खेती का बेहतर तरीका",heroTitle:"अच्छी योजना। बेहतर उपज।<br>आत्मविश्वास से फसल लें।",heroText:"मौसम, फसल योजना और खेती की गणना एक ही जगह।",exploreTools:"कृषि साधन देखें",weatherStatus:"मौसम की स्थिति",cropPlanning:"फसल योजना",planAhead:"पहले से योजना बनाएँ",cropPlanningSub:"अपनी स्थिति के अनुसार फसलें देखें",soilCheck:"मिट्टी जाँच",testYourSoil:"मिट्टी की जाँच करें",soilSub:"pH और पोषक तत्व समझें",farmEconomics:"खेती का अर्थशास्त्र",knowYourNumbers:"अपना हिसाब जानें",profitSub:"लागत और आय का अनुमान",quickAccess:"त्वरित पहुँच",farmTools:"आपके कृषि साधन",toolsNote:"उपयोगी साधन, एक ही जगह",weatherForecast:"मौसम पूर्वानुमान",weatherCardText:"स्थानीय मौसम देखें",cropAdvisor:"फसल सलाहकार",cropCardText:"उपयुक्त फसलें देखें",soilCalculator:"मिट्टी स्वास्थ्य जाँच",soilCardText:"मिट्टी के आँकड़े देखें",profitEstimator:"लाभ अनुमान",profitCardText:"खेती की आय का अनुमान",localConditions:"स्थानीय स्थिति",weatherDashboard:"मौसम डैशबोर्ड",liveData:"लाइव डेटा",getWeather:"मौसम देखें",humidity:"नमी",wind:"हवा",rain:"बारिश",weatherNote:"पूर्वानुमान केवल मार्गदर्शन है। खेती के काम से पहले स्थानीय सलाह देखें।",planningAssistant:"योजना सहायक",cropRecommendation:"फसल सुझाव",cropIntro:"फसल के विकल्प देखने के लिए अपनी स्थिति चुनें।",soilType:"मिट्टी का प्रकार",waterAvailability:"पानी की उपलब्धता",season:"मौसम",findCrops:"फसल सुझाव पाएँ",cropResultHint:"फसल सुझाव यहाँ दिखाई देंगे।",cropDisclaimer:"ये केवल प्रारंभिक सुझाव हैं। स्थानीय कृषि विज्ञान केंद्र या कृषि अधिकारी से पुष्टि करें।",soilInsights:"मिट्टी की जानकारी · SHC गाइड",soilHealthCalculator:"Official Soil Health Portal",soilIntro:"पोषक तत्वों की स्थिति और अनुमानित उर्वरक सलाह देखने के लिए अपने सॉइल हेल्थ कार्ड के मान दर्ज करें।",soilEcLabel:"EC (dS/m)",soilOcLabel:"ऑर्गेनिक कार्बन (%)",soilMicroToggle:"वैकल्पिक: द्वितीयक और सूक्ष्म पोषक तत्व (S, Zn, Fe, Cu, Mn, B)",analyzeSoil:"मिट्टी स्वास्थ्य व उर्वरक निकालें",soilHint:"मिट्टी का सारांश यहाँ दिखाई देगा।",soilPortalNote:"Official Government of India Soil Health Card services",openShcPortal:"Open Official Soil Health Portal",findNearbySoilLabs:"Find nearby soil testing centres",soilDisclaimer:"ये सॉइल हेल्थ कार्ड मानकों पर आधारित केवल शैक्षिक अनुमान हैं। अंतिम उपयोग के लिए अपने आधिकारिक कार्ड या KVK की सलाह मानें।",farmEconomicsLabel:"खेती का अर्थशास्त्र",profitCalculator:"लाभ कैलकुलेटर",profitIntro:"खर्च घटाकर फसल की आय का अनुमान लगाएँ।",landArea:"भूमि क्षेत्र (एकड़)",yieldPerAcre:"प्रति एकड़ उपज (किग्रा)",pricePerKg:"बिक्री मूल्य (₹/किग्रा)",totalCosts:"कुल लागत (₹)",calculateProfit:"अनुमान निकालें",estimatedRevenue:"अनुमानित आय",estimatedProfit:"अनुमानित शुद्ध परिणाम",profitDisclaimer:"यह अनुमान है, कीमत की गारंटी नहीं। दर्ज न किए गए खर्च और बाजार बदलाव शामिल नहीं हैं।",seasonPlanner:"AI सीज़न प्लानर",aiSeasonPlanner:"AI कृषि सीज़न प्लानर",aiPlannerIntro:"खेती के पूरे चक्र के लिए AI मार्गदर्शन और तेलुगु में दैनिक कृषि सलाह।",selectCrop:"फसल",generatePlan:"AI प्लान देखें",aiPlannerDisclaimer:"AI मार्गदर्शन सामान्य मौसमी उदाहरण हैं। स्थानीय कृषि विज्ञान केंद्र या अधिकारी की सलाह से निर्णय लें।",plantProtection:"AI पौध सुरक्षा · निदान",pestGuide:"AI कीट व रोग विश्लेषक",pestIntro:"पत्ती की फोटो अपलोड करें या अपनी फसल और लक्षण चुनकर तुरंत AI-आधारित कीट व रोग विश्लेषण प्राप्त करें।",observedSymptom:"दिखने वाला लक्षण",analyzeSymptomsBtn:"फसल व लक्षण का विश्लेषण करें",takePhotoLabel:"📷 पत्ती की फोटो लें",uploadGalleryLabel:"🖼 गैलरी से अपलोड करें",removePhotoLabel:"फोटो हटाएँ",viewGuidance:"सलाह देखें",pestHint:"AI कीट व रोग विश्लेषण चलाने के लिए पत्ती की फोटो अपलोड करें या ऊपर लक्षण चुनें।",pestDisclaimer:"AI विश्लेषक के परिणाम केवल प्रारंभिक मार्गदर्शन हैं, प्रयोगशाला पुष्टि नहीं। उपचार से पहले स्थानीय KVK या कृषि अधिकारी से सलाह लें।",supportForFarmers:"किसानों के लिए सहायता",governmentSchemes:"सरकारी योजनाएँ और संसाधन",schemeKisan:"पात्र किसान परिवारों के लिए आधिकारिक जानकारी और सेवाएँ।",schemeInsurance:"फसल बीमा की जानकारी और किसान सेवाएँ।",schemeSoil:"मिट्टी जाँच और सॉइल हेल्थ कार्ड सेवाओं की जानकारी।",schemeDisclaimer:"पात्रता और लाभ बदल सकते हैं। आधिकारिक पोर्टल पर पुष्टि करें।",footerText:"कृषि जानकारी को आसानी से उपलब्ध कराने के लिए बनाया गया।",backTop:"ऊपर जाएँ ↑",farmerAccount:"किसान खाता",farmerAccountTitle:"किसान खाता",accountSignInHint:"प्रोफ़ाइल के लिए साइन इन करें",marketIntro:"राज्य और फसल के अनुसार मंडी थोक भावों की तुलना करें। ये प्रति क्विंटल दैनिक रिपोर्ट हैं, इसलिए बिक्री से पहले रिपोर्ट की तारीख जाँच लें।",marketEmptyHint:"भाव देखने के लिए राज्य और फसल चुनें।",symOptAuto:"फोटो से स्वतः पहचानें / सामान्य जाँच",symOptSpots:"पत्तियों पर भूरे या काले धब्बे",symOptYellowing:"शिराओं के बीच पीलापन या हल्की पत्तियाँ",symOptCurl:"मुड़ी हुई पत्तियाँ या छोटे रस चूसक कीट",symOptHoles:"चबाए हुए छेद, कटे किनारे या इल्लियाँ",symOptPowdery:"सफेद चूर्ण जैसी परत या फफूंदी",symOptWilt:"अचानक मुरझाना या तना सड़न",chipSpots:"🍂 पत्ती धब्बे",chipYellowing:"💛 पीलापन",chipCurl:"🌀 पत्ती मुड़ना / माहू",chipHoles:"🐛 इल्ली / छेद",chipPowdery:"❄️ चूर्णिल आसिता",chipWilt:"🥀 मुरझाना / सड़न",selectedLeafPhoto:"चुनी गई पत्ती की फोटो",visualScanHint:"पत्ती का विज़ुअल स्कैन पूरा हुआ। आप ऊपर फसल या लक्षण बदल सकते हैं।",schemeKusum:"कृषि बिजली आवश्यकताओं के लिए सोलर पंप और सौर ऊर्जा सहायता की जानकारी।",schemeEnam:"कृषि जिंसों और भाग लेने वाली मंडियों के लिए इलेक्ट्रॉनिक राष्ट्रीय बाजार मंच।",schemeInfra:"फसल कटाई के बाद की संरचना और सामुदायिक कृषि परियोजनाओं हेतु वित्तपोषण जानकारी।",schemeNatural:"प्राकृतिक खेती के लिए सरकारी सहायता और प्रशिक्षण संसाधनों की जानकारी।",officialWebsite:"अधिकारिक वेबसाइट ↗",brandTagline:"रैतुमित्र · आपका कृषि साथी",weatherPlaceholder:"गाँव या शहर का नाम लिखें (जैसे विशाखापट्टनम)",marketEyebrow:"AGMARKNET · किसान बाजार जानकारी",marketStateLabel:"राज्य",marketCommodityLabel:"फसल",marketSearchBtn:"भाव देखें",thMarket:"मंडी",thDistrict:"जिला",thVariety:"किस्म",thMin:"न्यूनतम",thModal:"मॉडल",thMax:"अधिकतम",thDate:"दिनांक",marketSourceNote:"स्रोत: <a href=\"https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi\" target=\"_blank\" rel=\"noopener\">भारत सरकार ओपन डेटा (AGMARKNET)</a>, पब्लिक API के माध्यम से। ये दैनिक मंडी थोक भाव हैं।",cropRice:"धान (चावल)",cropWheat:"गेहूँ",cropMaize:"मक्का",cropCotton:"कपास",cropGroundnut:"मूँगफली",cropVeg:"सब्जियाँ / मिर्च",cropPulses:"दलहन",soilPhLabel:"pH (0–14)",soilNLabel:"नाइट्रोजन (kg/ha)",soilPLabel:"फॉस्फोरस (kg/ha)",soilKLabel:"पोटाश (kg/ha)",seasonKharif:"खरीफ (मानसून)",seasonRabi:"रबी (सर्दियाँ)",seasonZaid:"जायद (मार्च–जून)",schemeTitleKisan:"पीएम-किसान (PM-KISAN)",schemeTitleFasal:"पीएम फसल बीमा योजना",schemeTitleShc:"सॉइल हेल्थ कार्ड",schemeTitleKusum:"पीएम-कुसुम (PM-KUSUM)",schemeTitleEnam:"ई-नाम (e-NAM)",schemeTitleInfra:"कृषि अवसंरचना कोष",schemeTitleNatural:"राष्ट्रीय प्राकृतिक खेती मिशन",phName:"आपका नाम",phMobile:"10 अंकों का मोबाइल नंबर",phPassword:"कम से कम 4 अक्षर",welcomeBack:"वापस स्वागत है",authIntro:"इस डिवाइस पर डेमो प्रोफ़ाइल बनाएँ या लॉगिन करें।",login:"लॉगिन",register:"रजिस्टर",fullName:"पूरा नाम",mobileNumber:"मोबाइल नंबर",password:"पासवर्ड",logout:"लॉग आउट",authWarning:"केवल डेमो: विवरण इसी ब्राउज़र में सहेजे जाते हैं। असली पासवर्ड या संवेदनशील जानकारी न डालें।"
   }
 };
 let currentLanguage = "en";
@@ -93,7 +93,54 @@ const machineryTranslations = {
     machineryDemoDisclaimer:"केवल डेमो उद्देश्य के लिए: यह चित्र मशीन के सामान्य उपयोग को दिखाता है। किराये या खरीद से पहले स्थानीय मॉडल, दरें और KVK सलाह जाँचें।"
   }
 };
-function t(key){ return translations[currentLanguage]?.[key] || droneTranslations[currentLanguage]?.[key] || machineryTranslations[currentLanguage]?.[key] || translations.en[key] || droneTranslations.en[key] || machineryTranslations.en[key] || key; }
+const pesticideTranslations = {
+  en: {
+    pesticideNav:"AI Medicine Analyzer",pesticideEyebrow:"UNDERSTAND YOUR CROP MEDICINE",pesticideTitle:"AI Medicine Analyzer",
+    pesticideIntro:"Enter the active ingredient printed on a bottle, or attach a label photo. Learn what the product is generally used for and what to verify on its label before use.",
+    pesticideTargetLabel:"Target problem",pesticideTypeLabel:"Medicine preference",pesticideQueryLabel:"Medicine name / active ingredient",
+    pesticideQueryPh:"e.g. Mancozeb, Imidacloprid, Trichoderma",analyzePesticideBtn:"Identify this medicine",
+    medOptFungal:"Fungal spots, blast, or blight",medOptSucking:"Sucking pests (aphids, thrips, whiteflies)",medOptCaterpillar:"Caterpillars, pod or stem borers",
+    medOptMildew:"Powdery or downy mildew",medOptWilt:"Root rot or soil-borne wilt",medOptWeed:"Weeds (grassy or broadleaf)",
+    medPrefIntegrated:"Integrated (Bio + Registered)",medPrefBio:"Bio / Organic & Botanical only",medPrefConv:"Registered active ingredients",
+    medChipNeem:"🌿 Neem / Azadirachtin",medChipFungal:"🍄 Fungal / Mancozeb",medChipSucking:"🪲 Sucking / Imidacloprid",
+    medChipCaterpillar:"🐛 Caterpillars / Bt & Coragen",medChipBio:"🦠 Trichoderma / Bio-shield",medChipWeed:"🌾 Weed management",
+    takeLabelPhoto:"📷 Scan bottle / label",uploadLabelPhoto:"🖼 Upload label photo",selectedLabelPhoto:"Selected medicine label photo",
+    labelPhotoHint:"Label photo attached. This demo does not read label text; type the active ingredient shown on the label above.",
+    pesticideHint:"Enter a medicine name or active ingredient to learn its general use and label safety checks.",
+    pesticideDisclaimer:"General reference only, not a diagnosis or product recommendation. Use a product only if its label lists your crop and target; follow the label dose, safety directions, and harvest waiting period, and ask your local KVK if unsure."
+  },
+  te: {
+    pesticideNav:"AI పంట మందుల విశ్లేషణ",pesticideEyebrow:"పంట మందుల గురించి తెలుసుకోండి",pesticideTitle:"AI పంట మందుల విశ్లేషణ",
+    pesticideIntro:"పంట, సమస్య లేదా మందు పేరు ఆధారంగా సురక్షితమైన మందుల రకాలు, జీవ నియంత్రణ (Bio-control), విషపూరిత రంగు త్రిభుజం మరియు పిచికారీ భద్రతా నియమాలను తెలుసుకోండి.",
+    pesticideTargetLabel:"లక్ష్య సమస్య",pesticideTypeLabel:"మందుల ప్రాధాన్యత",pesticideQueryLabel:"మందు / మూల పదార్థం పేరు (ఐచ్ఛికం)",
+    pesticideQueryPh:"ఉదా. వేప నూనె, మాంకోజెబ్, ఇమిడాక్లోప్రిడ్, ట్రైకోడెర్మా",analyzePesticideBtn:"మందు & భద్రతను విశ్లేషించండి",
+    medOptFungal:"ఆకు మచ్చలు, బ్లాస్ట్ లేదా బ్లైట్ (ఫంగల్)",medOptSucking:"రసం పీల్చే పురుగులు (పేనుబంక, తామర, తెల్లదోమ)",medOptCaterpillar:"గొంగళి పురుగులు, కాయ లేదా కాండం తొలుచు పురుగులు",
+    medOptMildew:"బూజు తెగులు (పౌడరీ / డౌనీ మిల్డ్యూ)",medOptWilt:"వేరు కుళ్లు లేదా వాడు తెగులు",medOptWeed:"కలుపు మొక్కలు (గడ్డి / వెడల్పాటి కలుపు)",
+    medPrefIntegrated:"సమీకృత పద్ధతి (బయో + సిఫారసు మందులు)",medPrefBio:"జీవ / సేంద్రీయ మందులు మాత్రమే",medPrefConv:"నమోదిత రసాయన మూల పదార్థాలు",
+    medChipNeem:"🌿 వేప నూనె / అజాడిరాక్టిన్",medChipFungal:"🍄 ఫంగల్ / మాంకోజెబ్",medChipSucking:"🪲 రసం పురుగులు / ఇమిడాక్లోప్రిడ్",
+    medChipCaterpillar:"🐛 గొంగళి / Bt & కోరాజెన్",medChipBio:"🦠 ట్రైకోడెర్మా / బయో రక్షణ",medChipWeed:"🌾 కలుపు నియంత్రణ",
+    takeLabelPhoto:"📷 బాటిల్ / లేబుల్ ఫోటో తీయండి",uploadLabelPhoto:"🖼 లేబుల్ ఫోటో అప్‌లోడ్",selectedLabelPhoto:"ఎంచుకున్న మందు లేబుల్ ఫోటో",
+    labelPhotoHint:"లేబుల్ ఫోటో జోడించబడింది. పైన మందు పేరు టైప్ చేయండి లేదా సమస్యను ఎంచుకుని భద్రతా సూచనలు చూడండి.",
+    pesticideHint:"మందు పేరు లేదా దాని మూల పదార్థాన్ని నమోదు చేసి, సాధారణ ఉపయోగం మరియు భద్రతా సూచనలు తెలుసుకోండి.",
+    pesticideDisclaimer:"ఇది విద్యాపరమైన భద్రతా మార్గదర్శకం మాత్రమే, అధికారిక సిఫారసు కాదు. పిచికారీకి ముందు CIBRC ఆమోదించిన లేబుల్, వేచి ఉండే సమయం (PHI), PPE ధరించడం మరియు స్థానిక KVK లేదా వ్యవసాయ అధికారి సలహా తప్పనిసరిగా పాటించండి."
+  },
+  hi: {
+    pesticideNav:"AI फसल दवा विश्लेषक",pesticideEyebrow:"फसल की दवा को समझें",pesticideTitle:"AI फसल दवा विश्लेषक",
+    pesticideIntro:"फसल, समस्या या सक्रिय तत्व के नाम के अनुसार सुरक्षित दवा श्रेणियाँ, जैव-नियंत्रण विकल्प, विषाक्तता रंग संकेत और छिड़काव सुरक्षा नियम देखें।",
+    pesticideTargetLabel:"लक्षित समस्या",pesticideTypeLabel:"दवा की प्राथमिकता",pesticideQueryLabel:"दवा / सक्रिय तत्व (वैकल्पिक)",
+    pesticideQueryPh:"जैसे नीम तेल, मैंकोज़ेब, इमिडाक्लोप्रिड, ट्राइकोडर्मा",analyzePesticideBtn:"कीटनाशक और सुरक्षा विश्लेषण करें",
+    medOptFungal:"फफूंद धब्बे, ब्लास्ट या झुलसा",medOptSucking:"रस चूसक कीट (माहू, थ्रिप्स, सफेद मक्खी)",medOptCaterpillar:"इल्ली, फली या तना छेदक",
+    medOptMildew:"चूर्णिल आसिता या मृदुरोमिल आसिता",medOptWilt:"जड़ सड़न या उकठा रोग",medOptWeed:"खरपतवार (सँकरी या चौड़ी पत्ती)",
+    medPrefIntegrated:"समेकित (जैव + पंजीकृत)",medPrefBio:"केवल जैव / जैविक और वनस्पति",medPrefConv:"पंजीकृत सक्रिय तत्व",
+    medChipNeem:"🌿 नीम तेल / अज़ादिरेक्टिन",medChipFungal:"🍄 फफूंद / मैंकोज़ेब",medChipSucking:"🪲 रस चूसक / इमिडाक्लोप्रिड",
+    medChipCaterpillar:"🐛 इल्ली / Bt व क्लोरैंट्रानिलिप्रोल",medChipBio:"🦠 ट्राइकोडर्मा / जैव सुरक्षा",medChipWeed:"🌾 खरपतवार नियंत्रण",
+    takeLabelPhoto:"📷 बोतल / लेबल फोटो लें",uploadLabelPhoto:"🖼 लेबल फोटो अपलोड करें",selectedLabelPhoto:"चयनित दवा लेबल फोटो",
+    labelPhotoHint:"लेबल फोटो जुड़ गई है। सुरक्षा मार्गदर्शन देखने के लिए ऊपर सक्रिय तत्व का नाम लिखें या समस्या चुनें।",
+    pesticideHint:"दवा का नाम या सक्रिय तत्व लिखकर उसका सामान्य उपयोग और सुरक्षा जाँचें जानें।",
+    pesticideDisclaimer:"यह केवल शैक्षिक सुरक्षा मार्गदर्शिका है, आधिकारिक प्रिस्क्रिप्शन नहीं। छिड़काव से पहले CIBRC-अनुमोदित लेबल, प्रतीक्षा अवधि (PHI), सुरक्षा उपकरण (PPE) और स्थानीय KVK या कृषि अधिकारी की सलाह अवश्य लें।"
+  }
+};
+function t(key){ return translations[currentLanguage]?.[key] || droneTranslations[currentLanguage]?.[key] || machineryTranslations[currentLanguage]?.[key] || pesticideTranslations[currentLanguage]?.[key] || translations.en[key] || droneTranslations.en[key] || machineryTranslations.en[key] || pesticideTranslations.en[key] || key; }
 function applyLanguage(lang){
   currentLanguage = lang;
   try { localStorage.setItem("smartKrushiLang", lang); } catch {}
@@ -123,7 +170,6 @@ function applyLanguage(lang){
         : `Updated from Open-Meteo. ${latestWeather.timeLabel} local time.`;
     }
   }
-  if (typeof analyzeSoilHealth === "function") analyzeSoilHealth(false);
   if (typeof renderMarketStatusText === "function") renderMarketStatusText();
   if (typeof lastMarketRecords !== "undefined" && !lastMarketRecords.length) renderMarketPriceRows([]);
   const pestResult = $("pestResult");
@@ -132,6 +178,7 @@ function applyLanguage(lang){
     showPestMessage(t("pestHint"));
   }
   renderAiSeasonPlan();
+  if (typeof lastPesticideAnalysis === "object" && lastPesticideAnalysis) renderPesticideAnalysis(lastPesticideAnalysis);
   if (typeof activeDemoPreview === "object" && activeDemoPreview) renderDemoModal(activeDemoPreview.group, activeDemoPreview.key);
 }
 $("languageSelect").addEventListener("change", e => applyLanguage(e.target.value));
@@ -174,127 +221,6 @@ async function loadWeather(city){
 }
 $("weatherForm").addEventListener("submit",e=>{e.preventDefault();loadWeather($("weatherCity").value.trim());});
 loadWeather("Visakhapatnam");
-
-// Soil Health Card (SHC) 12-parameter summary & indicative fertilizer estimator.
-const cropNpkPerAcreKg = {
-  rice: { n: 48, p: 24, k: 20, label: "Rice (Paddy)", labelTe: "వరి (ధాన్యం)" },
-  wheat: { n: 48, p: 24, k: 16, label: "Wheat", labelTe: "గోధుమ" },
-  maize: { n: 50, p: 24, k: 20, label: "Maize", labelTe: "మొక్కజొన్న" },
-  cotton: { n: 40, p: 20, k: 20, label: "Cotton", labelTe: "పత్తి" },
-  groundnut: { n: 10, p: 20, k: 16, label: "Groundnut", labelTe: "వేరుశనగ" },
-  vegetables: { n: 45, p: 25, k: 25, label: "Vegetables / Chilli", labelTe: "కూరగాయలు / మిరప" },
-  pulses: { n: 10, p: 20, k: 10, label: "Pulses", labelTe: "పప్పుధాన్యాలు" }
-};
-function analyzeSoilHealth(showValidationToast = false) {
-  const isTe = currentLanguage === "te";
-  const cropKey = $("soilCrop")?.value || "rice";
-  const area = +($("soilArea")?.value || 1);
-  const ph = +$("soilPh").value;
-  const ec = +($("soilEc")?.value ?? 0.45);
-  const oc = +($("soilOc")?.value ?? 0.55);
-  const n = +$("soilN").value;
-  const p = +$("soilP").value;
-  const k = +$("soilK").value;
-  const s = +($("soilS")?.value || 0);
-  const zn = +($("soilZn")?.value || 0);
-  const fe = +($("soilFe")?.value || 0);
-  const cu = +($("soilCu")?.value || 0);
-  const mn = +($("soilMn")?.value || 0);
-  const b = +($("soilB")?.value || 0);
-
-  if (ph < 0 || ph > 14 || area <= 0 || [ec, oc, n, p, k, s, zn, fe, cu, mn, b].some(v => v < 0 || Number.isNaN(v))) {
-    if (showValidationToast) showToast(isTe ? "సరైన సాయిల్ హెల్త్ కార్డ్ విలువలను నమోదు చేయండి." : "Enter valid non-negative Soil Health Card values.");
-    return;
-  }
-
-  const band3 = (val, low, high) => val < low
-    ? { label: isTe ? "తక్కువ" : "Low", tone: "low", factor: 1.25 }
-    : val > high ? { label: isTe ? "అధికం" : "High", tone: "high", factor: 0.75 }
-    : { label: isTe ? "మధ్యస్థం" : "Medium", tone: "ok", factor: 1.0 };
-  const microStatus = (val, threshold) => val < threshold
-    ? { label: isTe ? "లోపం" : "Deficient", tone: "low" }
-    : { label: isTe ? "సరిపడా" : "Sufficient", tone: "ok" };
-
-  const phStatus = ph < 5.5
-    ? { label: isTe ? "ఆమ్ల" : "Acidic", tone: "low" }
-    : ph > 7.5 ? { label: isTe ? "క్షార" : "Alkaline", tone: "low" }
-    : { label: isTe ? "తటస్థ" : "Neutral", tone: "ok" };
-  const ecStatus = ec <= 1.0
-    ? { label: isTe ? "సాధారణం" : "Normal", tone: "ok" }
-    : ec <= 2.0 ? { label: isTe ? "కొద్దిగా ఉప్పు" : "Slightly Saline", tone: "warn" }
-    : { label: isTe ? "అధిక ఉప్పు" : "High Salinity", tone: "low" };
-  const ocStatus = band3(oc, 0.5, 0.75);
-  const nStatus = band3(n, 280, 560);
-  const pStatus = band3(p, 10, 25);
-  const kStatus = band3(k, 110, 280);
-
-  const checks = [
-    { code: "pH", val: ph.toFixed(1), ...phStatus },
-    { code: "EC", val: `${ec.toFixed(2)}`, ...ecStatus },
-    { code: "OC", val: `${oc.toFixed(2)}%`, ...ocStatus },
-    { code: "N", val: `${Math.round(n)}`, ...nStatus },
-    { code: "P", val: `${Math.round(p)}`, ...pStatus },
-    { code: "K", val: `${Math.round(k)}`, ...kStatus },
-    { code: "S", val: `${s.toFixed(1)}`, ...microStatus(s, 10) },
-    { code: "Zn", val: `${zn.toFixed(2)}`, ...microStatus(zn, 0.6) },
-    { code: "Fe", val: `${fe.toFixed(1)}`, ...microStatus(fe, 4.5) },
-    { code: "Cu", val: `${cu.toFixed(2)}`, ...microStatus(cu, 0.2) },
-    { code: "Mn", val: `${mn.toFixed(1)}`, ...microStatus(mn, 2.0) },
-    { code: "B", val: `${b.toFixed(2)}`, ...microStatus(b, 0.5) }
-  ];
-
-  const okCount = checks.filter(c => c.tone === "ok" || c.tone === "high").length;
-  const score = Math.round((okCount / checks.length) * 100);
-  const scoreTier = isTe
-    ? (score >= 80 ? "మంచి / సమతుల్య నేల" : score >= 55 ? "మధ్యస్థం · ప్రత్యేక శ్రద్ధ అవసరం" : "నేల సవరణ అవసరం")
-    : (score >= 80 ? "Good / Balanced" : score >= 55 ? "Moderate · Needs Targeted Care" : "Needs Soil Correction");
-
-  const base = cropNpkPerAcreKg[cropKey] || cropNpkPerAcreKg.rice;
-  const reqN = base.n * nStatus.factor * area;
-  const reqP = base.p * pStatus.factor * area;
-  const reqK = base.k * kStatus.factor * area;
-  const dapKg = Math.round(reqP / 0.46);
-  const nFromDap = dapKg * 0.18;
-  const ureaKg = Math.max(0, Math.round((reqN - nFromDap) / 0.46));
-  const mopKg = Math.round(reqK / 0.60);
-
-  const notes = [];
-  if (ph < 5.5) notes.push(isTe ? "ఆమ్ల నేల (pH తక్కువ): వ్యవసాయ సున్నం అవసరమా అని మట్టి పరీక్ష కేంద్రంలో తనిఖీ చేయండి." : "Acidic pH: check with a soil lab whether agricultural lime is needed.");
-  else if (ph > 7.5) notes.push(isTe ? "క్షార నేల (pH ఎక్కువ): ల్యాబ్ సలహా మేరకు జిప్సం మరియు సేంద్రీయ ఎరువులు వాడండి." : "Alkaline pH: consider gypsum (if sodic) and organic matter, per lab advice.");
-  if (ec > 1.0) notes.push(isTe ? "EC ఎక్కువగా ఉంది: పొలంలో మురుగు నీరు పోయేలా చూసి, ఉప్పు నీటి సాగును తగ్గించండి." : "Elevated EC: ensure good drainage and avoid excess saline irrigation water.");
-  if (oc < 0.5) notes.push(isTe ? "సేంద్రీయ కర్బనం తక్కువ: ఎకరాకు 4–5 టన్నుల పశువుల ఎరువు, కంపోస్ట్ లేదా పచ్చిరొట్ట వేయండి." : "Low Organic Carbon: incorporate 4–5 tonnes/acre FYM, compost, or green manure.");
-  const deficientMicro = checks.slice(6).filter(c => c.tone === "low").map(c => c.code);
-  if (deficientMicro.length) notes.push(isTe ? `సూక్ష్మ పోషకాల లోపం (${deficientMicro.join(", ")}): KVK సూచన మేరకు మోతాదు వేయండి.` : `Deficient secondary/micro-nutrients (${deficientMicro.join(", ")}): confirm targeted dosage with your KVK.`);
-  if (!notes.length) notes.push(isTe ? "ప్రధాన నేల ప్రమాణాలు సాధారణ స్థాయిలో ఉన్నాయి—సేంద్రీయ ఎరువు కొనసాగిస్తూ NPKను విడతలుగా వేయండి." : "Core soil parameters are within standard ranges—maintain organic matter and split NPK doses.");
-
-  const result = $("soilResult");
-  result.innerHTML = `
-    <div class="soil-report">
-      <div class="soil-report-head">
-        <div>
-          <strong>${isTe ? `SHC సారాంశం · ${base.labelTe} (${area} ఎకరాలు)` : `SHC Summary · ${base.label} (${area} ac)`}</strong>
-          <span>${scoreTier}</span>
-        </div>
-        <span class="soil-score-pill">${score}/100</span>
-      </div>
-      <div class="soil-param-grid">
-        ${checks.map(c => `<div class="soil-chip is-${c.tone}"><b>${c.code}</b><span>${c.val}</span><small>${c.label}</small></div>`).join("")}
-      </div>
-      <div class="soil-fert-box">
-        <strong>${isTe ? `సూచనాత్మక ఎరువుల అంచనా (${area} ఎకరాలు · అవగాహన కోసం మాత్రమే)` : `Indicative fertilizer estimate (${area} ac · educational only)`}</strong>
-        <div class="soil-fert-row">
-          <div><span>${isTe ? "యూరియా" : "Urea"}</span><b>${ureaKg} ${isTe ? "కిలోలు" : "kg"}</b></div>
-          <div><span>${isTe ? "డీఏపీ (DAP)" : "DAP"}</span><b>${dapKg} ${isTe ? "కిలోలు" : "kg"}</b></div>
-          <div><span>${isTe ? "ఎంఓపీ (MOP)" : "MOP"}</span><b>${mopKg} ${isTe ? "కిలోలు" : "kg"}</b></div>
-        </div>
-      </div>
-      <ul class="soil-advice-list">${notes.map(item => `<li>${item}</li>`).join("")}</ul>
-    </div>
-  `;
-}
-$("soilForm").addEventListener("submit", e => { e.preventDefault(); analyzeSoilHealth(true); });
-$("soilCrop")?.addEventListener("change", () => analyzeSoilHealth(false));
-analyzeSoilHealth(false);
 
 // Farm economics estimate.
 function calculateProfit(){
@@ -673,7 +599,7 @@ const pestDiseaseCatalog = {
       ],
       problem: "Nutrient deficiency or root-zone stress caused by extreme soil pH, waterlogging, or drought.",
       solutions: [
-        "Run the Soil Health Calculator above using your SHC report to check pH, N, Zn, and Fe.",
+        "Use your Soil Health Card or consult your local KVK to review soil nutrients.",
         "Ensure proper drainage and apply well-rotted compost or KVK-recommended foliar nutrition."
       ],
       guidance: {
@@ -1016,7 +942,7 @@ const pestResultTe = {
   "Yellowing between green leaf veins (interveinal chlorosis) or uniform pale foliage": "ఆకుపచ్చ ఈనెల మధ్య పసుపు రంగు రావడం లేదా మొత్తం ఆకు పాలిపోవడం.",
   "Patchy low vigor without distinct fungal spore rings or insect chewing": "శిలీంధ్ర మచ్చలు లేదా పురుగులు కొరికిన ఆనవాళ్లు లేకుండా అక్కడక్కడ పెరుగుదల తగ్గడం.",
   "Nutrient deficiency or root-zone stress caused by extreme soil pH, waterlogging, or drought.": "నేల pH ఎక్కువ/తక్కువ కావడం, నీరు నిల్వ ఉండటం లేదా బెట్ట వల్ల వేర్లు పోషకాలను తీసుకోలేకపోవడం.",
-  "Run the Soil Health Calculator above using your SHC report to check pH, N, Zn, and Fe.": "మీ SHC నివేదికతో పై నేల ఆరోగ్య కాలిక్యులేటర్‌లో pH, N, Zn, Fe స్థితిని తనిఖీ చేయండి.",
+  "Use your Soil Health Card or consult your local KVK to review soil nutrients.": "మీ SHC నివేదికతో పై నేల ఆరోగ్య కాలిక్యులేటర్‌లో pH, N, Zn, Fe స్థితిని తనిఖీ చేయండి.",
   "Ensure proper drainage and apply well-rotted compost or KVK-recommended foliar nutrition.": "నీరు బయటకు వెళ్లేలా చూసి, బాగా కుళ్లిన కంపోస్ట్ లేదా KVK సూచించిన పోషకాలను పిచికారీ చేయండి.",
 
   // Curl - Chilli
@@ -1302,6 +1228,515 @@ $("removePlantImage").addEventListener("click", () => {
     document.querySelectorAll(".symptom-chip").forEach(b => b.classList.remove("active"));
     showPestMessage(t("pestHint"));
   }
+});
+
+// AI Medicine Analyzer (local active-ingredient reference guide)
+let lastPesticideAnalysis = null;
+let currentPesticideImageUrl = "";
+let pesticideOcrWorkerPromise = null;
+let pesticidePhotoScanId = 0;
+let lastPesticideOcrText = "";
+let pesticideDemoMode = false;
+
+const pesticideKnowledgeBase = {
+  neem: {
+    match: /(neem|azadirachtin|nimbecidine|వేప|అజాడిరాక్టిన్|नीम)/i,
+    band: "green",
+    bandLabel: { en: "Green Triangle · Botanical / Low Toxicity", te: "ఆకుపచ్చ త్రిభుజం · తక్కువ విషపూరితం (వృక్షజన్య)", hi: "हरा त्रिकोण · कम विषाक्तता (वनस्पति)" },
+    category: { en: "Botanical Bio-Insecticide", te: "వృక్షజన్య జీవ పురుగుమందు", hi: "वानस्पतिक जैव-कीटनाशक" },
+    title: { en: "Azadirachtin / Neem Oil (Botanical Repellent)", te: "అజాడిరాక్టిన్ / వేప నూనె (సహజ నివారిణి)", hi: "अज़ादिरेक्टिन / नीम तेल" },
+    targets: {
+      en: ["Early-stage aphids, whiteflies, thrips, jassids, and young chewing larvae."],
+      te: ["ప్రారంభ దశలోని పేనుబంక, తెల్లదోమ, తామర పురుగులు మరియు చిన్న గొంగళి పురుగులు."]
+    },
+    options: {
+      en: [
+        "Bio-botanical option: Azadirachtin 1500 ppm or 3000 ppm neem-based emulsifiable formulations.",
+        "Works best as a preventive or early-threshold spray before pest populations multiply."
+      ],
+      te: [
+        "జీవ-వృక్షజన్య ఎంపిక: అజాడిరాక్టిన్ 1500 ppm లేదా 3000 ppm వేప ఆధారిత మందులు.",
+        "పురుగుల ఉధృతి పెరగకముందే ప్రారంభ దశలో పిచికారీ చేస్తే మెరుగైన ఫలితం ఉంటుంది."
+      ]
+    },
+    safety: {
+      en: [
+        "Spray during cool morning or evening hours to avoid leaf scorch and protect honeybees.",
+        "Do not mix indiscriminately with strong alkaline sprays (such as Bordeaux mixture) without a jar test.",
+        "Confirm label ppm strength and crop compatibility with your local KVK or dealer."
+      ],
+      te: [
+        "ఆకులు మాడిపోకుండా మరియు తేనెటీగల రక్షణ కోసం ఉదయం లేదా సాయంత్రం చల్లని వేళల్లో పిచికారీ చేయండి.",
+        "బోర్డో మిశ్రమం వంటి క్షార ద్రావణాలతో కలిపే ముందు పరీక్షించండి.",
+        "మీ పంటకు తగిన ppm మోతాదును KVK లేదా వ్యవసాయ అధికారి వద్ద నిర్ధారించుకోండి."
+      ]
+    }
+  },
+  bio: {
+    match: /(trichoderma|pseudomonas|beauveria|metarhizium|bacillus|\bbt\b|bio|ట్రైకోడెర్మా|బయో|ट्राइकोडर्मा)/i,
+    band: "green",
+    bandLabel: { en: "Green Triangle · Bio-Control Agent", te: "ఆకుపచ్చ త్రిభుజం · జీవ నియంత్రణ", hi: "हरा त्रिकोण · जैव-नियंत्रण" },
+    category: { en: "Microbial Bio-Shield", te: "సూక్ష్మజీవ రక్షణ మందు", hi: "सूक्ष्मजीव जैव-रक्षक" },
+    title: { en: "Trichoderma / Pseudomonas / Bt Bio-Formulations", te: "ట్రైకోడెర్మా / సూడోమోనాస్ / Bt జీవ మందులు", hi: "ट्राइकोडर्मा / स्यूडोमोनास / Bt जैव-दवाएँ" },
+    targets: {
+      en: ["Trichoderma & Pseudomonas target soil-borne wilt and root rot; Bacillus thuringiensis (Bt) & Beauveria target caterpillars and soft-bodied pests."],
+      te: ["ట్రైకోడెర్మా, సూడోమోనాస్ నేల ద్వారా వచ్చే వాడు మరియు వేరు కుళ్లు తెగుళ్లను నియంత్రిస్తాయి; Bt మరియు బ్యూవేరియా గొంగళి పురుగులపై పనిచేస్తాయి."]
+    },
+    options: {
+      en: [
+        "Seed treatment / soil drench with well-decomposed farmyard manure (FYM) for Trichoderma viride or Pseudomonas fluorescens.",
+        "Foliar spray of Bacillus thuringiensis (Bt) for young caterpillars without harming beneficial predators."
+      ],
+      te: [
+        "విత్తన శుద్ధి లేదా బాగా చివికిన పశువుల ఎరువుతో కలిపి ట్రైకోడెర్మా విరిడే లేదా సూడోమోనాస్ వాడకం.",
+        "మిత్ర పురుగులకు హాని కలగకుండా చిన్న గొంగళి పురుగుల నియంత్రణకు Bt పిచికారీ."
+      ]
+    },
+    safety: {
+      en: [
+        "Never tank-mix live bio-agents (Trichoderma, Pseudomonas, Bt) with chemical fungicides or bactericides.",
+        "Store bio-formulations away from direct sunlight and check expiry date & CFU count on the packet.",
+        "Verify strain suitability for your soil and crop with a KVK specialist."
+      ],
+      te: [
+        "ట్రైకోడెర్మా, సూడోమోనాస్, Bt వంటి జీవ మందులను రసాయన ఫంగిసైడ్లతో ఎప్పుడూ కలిపి పిచికారీ చేయవద్దు.",
+        "ఎండ తగలని చల్లని చోట నిల్వ చేసి ప్యాకెట్ గడువు తేదీ మరియు CFU వివరాలను చూడండి.",
+        "మీ నేల మరియు పంటకు సరైన రకాన్ని KVK నిపుణులతో నిర్ధారించుకోండి."
+      ]
+    }
+  },
+  fungal: {
+    match: /(mancozeb|carbendazim|tricyclazole|azoxystrobin|copper|hexaconazole|propiconazole|fungal|blight|blast|మాంకోజెబ్|ఫంగల్|मैंकोज़ेब)/i,
+    band: "blue",
+    bandLabel: { en: "Blue / Green Triangle · Check Exact Label", te: "నీలం / ఆకుపచ్చ త్రిభుజం · లేబుల్ చూడండి", hi: "नीला / हरा त्रिकोण · लेबल जाँचें" },
+    category: { en: "Fungicide & Disease Control", te: "ఫంగిసైడ్ · తెగుళ్ల నియంత్రణ", hi: "फफूंदनाशी मार्गदर्शन" },
+    title: { en: "Fungal Spot, Blast & Blight Management", te: "ఆకు మచ్చలు, బ్లాస్ట్ & బ్లైట్ నియంత్రణ మందులు", hi: "पत्ती धब्बा, ब्लास्ट व झुलसा प्रबंधन" },
+    targets: {
+      en: ["Leaf spots, paddy blast, sheath blight, anthracnose, and early/late blight."],
+      te: ["ఆకు మచ్చలు, వరి అగ్గితెగులు (బ్లాస్ట్), పొట్ట కుళ్లు మరియు ఆకు మాడు తెగుళ్లు."]
+    },
+    options: {
+      en: [
+        "Bio/preventive: Pseudomonas fluorescens or Copper-based protectants (where crop-safe).",
+        "Registered fungicide classes to verify with KVK: Contact protectants (Mancozeb) or systemic actives (Tricyclazole for paddy blast, Azoxystrobin / Tebuconazole blends) rotated to prevent resistance."
+      ],
+      te: [
+        "జీవ/నివారణ: సూడోమోనాస్ ఫ్లోరోసెన్స్ లేదా పంటకు సురక్షితమైన కాపర్ ఆధారిత రక్షణ మందులు.",
+        "KVK సలహాతో నిర్ధారించాల్సిన నమోదిత రకాలు: కాంటాక్ట్ మందులు (మాంకోజెబ్) లేదా సిస్టమిక్ మందులు (వరి బ్లాస్ట్‌కు ట్రైసైక్లాజోల్, అజాక్సిస్ట్రోబిన్) మార్చి మార్చి వాడాలి."
+      ]
+    },
+    safety: {
+      en: [
+        "Avoid repeating the exact same fungicide group (FRAC code) back-to-back to prevent fungal resistance.",
+        "Wear gloves, face mask, and full sleeves; maintain the label's Pre-Harvest Interval (PHI) before picking produce.",
+        "Remove severely infected leaves and avoid excess nitrogen fertilizer."
+      ],
+      te: [
+        "తెగుళ్లకు నిరోధక శక్తి పెరగకుండా ఒకే రకమైన ఫంగిసైడ్‌ను వరుసగా పదేపదే పిచికారీ చేయవద్దు.",
+        "చేతి తొడుగులు, మాస్క్, పూర్తి చేతుల దుస్తులు ధరించి, కోతకు ముందు వేచి ఉండే సమయం (PHI) పాటించండి.",
+        "ఎక్కువగా సోకిన ఆకులను తొలగించి, అధిక నత్రజని ఎరువులను తగ్గించండి."
+      ]
+    }
+  },
+  sucking: {
+    match: /(imidacloprid|thiamethoxam|acetamiprid|flonicamid|dimethoate|sucking|aphid|thrip|whitefly|ఇమిడాక్లోప్రిడ్|తామర|इमिडाक्लोप्रिड)/i,
+    band: "yellow",
+    bandLabel: { en: "Yellow / Blue Triangle · Pollinator Caution", te: "పసుపు / నీలం త్రిభుజం · తేనెటీగల జాగ్రత్త", hi: "पीला / नीला त्रिकोण · मधुमक्खी सावधानी" },
+    category: { en: "Sucking Pest Insecticide Guide", te: "రసం పీల్చే పురుగుల నియంత్రణ", hi: "रस चूसक कीट नियंत्रण" },
+    title: { en: "Aphids, Thrips, Whiteflies & Jassids Control", te: "పేనుబంక, తామర, తెల్లదోమ & పచ్చదోమ నియంత్రణ", hi: "माहू, थ्रिप्स व सफेद मक्खी नियंत्रण" },
+    targets: {
+      en: ["Sap-sucking insects that cause leaf curl, sticky honeydew, and viral spread (such as leaf curl virus or thrips necrosis)."],
+      te: ["ఆకు ముడత, తేనెమంచు మరియు వైరస్ వ్యాధులను వ్యాపింపజేసే రసం పీల్చే పురుగులు."]
+    },
+    options: {
+      en: [
+        "Start with yellow/blue sticky traps and Neem oil (Azadirachtin) or Beauveria bassiana at low pest counts.",
+        "If economic threshold is crossed, ask an agriculture officer about selective registered actives (e.g., Flonicamid or regulated neonicotinoids like Imidacloprid / Thiamethoxam where permitted for that crop)."
+      ],
+      te: [
+        "తక్కువ ఉధృతిలో పసుపు/నీలం జిగురు అట్టలు, వేప నూనె లేదా బ్యూవేరియా బస్సియానాతో ప్రారంభించండి.",
+        "నష్ట పరిమితి దాటితే మాత్రమే వ్యవసాయ అధికారి సలహాతో ఫ్లోనికామిడ్ లేదా పంటకు అనుమతించిన ఇమిడాక్లోప్రిడ్ / థయామెథాక్సామ్ వంటి మందులను పరిశీలించండి."
+      ]
+    },
+    safety: {
+      en: [
+        "CRITICAL BEE SAFETY: Avoid spraying neonicotinoids or broad insecticides during flowering when honeybees are active.",
+        "Check the color triangle on the bottle—never handle Yellow or Red triangle concentrates with bare hands.",
+        "Do not mix multiple sucking-pest insecticides together in one tank."
+      ],
+      te: [
+        "ముఖ్యమైన తేనెటీగల జాగ్రత్త: పూత దశలో తేనెటీగలు తిరిగే సమయంలో రసాయన పురుగుమందులు పిచికారీ చేయవద్దు.",
+        "బాటిల్‌పై ఉన్న విషపూరిత రంగు త్రిభుజాన్ని గమనించండి—పసుపు లేదా ఎరుపు రంగు మందులను చేతులతో తాకవద్దు.",
+        "రెండు మూడు రకాల పురుగుమందులను ఒకే ట్యాంక్‌లో కలపవద్దు."
+      ]
+    }
+  },
+  caterpillar: {
+    match: /(chlorantraniliprole|coragen|emamectin|spinosad|flubendiamide|caterpillar|borer|larva|కోరాజెన్|గొంగళి|क्लोरैंट्रानिलिप्रोल)/i,
+    band: "blue",
+    bandLabel: { en: "Green / Blue Triangle · Check Exact Label", te: "ఆకుపచ్చ / నీలం త్రిభుజం · లేబుల్ చూడండి", hi: "हरा / नीला त्रिकोण · लेबल जाँचें" },
+    category: { en: "Chewing Pest & Borer Guide", te: "గొంగళి & తొలుచు పురుగుల మందులు", hi: "इल्ली व छेदक नियंत्रण" },
+    title: { en: "Caterpillars, Pod Borers & Stem Borers", te: "గొంగళి పురుగులు, కాయ తొలుచు & కాండం తొలుచు పురుగులు", hi: "इल्ली, फली व तना छेदक प्रबंधन" },
+    targets: {
+      en: ["Fall armyworm, bollworms, fruit/pod borers, leaf folders, and stem borers."],
+      te: ["కత్తెర పురుగు (ఫాల్ ఆర్మీవార్మ్), పచ్చ పురుగు, కాయ తొలుచు పురుగు, ఆకు ముడత మరియు కాండం తొలుచు పురుగులు."]
+    },
+    options: {
+      en: [
+        "Bio-control: Pheromone traps + Trichogramma egg cards + Bacillus thuringiensis (Bt) or NPV for early larvae.",
+        "Registered active ingredients to confirm with KVK: Chlorantraniliprole, Emamectin benzoate, or Spinosad matched to crop stage and label dosage."
+      ],
+      te: [
+        "జీవ నియంత్రణ: లింగాకర్షక బుట్టలు + ట్రైకోగ్రామా కార్డులు + చిన్న లార్వాలకు Bt లేదా NPV ద్రావణం.",
+        "KVK సలహాతో నిర్ధారించాల్సిన నమోదిత మందులు: క్లోరాంట్రానిలిప్రోల్, ఎమామెక్టిన్ బెంజోయేట్ లేదా స్పైనోసాడ్."
+      ]
+    },
+    safety: {
+      en: [
+        "Target young larvae early; older caterpillars inside pods or stems are much harder to reach.",
+        "Use a calibrated hollow-cone or flat nozzle and direct spray toward whorls/pods where larvae feed.",
+        "Strictly follow Pre-Harvest Interval (PHI) before harvesting vegetables, chilli, or pulses."
+      ],
+      te: [
+        "పురుగులు చిన్న లార్వా దశలో ఉన్నప్పుడే నియంత్రించండి; కాయలు లేదా కాండం లోపలికి వెళ్లాక నియంత్రణ కష్టం.",
+        "సరైన నాజిల్ ఉపయోగించి మొవ్వు లేదా కాయల భాగంలో పిచికారీ చేయండి.",
+        "కూరగాయలు, మిరప, పప్పుధాన్యాల కోతకు ముందు వేచి ఉండే సమయం (PHI) తప్పకుండా పాటించండి."
+      ]
+    }
+  },
+  mildew: {
+    match: /(sulphur|sulfur|myclobutanil|penconazole|metalaxyl|mildew|గంధకం|బూజు|सल्फर)/i,
+    band: "green",
+    bandLabel: { en: "Green / Blue Triangle · Weather Check", te: "ఆకుపచ్చ / నీలం త్రిభుజం · వాతావరణ జాగ్రత్త", hi: "हरा / नीला त्रिकोण · मौसम सावधानी" },
+    category: { en: "Mildew & Sulphur Safety Guide", te: "బూజు తెగులు & గంధకం భద్రత", hi: "मिल्ड्यू व सल्फर सुरक्षा" },
+    title: { en: "Powdery & Downy Mildew Management", te: "పౌడరీ & డౌనీ మిల్డ్యూ (బూజు తెగులు) నియంత్రణ", hi: "चूर्णिल व मृदुरोमिल आसिता प्रबंधन" },
+    targets: {
+      en: ["White powdery patches (powdery mildew) or yellow angular spots with underside fuzz (downy mildew)."],
+      te: ["ఆకులపై తెల్లని పొడి మచ్చలు (పౌడరీ మిల్డ్యూ) లేదా ఆకు అడుగున బూజు (డౌనీ మిల్డ్యూ)."]
+    },
+    options: {
+      en: [
+        "Powdery mildew bio/protectant: Wettable Sulphur or Ampelomyces quisqualis / Potassium bicarbonate (verify crop tolerance).",
+        "Downy mildew differs from powdery mildew—verify exact disease with KVK before choosing oomycete-specific fungicides."
+      ],
+      te: [
+        "పౌడరీ మిల్డ్యూ రక్షణ: వెటబుల్ సల్ఫర్ (గంధకం) లేదా ఆమోదిత మందులు (పంట సున్నితత్వం తనిఖీ చేయండి).",
+        "డౌనీ మిల్డ్యూకు వేరే రకమైన మందులు అవసరం కాబట్టి KVK ద్వారా వ్యాధిని నిర్ధారించుకోండి."
+      ]
+    },
+    safety: {
+      en: [
+        "HEAT WARNING: Do not spray Wettable Sulphur when daytime temperatures exceed 32–35°C or within 14 days of oil sprays, as it can scorch leaves.",
+        "Improve airflow and avoid evening overhead irrigation."
+      ],
+      te: [
+        "ఎండ జాగ్రత్త: పగటి ఉష్ణోగ్రత 32–35°C దాటినప్పుడు లేదా నూనె మందులు కొట్టిన 14 రోజులలోపు సల్ఫర్ పిచికారీ చేస్తే ఆకులు మాడిపోతాయి.",
+        "పంటలో గాలి వెలుతురు ఉండేలా చూసి, సాయంత్రం పైనుండి నీరు చల్లడం తగ్గించండి."
+      ]
+    }
+  },
+  wilt: {
+    match: /(wilt|root rot|thiophanate|carbendazim|drench|వాడు|వేరు కుళ్లు|उकठा)/i,
+    band: "green",
+    bandLabel: { en: "Green / Blue Triangle · Soil Drench Focus", te: "ఆకుపచ్చ / నీలం త్రిభుజం · నేల శుద్ధి", hi: "हरा / नीला त्रिकोण · मृदा उपचार" },
+    category: { en: "Soil & Root Health Protection", te: "వేరు & నేల సంరక్షణ మందులు", hi: "जड़ व मृदा सुरक्षा" },
+    title: { en: "Root Rot & Soil-Borne Wilt Care", te: "వేరు కుళ్లు & వాడు తెగులు నివారణ", hi: "जड़ सड़न व उकठा नियंत्रण" },
+    targets: {
+      en: ["Sudden plant wilting, root browning, collar rot, and damping-off in seedlings."],
+      te: ["మొక్కలు అకస్మాత్తుగా వాడిపోవడం, వేర్లు కుళ్లడం మరియు నారు కుళ్లు తెగులు."]
+    },
+    options: {
+      en: [
+        "Preventive bio-shield: Trichoderma viride or Pseudomonas fluorescens applied with moist compost/FYM or seed treatment.",
+        "Drainage correction first; if severe fungal collar rot is confirmed by KVK, targeted root-zone drenching is preferred over foliar sprays."
+      ],
+      te: [
+        "నివారణ బయో పద్ధతి: ట్రైకోడెర్మా విరిడే లేదా సూడోమోనాస్‌ను తడి కంపోస్ట్/పశువుల ఎరువుతో కలిపి నేలలో వేయడం లేదా విత్తన శుద్ధి.",
+        "ముందుగా మురుగునీటి పారుదల సరిచేయండి; అవసరమైతే KVK సూచనతో వేరు భాగానికి డ్రెంచింగ్ చేయండి."
+      ]
+    },
+    safety: {
+      en: [
+        "Foliar sprays rarely fix root-zone wilt; confirm whether the cause is fungal rot, bacterial wilt, or waterlogging.",
+        "Uproot and destroy severely wilted plants away from irrigation channels."
+      ],
+      te: [
+        "ఆకులపై మందు కొట్టడం వల్ల వేరు కుళ్లు తగ్గదు; ఇది ఫంగల్, బ్యాక్టీరియా లేదా నీరు నిలవడం వల్ల వచ్చిందో నిర్ధారించుకోండి.",
+        "తీవ్రంగా వాడిన మొక్కలను పీకి సాగునీటి కాలువలకు దూరంగా నాశనం చేయండి."
+      ]
+    }
+  },
+  weed: {
+    match: /(herbicide|weed|pendimethalin|bispyribac|pretilachlor|glyphosate|2,4-d|కలుపు|खरपतवार)/i,
+    band: "blue",
+    bandLabel: { en: "Yellow / Blue Triangle · Drift & Crop Injury Risk", te: "పసుపు / నీలం త్రిభుజం · పంట నష్టం జాగ్రత్త", hi: "पीला / नीला त्रिकोण · फसल क्षति सावधानी" },
+    category: { en: "Herbicide & Weed Safety Guide", te: "కలుపు మందుల భద్రతా గైడ్", hi: "खरपतवारनाशी सुरक्षा गाइड" },
+    title: { en: "Selective & Non-Selective Weed Control", te: "కలుపు నియంత్రణ & హెర్బిసైడ్ జాగ్రత్తలు", hi: "खरपतवार प्रबंधन व सावधानियाँ" },
+    targets: {
+      en: ["Grassy weeds, sedges, and broadleaf weeds competing with young crops."],
+      te: ["లేత పంటతో పోటీపడే గడ్డి, తుంగ మరియు వెడల్పాటి ఆకు కలుపు మొక్కలు."]
+    },
+    options: {
+      en: [
+        "Mechanical / cultural first: Inter-cultivation, mulching, and timely hand weeding protect soil health.",
+        "Pre-emergence vs. post-emergence selective herbicides vary strictly by crop (for example, paddy vs. cotton vs. pulses)—always verify exact crop registration on the label."
+      ],
+      te: [
+        "ముందుగా యాంత్రిక పద్ధతులు: అంతరకృషి, మల్చింగ్ మరియు సమయానికి కలుపు తీత నేల ఆరోగ్యానికి మేలు చేస్తాయి.",
+        "పంటను బట్టి ప్రీ-ఎమర్జెన్స్ లేదా పోస్ట్-ఎమర్జెన్స్ కలుపు మందులు మారతాయి—లేబుల్‌పై మీ పంట పేరు ఉందో తప్పక చూడండి."
+      ]
+    },
+    safety: {
+      en: [
+        "DEDICATED SPRAYER RULE: Wash herbicide sprayers thoroughly with washing soda/clean water, or keep a separate sprayer so residue does not burn sensitive crops later.",
+        "Use a flood-jet / flat-fan nozzle with a protective hood on calm days to prevent spray drift onto crops.",
+        "Never apply non-selective herbicides (like Glyphosate) over standing green crops."
+      ],
+      te: [
+        "ప్రత్యేక స్ప్రేయర్ నియమం: కలుపు మందు కొట్టిన స్ప్రేయర్‌ను బాగా శుభ్రం చేయండి లేదా కలుపు మందుల కోసం వేరే స్ప్రేయర్ వాడండి.",
+        "గాలి లేని సమయంలో ఫ్లాట్-ఫ్యాన్ నాజిల్ మరియు హుడ్ వాడి పక్క పంటలపై పడకుండా చూడండి.",
+        "నాన్-సెలెక్టివ్ కలుపు మందులను పచ్చని పంటపై ఎప్పుడూ పిచికారీ చేయవద్దు."
+      ]
+    }
+  }
+};
+
+function resolvePesticideAnalysis() {
+  const query = ($("pesticideQuery")?.value || "").trim();
+
+  let matchedKey = null;
+  if (query) {
+    for (const [key, item] of Object.entries(pesticideKnowledgeBase)) {
+      if (item.match.test(query)) {
+        matchedKey = key;
+        break;
+      }
+    }
+  }
+
+  return {
+    key: matchedKey,
+    query,
+    demo: pesticideDemoMode,
+    hasLabelPhoto: Boolean(currentPesticideImageUrl)
+  };
+}
+
+function renderPesticideAnalysis(analysis) {
+  lastPesticideAnalysis = analysis;
+  const container = $("pesticideResult");
+  if (!container) return;
+
+  const item = pesticideKnowledgeBase[analysis.key] || pesticideKnowledgeBase.fungal;
+  const isTe = currentLanguage === "te";
+  const langKey = isTe ? "te" : "en";
+
+  container.replaceChildren();
+
+  if (!analysis.query) {
+    container.textContent = "Enter the medicine name or active ingredient printed on the bottle to see what it is generally used for.";
+    return;
+  }
+  if (!analysis.key) {
+    const unknown = document.createElement("div");
+    unknown.className = "pest-demo-notice";
+    unknown.setAttribute("role", "status");
+    const title = document.createElement("strong");
+    title.textContent = `Medicine not recognized: ${analysis.query}`;
+    const detail = document.createElement("span");
+    detail.textContent = "This local guide does not contain that name. Check the active ingredient on the label and ask your KVK or agricultural officer. Do not choose a product or dose based on a guess.";
+    unknown.append(title, detail);
+    container.append(unknown);
+    if (analysis.hasLabelPhoto) addPestResultSection(container, "About the label photo", "This demo displays the photo but does not read its text. Type the active ingredient shown on the label above.");
+    return;
+  }
+
+  const notice = document.createElement("div");
+  notice.className = "pest-demo-notice";
+  notice.setAttribute("role", "status");
+  const badge = document.createElement("strong");
+  badge.textContent = analysis.demo
+    ? "DEMO SAMPLE — NOT IDENTIFIED FROM YOUR PHOTO"
+    : isTe ? "AI మందు & భద్రతా విశ్లేషణ (విద్యాపరమైన గైడ్)" : "AI MEDICINE IDENTIFICATION (EDUCATIONAL GUIDE)";
+  const copy = document.createElement("span");
+  copy.textContent = isTe
+    ? "ఇది సాధారణ గుర్తింపు మాత్రమే. వాడే ముందు మీ పంటకు బాటిల్ లేబుల్‌లో అనుమతి ఉందో KVKతో నిర్ధారించండి."
+    : analysis.demo
+      ? "This is a sample result for Mancozeb to demonstrate the feature. It does not identify or describe the bottle photo."
+      : "General product information only. Check that your crop and target are listed on the bottle label, and confirm with your local KVK before use.";
+  notice.append(badge, copy);
+  container.append(notice);
+
+  const head = document.createElement("div");
+  head.className = "analyzer-report-head";
+  const titleWrap = document.createElement("div");
+  titleWrap.className = "analyzer-report-title";
+  const cat = document.createElement("span");
+  cat.className = "analyzer-type-tag";
+  cat.textContent = item.category[currentLanguage] || item.category.en;
+  const h3 = document.createElement("h3");
+  h3.textContent = item.title[currentLanguage] || item.title.en;
+  titleWrap.append(cat, h3);
+
+  const badges = document.createElement("div");
+  badges.className = "analyzer-badges";
+  const bandPill = document.createElement("span");
+  bandPill.className = `pesticide-band-pill is-${item.band || "blue"}`;
+  bandPill.textContent = item.bandLabel[currentLanguage] || item.bandLabel.en;
+  badges.append(bandPill);
+
+  if (analysis.query) {
+    const queryPill = document.createElement("span");
+    queryPill.className = "analyzer-conf-pill";
+    queryPill.textContent = isTe ? `శోధన: ${analysis.query}` : `Matched: ${analysis.query}`;
+    badges.append(queryPill);
+  }
+  head.append(titleWrap, badges);
+  container.append(head);
+
+  if (analysis.hasLabelPhoto) {
+    addPestResultSection(
+      container,
+      isTe ? "లేబుల్ ఫోటో తనిఖీ సూచన" : "Label photo check reminder",
+      isTe
+        ? "ఈ స్టాటిక్ డెమో బాటిల్ ఫోటోలోని అక్షరాలను స్వయంగా చదవదు (OCR). లేబుల్‌పై ఉన్న Active Ingredient పేరును పై బాక్స్‌లో టైప్ చేసి, రంగు త్రిభుజం మరియు గడువు తేదీని పరిశీలించండి."
+        : "This static demo does not run server OCR on bottle labels. Type the active ingredient printed on your bottle above and verify the toxicity color triangle and expiry date."
+    );
+  }
+
+  addPestResultSection(container, isTe ? "ఈ మందు సాధారణంగా దేనికి వాడతారు" : "What this medicine is generally used for", item.targets[langKey] || item.targets.en);
+  addPestResultSection(container, isTe ? "భద్రతా తనిఖీలు" : "Safety checks", item.safety[langKey] || item.safety.en);
+}
+
+function runPesticideAnalyzer() {
+  const analysis = resolvePesticideAnalysis();
+  renderPesticideAnalysis(analysis);
+}
+
+function appendPesticideOcrText() {
+  if (!lastPesticideOcrText) return;
+  const container = $("pesticideResult");
+  const details = document.createElement("details");
+  details.className = "pesticide-ocr-details";
+  const summary = document.createElement("summary");
+  summary.textContent = "Check text read from the bottle";
+  const text = document.createElement("p");
+  text.textContent = lastPesticideOcrText.slice(0, 1600);
+  details.append(summary, text);
+  container.append(details);
+}
+
+function showPesticideOcrStatus(message) {
+  const container = $("pesticideResult");
+  if (container) container.textContent = message;
+  const hint = $("pesticidePhotoHint");
+  if (hint) hint.textContent = message;
+}
+
+async function readPesticideBottleLabel(file, scanId) {
+  if (!window.Tesseract) {
+    showPesticideOcrStatus("Bottle text reader did not load. Check your internet connection, then reload and scan again.");
+    return;
+  }
+  showPesticideOcrStatus("Reading bottle label… The first scan may take a little longer while the text reader loads.");
+
+  try {
+    if (!pesticideOcrWorkerPromise) {
+      pesticideOcrWorkerPromise = window.Tesseract.createWorker("eng", 1, {
+        logger: status => {
+          if (scanId !== pesticidePhotoScanId || !$("pesticidePhotoHint")) return;
+          if (status.status === "recognizing text") {
+            $("pesticidePhotoHint").textContent = `Reading bottle label… ${Math.round((status.progress || 0) * 100)}%`;
+          }
+        }
+      });
+    }
+    const worker = await pesticideOcrWorkerPromise;
+    const result = await worker.recognize(file);
+    if (scanId !== pesticidePhotoScanId) return;
+
+    const ocrText = (result.data.text || "").replace(/\s+/g, " ").trim();
+    lastPesticideOcrText = ocrText;
+    let match = null;
+    for (const [key, item] of Object.entries(pesticideKnowledgeBase)) {
+      const found = ocrText.match(item.match);
+      if (found) {
+        match = { key, text: found[0] };
+        break;
+      }
+    }
+
+    if (match) {
+      $("pesticideQuery").value = match.text;
+      runPesticideAnalyzer();
+      appendPesticideOcrText();
+      if ($("pesticidePhotoHint")) $("pesticidePhotoHint").textContent = `Bottle text read. Possible match: ${match.text}. Check the read text and confirm it against the printed label.`;
+      return;
+    }
+
+    const container = $("pesticideResult");
+    container.replaceChildren();
+    const notice = document.createElement("div");
+    notice.className = "pest-demo-notice";
+    const title = document.createElement("strong");
+    title.textContent = ocrText ? "Bottle text read, but medicine not identified" : "Could not read the bottle text";
+    const copy = document.createElement("span");
+    copy.textContent = ocrText
+      ? "Check the text read below. If the active ingredient is visible, type it into the medicine name box and identify it."
+      : "Try a closer, well-lit photo with the label facing the camera, or type the active ingredient printed on the bottle.";
+    notice.append(title, copy);
+    container.append(notice);
+    appendPesticideOcrText();
+    if ($("pesticidePhotoHint")) $("pesticidePhotoHint").textContent = ocrText ? "Text read from label. Review it below and confirm the medicine name." : "No readable label text detected. Try a clearer photo.";
+  } catch (error) {
+    pesticideOcrWorkerPromise = null;
+    if (scanId !== pesticidePhotoScanId) return;
+    showPesticideOcrStatus("Could not read this label. Check your connection and try a clearer photo, or type the active ingredient above.");
+  }
+}
+
+$("pesticideAnalyzerForm")?.addEventListener("submit", e => {
+  e.preventDefault();
+  pesticideDemoMode = false;
+  runPesticideAnalyzer();
+});
+
+$("pesticideQuery")?.addEventListener("input", () => { pesticideDemoMode = false; });
+$("medicineDemoButton")?.addEventListener("click", () => {
+  pesticideDemoMode = true;
+  if ($("pesticideQuery")) $("pesticideQuery").value = "Mancozeb";
+  runPesticideAnalyzer();
+});
+
+function handlePesticidePhoto(file) {
+  if (!file) return;
+  const isTe = currentLanguage === "te";
+  if (!file.type.startsWith("image/")) {
+    showToast(isTe ? "దయచేసి చిత్రం ఫైల్ ఎంచుకోండి." : "Please choose an image file.");
+    return;
+  }
+  if (currentPesticideImageUrl) URL.revokeObjectURL(currentPesticideImageUrl);
+  const scanId = ++pesticidePhotoScanId;
+  pesticideDemoMode = false;
+  lastPesticideOcrText = "";
+  if ($("pesticideQuery")) $("pesticideQuery").value = "";
+  currentPesticideImageUrl = URL.createObjectURL(file);
+  if ($("pesticideImage")) $("pesticideImage").src = currentPesticideImageUrl;
+  if ($("pesticideImagePreview")) $("pesticideImagePreview").hidden = false;
+  if ($("pesticidePhotoName")) $("pesticidePhotoName").textContent = file.name || t("selectedLabelPhoto");
+  readPesticideBottleLabel(file, scanId);
+}
+
+$("pesticideCameraInput")?.addEventListener("change", e => { handlePesticidePhoto(e.target.files[0]); e.target.value = ""; });
+$("pesticideGalleryInput")?.addEventListener("change", e => { handlePesticidePhoto(e.target.files[0]); e.target.value = ""; });
+$("removePesticideImage")?.addEventListener("click", () => {
+  pesticidePhotoScanId += 1;
+  lastPesticideOcrText = "";
+  if (currentPesticideImageUrl) URL.revokeObjectURL(currentPesticideImageUrl);
+  currentPesticideImageUrl = "";
+  $("pesticideImage")?.removeAttribute("src");
+  if ($("pesticideImagePreview")) $("pesticideImagePreview").hidden = true;
+  if (lastPesticideAnalysis) runPesticideAnalyzer();
 });
 
 // Local-only demo account. Not secure authentication; never use for production.
@@ -1679,3 +2114,4 @@ try {
     applyLanguage(savedLang);
   }
 } catch {}
+
