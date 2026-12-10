@@ -1,865 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#14452f" />
-  <title>రైతు మిత్ర · RythuMitra | Smart Farming Assistant</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="RythuMitra brings weather, mandi prices, crop planning, soil insights and practical farm tools together for farmers.">
+  <title>RythuMitra — Your farming friend</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@500;600;700;800&family=Noto+Serif+Telugu:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="voice-agent.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--green:#174b32;--deep:#102f22;--leaf:#638b54;--gold:#d19a3b;--ink:#1d3025;--muted:#657268;--paper:#f5f4ec;--white:#fff;--line:#e6e5da;--font:"DM Sans",system-ui,sans-serif;--display:"Fraunces",Georgia,serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}a{color:inherit}.page{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none}.brand-icon{display:grid;place-items:center;width:42px;height:42px;background:#e3ebdc;border-radius:15px;font-size:22px}.brand-copy strong{display:block;font-size:16px;letter-spacing:.01em}.brand-copy small{display:block;margin-top:3px;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.13em}.nav{display:flex;align-items:center;gap:28px}.nav a{color:#56645a;text-decoration:none;font-size:13px;font-weight:600}.nav a:hover{color:var(--green)}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 21px;border-radius:999px;background:var(--green);color:#fff;text-decoration:none;font-size:13px;font-weight:700;box-shadow:0 9px 24px #174b3220;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:var(--deep)}.button-light{background:#fff;color:var(--green);box-shadow:none}.button-light:hover{background:#f4f6f0;color:var(--green)}
+    .hero{position:relative;display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:24px;min-height:560px;padding:36px 0 58px}.hero-copy{position:relative;z-index:1;padding:24px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";width:23px;height:1px;background:var(--gold)}h1{max-width:560px;margin:20px 0 18px;font-family:var(--display);font-size:clamp(48px,6vw,76px);line-height:1.04;letter-spacing:-.045em;font-weight:600}h1 em{color:var(--leaf);font-weight:600}.hero-copy>p{max-width:475px;margin:0;color:var(--muted);font-size:16px;line-height:1.8}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}.hero-proof{display:flex;align-items:center;gap:12px;margin-top:35px;color:var(--muted);font-size:11px}.proof-icon{display:grid;place-items:center;width:33px;height:33px;border:1px solid #d5ddcf;border-radius:50%;color:var(--green);font-size:15px}.hero-media{position:relative}.hero-media:before{position:absolute;content:"";z-index:0;inset:6% -4% -5% 8%;border-radius:48% 48% 25% 25%;background:#e4eadc}.hero-media video{position:relative;z-index:1;display:block;width:100%;height:438px;object-fit:cover;object-position:center;border-radius:48% 48% 24px 24px;box-shadow:0 25px 65px #17372120}.image-tag{position:absolute;z-index:2;left:-20px;bottom:26px;display:flex;align-items:center;gap:10px;padding:13px 16px;border:1px solid #fff9;border-radius:15px;background:#fff;color:var(--ink);box-shadow:0 10px 32px #17291b1a;font-size:11px;font-weight:700}.image-tag span:first-child{font-size:20px}.image-tag small{display:block;margin-top:3px;color:var(--muted);font-size:9px;font-weight:500}
+    .trust{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:23px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:11px}.trust-label{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.12em}.trust-items{display:flex;flex-wrap:wrap;gap:24px}.trust-items span:before{content:"✦";margin-right:7px;color:var(--gold)}
+    .features{padding:83px 0 88px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}.section-heading h2{max-width:500px;margin:11px 0 0;font-family:var(--display);font-size:clamp(32px,4vw,46px);line-height:1.12;font-weight:600;letter-spacing:-.03em}.section-heading p{max-width:360px;margin:0;color:var(--muted);font-size:13px;line-height:1.7}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.feature{min-height:190px;padding:22px;border:1px solid var(--line);border-radius:19px;background:#fff}.feature-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:#edf2e8;font-size:19px}.feature h3{margin:18px 0 8px;font-size:14px}.feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+    .closing{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:25px;margin-bottom:70px;padding:40px 44px;border-radius:24px;background:var(--deep);color:#fff}.closing:after{position:absolute;content:"";width:300px;height:300px;right:16%;top:-210px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff06}.closing-copy,.closing .button{position:relative;z-index:1}.closing .eyebrow{color:#d5e2cf}.closing h2{max-width:570px;margin:12px 0 0;font-family:var(--display);font-size:clamp(28px,4vw,42px);line-height:1.15;font-weight:600}.footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.footer-links{display:flex;gap:18px}.footer-links a{text-decoration:none}.footer-links a:hover{color:var(--green)}
+    @media(max-width:850px){.hero{grid-template-columns:1fr 1fr;min-height:500px}.hero-media video{height:370px}.nav{gap:16px}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.page{width:min(100% - 32px,480px)}.topbar{height:70px}.nav>a:not(.button){display:none}.nav{gap:0}.nav .button{min-height:42px;padding:0 15px;font-size:11px}.brand-icon{width:37px;height:37px}.hero{grid-template-columns:1fr;gap:30px;padding:33px 0 42px}.hero-copy{padding:0}.hero-copy>p{font-size:14px}.hero-media{width:92%;margin:0 auto}.hero-media video{height:310px}.image-tag{left:-12px;bottom:15px}.trust{align-items:flex-start;flex-direction:column}.trust-items{gap:12px 19px}.features{padding:58px 0}.section-heading{align-items:flex-start;flex-direction:column}.section-heading p{font-size:12px}.feature-grid{gap:10px}.feature{min-height:180px;padding:16px}.feature h3{margin-top:14px}.closing{align-items:flex-start;flex-direction:column;margin-bottom:48px;padding:29px 24px}.footer{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+    /* Full-bleed hero video with a dark overlay for readable copy. */
+    .topbar{height:76px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.78);backdrop-filter:blur(14px)}
+    .hero{display:flex;width:100%;max-width:none;min-height:640px;margin:0;padding:80px max(24px,calc((100vw - 1160px)/2));overflow:hidden;background:var(--deep);color:#fff}
+    .hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+    .hero:after{position:absolute;content:"";inset:0;z-index:0;background:linear-gradient(90deg,rgba(7,28,18,.88) 0%,rgba(7,28,18,.72) 38%,rgba(7,28,18,.18) 100%),linear-gradient(0deg,rgba(7,28,18,.3),transparent 35%)}
+    .hero-copy{width:min(100%,700px);padding:24px 0}
+    .hero .eyebrow{color:#f1d49c}.hero h1{max-width:680px;font-size:clamp(52px,7vw,88px);text-wrap:balance}.hero h1 em{color:#e5c47c}
+    .hero-copy>p{max-width:540px;color:rgba(255,255,255,.86);font-size:17px}
+    .hero .button{min-height:52px;background:#e6c47b;color:#173b28;box-shadow:0 10px 28px #0003}.hero .button:hover{background:#f1d99f}.hero .button-light{border:1px solid #ffffff85;background:#ffffff12;color:#fff;box-shadow:none;backdrop-filter:blur(8px)}.hero .button-light:hover{background:#ffffff25;color:#fff}
+    .hero-proof{color:rgba(255,255,255,.86)}.proof-icon{border-color:#ffffff80;color:#f1d49c}
+    .trust{margin-top:30px;border:1px solid var(--line);border-radius:16px;padding:20px 24px;background:#fff}
+    .feature{transition:transform .2s,box-shadow .2s,border-color .2s}.feature:hover{transform:translateY(-4px);border-color:#d4ddca;box-shadow:0 14px 32px #17372112}
+    @media(max-width:850px){.hero{min-height:580px}}
+    @media(max-width:620px){.hero{min-height:610px;padding:54px 24px}.hero>video{object-position:58% center}.hero:after{background:linear-gradient(90deg,rgba(7,28,18,.82),rgba(7,28,18,.55)),linear-gradient(0deg,rgba(7,28,18,.28),transparent 45%)}.hero-actions{gap:10px}.hero-actions .button{min-height:48px;padding:0 16px;font-size:12px}.trust{margin-top:20px;padding:18px}}
+    @media(prefers-reduced-motion:reduce){.hero>video{display:none}}
+  </style>
 </head>
 <body>
-  <div class="site-shell">
-    <!-- Top Header Bar -->
-    <header class="topbar">
-      <div class="topbar-inner">
-        <div class="topbar-left">
-          <button class="mobile-menu" id="menuButton" aria-label="Open navigation">☰</button>
-          <a class="brand mobile-topbar-brand" href="#overview" aria-label="రైతు మిత్ర RythuMitra home">
-            <span class="brand-mark">🌱</span>
-            <span>
-              <strong class="brand-telugu">రైతు మిత్ర</strong>
-              <small data-i18n="brandTagline">RYTHUMITRA · YOUR FARMING FRIEND</small>
-            </span>
-          </a>
-        </div>
+  <header class="page topbar">
+    <a class="brand" href="#home" aria-label="RythuMitra home">
+      <span class="brand-icon" aria-hidden="true">🌱</span>
+      <span class="brand-copy"><strong>రైతు మిత్ర · RythuMitra</strong><small>YOUR FARMING FRIEND</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#features">What you can do</a>
+      <a href="#about">About</a>
+      <a class="button" href="dashboard.html">Open farm workspace <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-        <div class="top-actions">
-          <div class="date-chip"><span>◷</span><span id="todayDate"></span></div>
-          <label class="language-picker">
-            <span>文</span>
-            <select id="languageSelect" aria-label="Select language">
-              <option value="en">English</option>
-              <option value="te">తెలుగు (Telugu)</option>
-              <option value="hi">हिन्दी (Hindi)</option>
-            </select>
-          </label>
-          <button class="account-pill" id="accountTop" aria-label="Account">
-            <span class="avatar" id="avatar">F</span>
-            <span class="account-pill-text">
-              <strong id="accountName" data-i18n="farmerAccountTitle">Farmer account</strong>
-              <small id="accountStatus" data-i18n="accountSignInHint">Sign in to save your profile</small>
-            </span>
-          </button>
+  <main id="home">
+    <section class="page hero" aria-labelledby="hero-title">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/smart-farming-hero.png" aria-hidden="true" tabindex="-1">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-copy">
+        <span class="eyebrow">A simpler way to plan your farm</span>
+        <h1 id="hero-title">Plan well.<br><em>Grow with confidence.</em></h1>
+        <p>Bring weather, mandi prices, crop planning and practical farm tools together in one easy-to-use workspace, made with farmers in mind.</p>
+        <div class="hero-actions">
+          <a class="button" href="dashboard.html">Explore the farm workspace <span aria-hidden="true">→</span></a>
+          <a class="button button-light" href="#features">See what’s inside</a>
         </div>
+        <div class="hero-proof"><span class="proof-icon" aria-hidden="true">✓</span><span>Available in English, తెలుగు and हिंदी</span></div>
       </div>
-    </header>
-
-    <!-- Persistent Left Sidebar (Desktop) / Slide-out Drawer (Mobile) -->
-    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
-      <div class="sidebar-header">
-        <a class="brand" href="#overview">
-          <span class="brand-mark">🌱</span>
-          <span><strong class="brand-telugu">రైతు మిత్ర</strong><small data-i18n="brandTagline">RYTHUMITRA · YOUR FARMING FRIEND</small></span>
-        </a>
-        <button class="sidebar-close" id="closeSidebar" aria-label="Close navigation">×</button>
-      </div>
-      <div class="side-label" data-i18n="workspace">WORKSPACE</div>
-      <nav class="nav-list">
-        <a class="nav-link active" href="#overview"><span>▦</span><span data-i18n="overview">Overview</span></a>
-        <a class="nav-link" href="#weather"><span>☀</span><span data-i18n="weather">Weather</span></a>
-        <a class="nav-link" href="#market-prices"><span>₹</span><span data-i18n="marketPrices">Market prices</span></a>
-        <a class="nav-link" href="#drone-features"><span>✦</span><span data-i18n="droneFeatures">AI Drone</span></a>
-        <a class="nav-link" href="#farm-machinery"><span>⚙</span><span data-i18n="farmMachinery">Farm machinery</span></a>
-        <a class="nav-link" href="#soil"><span>◉</span><span data-i18n="soil">Soil health</span></a>
-        <a class="nav-link" href="#season-planner"><span>✦</span><span data-i18n="aiPlannerNav">AI Season Planner</span></a>
-        <a class="nav-link" href="#profit"><span>₹</span><span data-i18n="profit">Profit calculator</span></a>
-        <a class="nav-link" href="#pests"><span>⌁</span><span data-i18n="pests">Pest guide</span></a>
-        <a class="nav-link" href="#pesticide-analyzer"><span>🧪</span><span data-i18n="pesticideNav">AI Medicine Analyzer</span></a>
-        <a class="nav-link" href="#schemes"><span>♙</span><span data-i18n="schemes">Govt. schemes</span></a>
-      </nav>
-      <div class="sidebar-bottom">
-        <div class="help-card">
-          <span class="help-icon">🌱</span>
-          <strong data-i18n="grow">Grow with confidence</strong>
-          <p data-i18n="growText">Small steps today can build a healthier harvest tomorrow.</p>
-        </div>
-        <button class="profile-button" id="accountButton">
-          <span class="avatar-badge">♙</span>
-          <span class="profile-copy">
-            <strong data-i18n="farmerAccount">FARMER ACCOUNT</strong>
-            <small data-i18n="login">Login</small>
-          </span>
-          <span>›</span>
-        </button>
-      </div>
-    </aside>
-
-    <main class="main-content">
-      <!-- Showcase Hero Template -->
-      <section class="hero-showcase" id="overview">
-        <div class="hero-copy">
-          <div class="hero-badges">
-            <span class="hero-tag" data-i18n="farmWorkspace">YOUR FARM WORKSPACE</span>
-            <span class="hero-pill" data-i18n="seasonReady">A BETTER WAY TO FARM</span>
-          </div>
-          <h1>
-            <span data-i18n="goodDay">Good day, farmer</span> <span class="wave">✦</span>
-          </h1>
-          <h2 class="hero-headline" data-i18n="heroTitle">Plan well. Grow more.<br>Harvest with confidence.</h2>
-          <p class="hero-desc" data-i18n="heroText">Bring weather, crop planning and farm calculations together in one place.</p>
-          <p class="hero-subdesc" data-i18n="welcomeText">Make informed decisions with simple tools for your farm.</p>
-
-          <div class="hero-actions">
-            <a class="hero-cta" href="#tools">
-              <span data-i18n="exploreTools">Explore farm tools</span> <b>↗</b>
-            </a>
-            <a class="hero-secondary-cta" href="#weather">
-              <span data-i18n="weatherForecast">Weather forecast</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-media">
-          <div class="hero-image-frame">
-            <img src="assets/smart-farming-hero.png" alt="RythuMitra smart farming banner with a farmer, crop fields, drone, and farm tools">
-          </div>
-        </div>
-      </section>
-
-      <!-- Quick Access Bar -->
-      <section class="tools-section" id="tools">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="quickAccess">QUICK ACCESS</p>
-            <h2 data-i18n="farmTools">Your farm tools</h2>
-          </div>
-          <span class="section-note" data-i18n="toolsNote">Practical tools, all in one place</span>
-        </div>
-        <div class="tool-grid">
-          <a class="tool-card" href="#weather">
-            <span class="tool-icon mint">☀</span>
-            <span><strong data-i18n="weatherForecast">Weather forecast</strong><small data-i18n="weatherCardText">Check local conditions</small></span>
-            <b>↗</b>
-          </a>
-          <a class="tool-card" href="#soil">
-            <span class="tool-icon sky">◉</span>
-            <span><strong data-i18n="soilCalculator">Soil health check</strong><small data-i18n="soilCardText">Review soil readings</small></span>
-            <b>↗</b>
-          </a>
-          <a class="tool-card" href="#profit">
-            <span class="tool-icon peach">₹</span>
-            <span><strong data-i18n="profitEstimator">Profit estimator</strong><small data-i18n="profitCardText">Estimate your farm returns</small></span>
-            <b>↗</b>
-          </a>
-        </div>
-      </section>
-
-      <!-- Section 1: Weather Dashboard -->
-      <div class="dashboard-split-grid">
-      <section class="panel weather-panel weather-standalone" id="weather">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="localConditions">LOCAL CONDITIONS</p>
-            <h2 data-i18n="weatherDashboard">Weather dashboard</h2>
-          </div>
-          <span class="live-label"><i></i><span data-i18n="liveData">LIVE DATA</span></span>
-        </div>
-        <form id="weatherForm" class="inline-form">
-          <label class="sr-only" for="weatherCity">City or village</label>
-          <input id="weatherCity" placeholder="Enter village or city (e.g. Visakhapatnam)" data-i18n-placeholder="weatherPlaceholder" value="Visakhapatnam" required>
-          <button class="primary-button" type="submit" data-i18n="getWeather">Get weather</button>
-        </form>
-        <div class="weather-display">
-          <div>
-            <div class="weather-temp" id="weatherTemp">--°</div>
-            <div class="weather-condition" id="weatherCondition">Search for a location</div>
-            <div class="weather-place" id="weatherPlace">Weather provided by Open-Meteo</div>
-          </div>
-          <div class="weather-symbol" id="weatherSymbol">☀</div>
-        </div>
-        <div class="weather-metrics">
-          <div><span>💧 <span data-i18n="humidity">Humidity</span></span><strong id="humidityValue">--</strong></div>
-          <div><span>💨 <span data-i18n="wind">Wind</span></span><strong id="windValue">--</strong></div>
-          <div><span>🌧 <span data-i18n="rain">Rain</span></span><strong id="rainValue">--</strong></div>
-        </div>
-        <p class="footnote" id="weatherNote" data-i18n="weatherNote">Forecasts are guidance only. Check local advisories before farm operations.</p>
-      </section>
-
-      <section class="panel market-panel" id="market-prices">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="marketEyebrow">AGMARKNET · రైతు మార్కెట్ సమాచారం</p>
-            <h2 data-i18n="marketPrices">Current market prices</h2>
-          </div>
-          <span class="panel-emoji">₹</span>
-        </div>
-        <p class="muted small" data-i18n="marketIntro">Compare reported mandi wholesale prices by state and crop. Prices are daily reports in rupees per quintal, so check the report date before making a sale decision.</p>
-        <form id="marketPriceForm" class="market-filters">
-          <label>
-            <span data-i18n="marketStateLabel">State / రాష్ట్రం</span>
-            <select id="marketState">
-              <option>Andhra Pradesh</option><option>Telangana</option><option>Karnataka</option><option>Tamil Nadu</option>
-              <option>Maharashtra</option><option>Kerala</option><option>Gujarat</option><option>Rajasthan</option>
-              <option>Madhya Pradesh</option><option>Uttar Pradesh</option><option>Punjab</option><option>Haryana</option>
-              <option>West Bengal</option><option>Bihar</option><option>Odisha</option><option>Chhattisgarh</option>
-              <option>Jharkhand</option><option>Assam</option><option>Himachal Pradesh</option><option>Uttarakhand</option>
-              <option>Jammu and Kashmir</option><option>Goa</option>
-            </select>
-          </label>
-          <label>
-            <span data-i18n="marketCommodityLabel">Commodity / పంట</span>
-            <select id="marketCommodity">
-              <option value="Paddy(Dhan)(Common)">Paddy (Common)</option><option>Rice</option><option>Maize</option>
-              <option>Wheat</option><option>Cotton</option><option>Groundnut</option><option>Onion</option>
-              <option>Tomato</option><option>Potato</option><option>Chilli</option><option>Soyabean</option>
-              <option>Turmeric</option><option>Green Gram</option><option>Black Gram</option>
-            </select>
-          </label>
-          <button class="primary-button" type="submit" id="marketSearchButton" data-i18n="marketSearchBtn">Get prices / ధరలు చూడండి</button>
-        </form>
-        <div class="market-status" id="marketPriceStatus" aria-live="polite">Loading latest available market reports…</div>
-        <div class="market-table-wrap">
-          <table class="market-table">
-            <thead><tr><th data-i18n="thMarket">Market / మార్కెట్</th><th data-i18n="thDistrict">District / జిల్లా</th><th data-i18n="thVariety">Variety / రకం</th><th data-i18n="thMin">Min / కనిష్ఠం</th><th data-i18n="thModal">Modal / మధ్యస్థం</th><th data-i18n="thMax">Max / గరిష్ఠం</th><th data-i18n="thDate">Date / తేదీ</th></tr></thead>
-            <tbody id="marketPriceRows"><tr><td colspan="7" data-i18n="marketEmptyHint">Choose a state and commodity to load prices.</td></tr></tbody>
-          </table>
-        </div>
-        <p class="footnote" data-i18n="marketSourceNote">Source: <a href="https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi" target="_blank" rel="noopener">Government of India Open Data (AGMARKNET)</a>, accessed through a public API mirror. Prices are mandi-reported daily wholesale rates, not guaranteed farm-gate offers.</p>
-      </section>
-      </div>
-
-      <section class="panel drone-panel" id="drone-features">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="droneEyebrow">SMART FIELD OPERATIONS</p>
-            <h2 data-i18n="droneFeatures">AI Agriculture Drone Features</h2>
-          </div>
-          <span class="panel-emoji">✦</span>
-        </div>
-        <p class="muted small" data-i18n="droneIntro">Explore ways aerial imagery and AI can help farmers inspect fields and plan targeted action.</p>
-        <div class="drone-feature-grid">
-          <article class="drone-feature-card" data-drone="health" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-health.jpg" alt="Demo illustration of drone crop health mapping over green rows" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">◉</span>
-            <h3 data-i18n="droneHealthTitle">Crop health mapping</h3>
-            <p data-i18n="droneHealthText">Highlight unusual crop patterns from aerial images to guide closer field scouting.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneHealthStage">Crop monitoring</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="drone-feature-card" data-drone="count" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-count.jpg" alt="Demo illustration of aerial plant count and row gap checks" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">▦</span>
-            <h3 data-i18n="droneCountTitle">Plant count and gap checks</h3>
-            <p data-i18n="droneCountText">Review crop stand density and locate areas that may need replanting or inspection.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneCountStage">Stand check</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="drone-feature-card" data-drone="hotspot" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-hotspot.jpg" alt="Demo illustration of drone stress hotspot scouting in a field" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">⌖</span>
-            <h3 data-i18n="droneHotspotTitle">Stress hotspot scouting</h3>
-            <p data-i18n="droneHotspotText">Mark patches of possible pest, disease, weed, or nutrient stress for expert review.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneHotspotStage">Stress scouting</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="drone-feature-card" data-drone="water" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-irrigation.jpg" alt="Demo illustration of aerial irrigation and soil moisture checks" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">≈</span>
-            <h3 data-i18n="droneWaterTitle">Irrigation checks</h3>
-            <p data-i18n="droneWaterText">Use field patterns to prioritize areas for on-ground moisture and irrigation checks.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneWaterStage">Moisture check</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="drone-feature-card" data-drone="spray" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-spray.jpg" alt="Demo illustration of precision agricultural spraying drone" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">✣</span>
-            <h3 data-i18n="droneSprayTitle">Precision treatment planning</h3>
-            <p data-i18n="droneSprayText">Identify candidate treatment zones for review; verify product labels and local rules before spraying.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneSprayStage">Treatment zone</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="drone-feature-card" data-drone="map" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/drone-map.jpg" alt="Demo illustration of aerial field mapping across farm plots" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="drone-feature-icon">▤</span>
-            <h3 data-i18n="droneMapTitle">Field mapping and progress</h3>
-            <p data-i18n="droneMapText">Create visual field records to compare crop development across scouting visits.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="droneMapStage">Field record</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-        </div>
-        <div class="drone-notice" role="note" data-i18n="droneNotice">Demo preview: this dashboard does not connect to a drone, process aerial imagery, or control flight and spraying. Connect a compatible drone and validated analysis service to enable live features.</div>
-        <a class="drone-guide-link" href="#pests" data-i18n="droneGuideLink">Open the plant photo guide</a>
-      </section>
-
-      <section class="panel machinery-panel" id="farm-machinery">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="machineryEyebrow">TOOLS FOR EVERY FARMING STAGE</p>
-            <h2 data-i18n="farmMachinery">Farm Machinery Guide</h2>
-          </div>
-          <span class="panel-emoji">⚙</span>
-        </div>
-        <p class="muted small" data-i18n="machineryIntro">Explore common machines by the farm job they help with.</p>
-        <div class="machinery-grid">
-          <article class="machinery-card" data-machinery="tractor" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-tractor.jpg" alt="Demo illustration of a tractor and power tiller preparing soil" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">▰</span>
-            <h3 data-i18n="tractorTitle">Tractors and power tillers</h3>
-            <p data-i18n="tractorText">Prepare land, pull compatible implements, and transport farm materials. Choose power and size for your acreage and terrain.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="landPrep">Land preparation</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="machinery-card" data-machinery="planter" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-planter.jpg" alt="Demo illustration of a seed drill and planter sowing in rows" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">⇣</span>
-            <h3 data-i18n="planterTitle">Seed drills and planters</h3>
-            <p data-i18n="planterText">Place seeds in rows at a more even spacing and depth. Match the machine to crop, seed size, and row spacing.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="sowingStage">Sowing</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="machinery-card" data-machinery="transplanter" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-transplanter.jpg" alt="Demo illustration of a rice transplanter in a paddy field" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">♧</span>
-            <h3 data-i18n="transplanterTitle">Rice transplanters</h3>
-            <p data-i18n="transplanterText">Help transplant nursery-raised rice seedlings in rows. Field leveling, seedling mat preparation, and operator training matter.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="transplantStage">Transplanting</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="machinery-card" data-machinery="sprayer" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-sprayer.jpg" alt="Demo illustration of agricultural crop sprayers misting green crops" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">⌁</span>
-            <h3 data-i18n="sprayerTitle">Crop sprayers</h3>
-            <p data-i18n="sprayerText">Apply approved crop inputs with suitable nozzles and calibration. Wear protective equipment and follow the product label.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="cropCareStage">Crop care</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="machinery-card" data-machinery="irrigation" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-irrigation.jpg" alt="Demo illustration of farm water pump, drip lines, and sprinklers" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">≈</span>
-            <h3 data-i18n="irrigationTitle">Pumps and irrigation systems</h3>
-            <p data-i18n="irrigationText">Move water to fields using pumps, pipes, sprinklers, or drip lines selected for the water source and crop.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="irrigationStage">Irrigation</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-          <article class="machinery-card" data-machinery="harvester" role="button" tabindex="0">
-            <div class="machinery-thumb">
-              <img src="assets/machinery-harvester.jpg" alt="Demo illustration of a combine harvester and grain thresher" loading="lazy">
-              <span class="machinery-demo-tag" data-i18n="demoTag">DEMO</span>
-            </div>
-            <span class="machinery-icon">▤</span>
-            <h3 data-i18n="harvestTitle">Harvesters and threshers</h3>
-            <p data-i18n="harvestText">Harvest or separate grain from crop residue. Check crop compatibility, field access, moisture, and service availability.</p>
-            <div class="machinery-card-footer">
-              <span class="machinery-stage" data-i18n="harvestStage">Harvest and post-harvest</span>
-              <span class="machinery-view-cue" data-i18n="viewDemo">View demo ↗</span>
-            </div>
-          </article>
-        </div>
-        <div class="machinery-notice" role="note" data-i18n="machineryNotice">Before hiring or buying, compare total cost, field size, crop suitability, fuel or power needs, safety features, spare parts, and local servicing. Check current assistance with your state agriculture department.</div>
-      </section>
-
-      <!-- Section 2: Soil Health Portal & Profit Calculator -->
-      <section class="content-grid">
-        <div class="panel" id="soil">
-          <div class="panel-heading">
-            <div>
-              <p class="eyebrow" data-i18n="soilInsights">SOIL INSIGHTS · SHC GUIDE</p>
-              <h2 data-i18n="soilHealthCalculator">Official Soil Health Portal</h2>
-            </div>
-            <span class="panel-emoji">🪴</span>
-          </div>
-          <p class="muted small" data-i18n="soilIntro">Visit the official Soil Health Portal to access Soil Health Card services and soil testing information.</p>
-          <div class="soil-portal-bar">
-            <span class="muted small" data-i18n="soilPortalNote">Official Government of India Soil Health Card services</span>
-            <a class="soil-portal-link" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener" data-i18n="openShcPortal">Open Official Soil Health Portal</a>
-            <a class="soil-portal-link" href="https://www.google.com/maps/search/soil+testing+lab+near+me/" target="_blank" rel="noopener" data-i18n="findNearbySoilLabs">Find nearby soil testing centres</a>
-          </div>
-        </div>
-
-        <div class="panel" id="profit">
-          <div class="panel-heading">
-            <div>
-              <p class="eyebrow" data-i18n="farmEconomicsLabel">FARM ECONOMICS</p>
-              <h2 data-i18n="profitCalculator">Profit calculator</h2>
-            </div>
-            <span class="panel-emoji">📈</span>
-          </div>
-          <p class="muted small" data-i18n="profitIntro">Estimate a crop's income after your listed expenses.</p>
-          <form id="profitForm" class="stack-form">
-            <label><span data-i18n="landArea">Land area (acres)</span><input id="farmArea" type="number" min="0.01" step="0.01" value="2" required></label>
-            <div class="form-grid compact-grid">
-              <label><span data-i18n="yieldPerAcre">Yield per acre (kg)</span><input id="farmYield" type="number" min="0" step="1" value="2200" required></label>
-              <label><span data-i18n="pricePerKg">Selling price (₹/kg)</span><input id="farmPrice" type="number" min="0" step="0.01" value="25" required></label>
-            </div>
-            <label><span data-i18n="totalCosts">Total costs (₹)</span><input id="farmCosts" type="number" min="0" step="1" value="25000" required></label>
-            <button class="primary-button full" type="submit" data-i18n="calculateProfit">Calculate estimate</button>
-          </form>
-          <div class="profit-result">
-            <div><span data-i18n="estimatedRevenue">Estimated revenue</span><strong id="revenueValue">₹1,10,000</strong></div>
-            <div><span data-i18n="estimatedProfit">Estimated net result</span><strong id="profitValue">₹85,000</strong></div>
-          </div>
-          <p class="footnote" data-i18n="profitDisclaimer">An estimate, not a price guarantee. Excludes costs you have not entered and market fluctuations.</p>
-        </div>
-      </section>
-
-      <!-- Section 3: AI Farming Season Planner & Pest Guide -->
-      <section class="content-grid planner-row">
-        <div class="panel ai-planner-panel" id="season-planner">
-          <div class="panel-heading">
-            <div>
-              <p class="eyebrow" data-i18n="seasonPlanner">AI SEASON PLANNER</p>
-              <h2 data-i18n="aiSeasonPlanner">AI Farming Season Planner</h2>
-            </div>
-            <span class="panel-emoji">🤖</span>
-          </div>
-          <p class="muted small" data-i18n="aiPlannerIntro">AI guide on what to do in farming across the full crop cycle, plus daily advice in Telugu.</p>
-
-          <form id="aiPlannerForm" class="ai-planner-controls">
-            <label>
-              <span data-i18n="season">Season</span>
-              <select id="aiSeason">
-                <option value="kharif" data-i18n="seasonKharif">Kharif (Monsoon)</option>
-                <option value="rabi" data-i18n="seasonRabi">Rabi (Winter)</option>
-                <option value="zaid" data-i18n="seasonZaid">Zaid (Mar–Jun)</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="selectCrop">Crop</span>
-              <select id="aiCrop">
-                <option value="rice">Rice (Paddy) / వరి</option>
-                <option value="cotton">Cotton / పత్తి</option>
-                <option value="groundnut">Groundnut / వేరుశనగ</option>
-                <option value="maize">Maize / మొక్కజొన్న</option>
-                <option value="wheat">Wheat / గోధుమ</option>
-                <option value="chickpea">Chickpea / శనగ</option>
-                <option value="greengram">Green Gram / పెసలు</option>
-                <option value="watermelon">Watermelon / పుచ్చకాయ</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="soilType">Soil type</span>
-              <select id="aiSoilType">
-                <option value="alluvial">Alluvial / ఒండ్రు నేల</option>
-                <option value="black">Black / నల్ల నేల</option>
-                <option value="red">Red / ఎర్ర నేల</option>
-                <option value="sandy">Sandy / ఇసుక నేల</option>
-                <option value="clay">Clay / బంకమట్టి నేల</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="waterAvailability">Water availability</span>
-              <select id="aiWaterAvailability">
-                <option value="high">Good / assured · సమృద్ధిగా / హామీతో</option>
-                <option value="medium">Moderate · మధ్యస్థం</option>
-                <option value="low">Limited · పరిమితం</option>
-              </select>
-            </label>
-            <button class="primary-button" type="submit" data-i18n="generatePlan">Get AI Plan</button>
-          </form>
-
-          <p class="ai-plan-context" id="aiPlanContext" aria-live="polite"></p>
-          <div class="ai-plan-grid" id="aiPlanGrid" aria-live="polite"></div>
-
-          <div class="telugu-advice-box" id="teluguDailyAdvice">
-            <div class="telugu-advice-head">
-              <strong>🌾 నేటి రోజువారీ వ్యవసాయ సలహా (తెలుగు)</strong>
-              <button type="button" class="subtle-text-btn" id="nextTeluguTip">మరో సలహా ↻</button>
-            </div>
-            <p id="dailyTeluguTip">ఉదయం లేదా సాయంత్రం చల్లని వేళల్లో మాత్రమే నీరు పెట్టండి; మధ్యాహ్నం ఎండలో నీరు పెడితే ఆవిరై వృథా అవుతుంది.</p>
-          </div>
-
-          <p class="footnote" data-i18n="aiPlannerDisclaimer">AI guidance provides general seasonal schedules. Adjust sowing, fertilizer and irrigation with your local KVK or agriculture officer.</p>
-        </div>
-
-        <div class="panel ai-analyzer-panel" id="pests">
-          <div class="panel-heading">
-            <div>
-              <p class="eyebrow" data-i18n="plantProtection">AI PLANT PROTECTION · DIAGNOSTICS</p>
-              <h2 data-i18n="pestGuide">AI Pest &amp; Disease Analyzer</h2>
-            </div>
-            <span class="panel-emoji">🔬</span>
-          </div>
-          <p class="muted small" data-i18n="pestIntro">Upload a leaf photo for visual scan or select your crop and observed symptom for instant AI-guided pest &amp; disease diagnosis.</p>
-
-          <form id="pestAnalyzerForm" class="analyzer-controls">
-            <label>
-              <span data-i18n="selectCrop">Crop</span>
-              <select id="analyzerCrop">
-                <option value="rice">Rice (Paddy) / వరి</option>
-                <option value="cotton">Cotton / పత్తి</option>
-                <option value="chilli">Chilli &amp; Vegetables / మిరప</option>
-                <option value="groundnut">Groundnut / వేరుశనగ</option>
-                <option value="maize">Maize / మొక్కజొన్న</option>
-                <option value="wheat">Wheat / గోధుమ</option>
-                <option value="pulses">Pulses / పప్పుధాన్యాలు</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="observedSymptom">Observed symptom</span>
-              <select id="analyzerSymptom">
-                <option value="auto" data-i18n="symOptAuto">Auto-detect from photo / General check</option>
-                <option value="spots" data-i18n="symOptSpots">Brown / black spots or lesions on leaves</option>
-                <option value="yellowing" data-i18n="symOptYellowing">Yellowing between veins or pale leaves</option>
-                <option value="curl" data-i18n="symOptCurl">Curled, puckered leaves or tiny insects</option>
-                <option value="holes" data-i18n="symOptHoles">Chewed holes, ragged edges, or caterpillars</option>
-                <option value="powdery" data-i18n="symOptPowdery">White powdery coating or fuzzy mold</option>
-                <option value="wilt" data-i18n="symOptWilt">Sudden wilting, stem rot, or base browning</option>
-              </select>
-            </label>
-            <button class="primary-button analyzer-submit-btn" id="analyzeSymptomsBtn" type="submit" data-i18n="analyzeSymptomsBtn">Analyze Crop &amp; Symptoms</button>
-          </form>
-
-          <div class="symptom-chips" role="group" aria-label="Quick symptom presets">
-            <button type="button" class="symptom-chip" data-symptom="spots" data-i18n="chipSpots">🍂 Leaf spots</button>
-            <button type="button" class="symptom-chip" data-symptom="yellowing" data-i18n="chipYellowing">💛 Yellowing</button>
-            <button type="button" class="symptom-chip" data-symptom="curl" data-i18n="chipCurl">🌀 Leaf curl / aphids</button>
-            <button type="button" class="symptom-chip" data-symptom="holes" data-i18n="chipHoles">🐛 Caterpillars / holes</button>
-            <button type="button" class="symptom-chip" data-symptom="powdery" data-i18n="chipPowdery">❄️ Powdery mildew</button>
-            <button type="button" class="symptom-chip" data-symptom="wilt" data-i18n="chipWilt">🥀 Wilting / rot</button>
-          </div>
-
-          <div class="plant-image-actions">
-            <label class="plant-image-button" for="plantCameraInput" data-i18n="takePhotoLabel">📷 Take leaf photo</label>
-            <label class="plant-image-button secondary" for="plantGalleryInput" data-i18n="uploadGalleryLabel">🖼 Upload from gallery</label>
-            <input id="plantCameraInput" class="visually-hidden" type="file" accept="image/*" capture="environment" aria-label="Take a photo of the affected plant">
-            <input id="plantGalleryInput" class="visually-hidden" type="file" accept="image/*" aria-label="Upload a plant photo from your gallery">
-          </div>
-
-          <div class="plant-image-preview" id="plantImagePreview" hidden>
-            <img id="plantImage" alt="Selected affected plant leaf">
-            <div class="plant-preview-meta">
-              <strong id="plantPhotoName" data-i18n="selectedLeafPhoto">Selected leaf photo</strong>
-              <small id="plantPhotoHint" data-i18n="visualScanHint">Visual foliage scan completed. You can refine crop or symptom above.</small>
-              <button class="text-button" id="removePlantImage" type="button" data-i18n="removePhotoLabel">Remove photo</button>
-            </div>
-          </div>
-
-          <div class="result-box pest-result" id="pestResult" aria-live="polite">
-            <span class="result-icon">🔬</span>
-            <span data-i18n="pestHint">Upload a leaf photo or choose a symptom above to run the AI Pest &amp; Disease Analyzer.</span>
-          </div>
-          <p class="footnote" data-i18n="pestDisclaimer">AI analyzer results are indicative guidance, not confirmed lab diagnoses. Verify with a local KVK or agriculture officer before applying treatments.</p>
-        </div>
-      </section>
-
-      <!-- AI Medicine Analyzer -->
-      <section class="panel pesticide-panel" id="pesticide-analyzer">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="pesticideEyebrow">AI CROP CARE · MEDICINE &amp; SAFETY</p>
-            <h2 data-i18n="pesticideTitle">AI Medicine Analyzer</h2>
-          </div>
-          <span class="panel-emoji">🧪</span>
-        </div>
-        <p class="muted small" data-i18n="pesticideIntro">Enter the active ingredient printed on a bottle, or attach a label photo. Learn what the product is generally used for and what to verify on its label before use.</p>
-
-        <form id="pesticideAnalyzerForm" class="analyzer-controls pesticide-controls">
-          <label>
-            <span data-i18n="pesticideQueryLabel">Medicine name / active ingredient</span>
-            <input id="pesticideQuery" type="text" placeholder="e.g. Mancozeb, Imidacloprid, Trichoderma" data-i18n-placeholder="pesticideQueryPh" autocomplete="off" required>
-          </label>
-          <button class="primary-button analyzer-submit-btn" id="analyzePesticideBtn" type="submit" data-i18n="analyzePesticideBtn">Identify this medicine</button>
-        </form>
-        <button class="text-button medicine-demo-button" id="medicineDemoButton" type="button">Try demo analysis · Mancozeb sample</button>
-
-        <div class="plant-image-actions">
-          <label class="plant-image-button" for="pesticideCameraInput" data-i18n="takeLabelPhoto">📷 Scan bottle / label</label>
-          <label class="plant-image-button secondary" for="pesticideGalleryInput" data-i18n="uploadLabelPhoto">🖼 Upload label photo</label>
-          <input id="pesticideCameraInput" class="visually-hidden" type="file" accept="image/*" capture="environment" aria-label="Take a photo of the pesticide or medicine bottle label">
-          <input id="pesticideGalleryInput" class="visually-hidden" type="file" accept="image/*" aria-label="Upload a pesticide or medicine label photo">
-        </div>
-
-        <div class="plant-image-preview" id="pesticideImagePreview" hidden>
-          <img id="pesticideImage" alt="Selected pesticide or medicine label photo">
-          <div class="plant-preview-meta">
-            <strong id="pesticidePhotoName" data-i18n="selectedLabelPhoto">Selected medicine label photo</strong>
-            <small id="pesticidePhotoHint" data-i18n="labelPhotoHint">Reading bottle label…</small>
-            <button class="text-button" id="removePesticideImage" type="button" data-i18n="removePhotoLabel">Remove photo</button>
-          </div>
-        </div>
-
-        <div class="result-box pest-result" id="pesticideResult" aria-live="polite">
-          <span class="result-icon">🧪</span>
-          <span data-i18n="pesticideHint">Enter a medicine name or active ingredient to learn its general use and label safety checks.</span>
-        </div>
-        <p class="footnote" data-i18n="pesticideDisclaimer">General reference only, not a diagnosis or product recommendation. Use a product only if its label lists your crop and target; follow the label dose, safety directions, and harvest waiting period, and ask your local KVK if unsure.</p>
-      </section>
-
-      <!-- Section 4: Featured Government Schemes Band -->
-      <section class="panel schemes-panel" id="schemes">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow" data-i18n="supportForFarmers">SUPPORT FOR FARMERS</p>
-            <h2 data-i18n="governmentSchemes">Government schemes & resources</h2>
-          </div>
-          <span class="panel-emoji">🏛</span>
-        </div>
-        <div class="scheme-grid">
-          <article class="scheme-card">
-            <span class="scheme-symbol">₹</span>
-            <div>
-              <strong data-i18n="schemeTitleKisan">PM-KISAN</strong>
-              <p data-i18n="schemeKisan">Official information and beneficiary services for eligible farmer families.</p>
-              <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">☂</span>
-            <div>
-              <strong data-i18n="schemeTitleFasal">PM Fasal Bima Yojana</strong>
-              <p data-i18n="schemeInsurance">Crop insurance information, notifications and farmer services.</p>
-              <a href="https://pmfby.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">◉</span>
-            <div>
-              <strong data-i18n="schemeTitleShc">Soil Health Card</strong>
-              <p data-i18n="schemeSoil">Learn about soil testing and soil health card services.</p>
-              <a href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">☀</span>
-            <div>
-              <strong data-i18n="schemeTitleKusum">PM-KUSUM</strong>
-              <p data-i18n="schemeKusum">Information on solar pumps and solarisation support for agricultural power needs.</p>
-              <a href="https://pmkusum.mnre.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">⇄</span>
-            <div>
-              <strong data-i18n="schemeTitleEnam">e-NAM</strong>
-              <p data-i18n="schemeEnam">Explore the electronic national market platform for agricultural commodities and participating mandis.</p>
-              <a href="https://enam.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">▤</span>
-            <div>
-              <strong data-i18n="schemeTitleInfra">Agriculture Infrastructure Fund</strong>
-              <p data-i18n="schemeInfra">Financing information for eligible post-harvest infrastructure and community farming asset projects.</p>
-              <a href="https://agriinfra.dac.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-          <article class="scheme-card">
-            <span class="scheme-symbol">♧</span>
-            <div>
-              <strong data-i18n="schemeTitleNatural">National Mission on Natural Farming</strong>
-              <p data-i18n="schemeNatural">Learn about government support and training resources for natural farming practices.</p>
-              <a href="https://naturalfarming.dac.gov.in/" target="_blank" rel="noopener" data-i18n="officialWebsite">Official website ↗</a>
-            </div>
-          </article>
-        </div>
-        <p class="footnote" data-i18n="schemeDisclaimer">Eligibility, benefits and application windows can change. Verify details on the official portal or with your agriculture department.</p>
-      </section>
-
-      <footer class="footer">
-        <a class="brand footer-brand" href="#overview">
-          <span class="brand-mark">🌱</span>
-          <span><strong class="brand-telugu">రైతు మిత్ర</strong><small data-i18n="brandTagline">RYTHUMITRA · YOUR FARMING FRIEND</small></span>
-        </a>
-        <span data-i18n="footerText">Built to make farm information easier to explore.</span>
-        <a class="back-top-btn" href="#overview" data-i18n="backTop">Back to top ↑</a>
-      </footer>
-    </main>
-  </div>
-
-  <!-- Auth Modal -->
-  <div class="modal-backdrop" id="authModal" hidden>
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
-      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
-      <div class="modal-brand">🌱</div>
-      <p class="eyebrow" data-i18n="farmerAccount">FARMER ACCOUNT</p>
-      <h2 id="authTitle" data-i18n="welcomeBack">Welcome back</h2>
-      <p class="muted small" data-i18n="authIntro">Create a local demo profile or sign in on this device.</p>
-      <div class="auth-tabs">
-        <button class="auth-tab active" data-mode="login" data-i18n="login">Login</button>
-        <button class="auth-tab" data-mode="register" data-i18n="register">Register</button>
-      </div>
-      <form id="authForm" class="stack-form">
-        <label id="nameField" hidden>
-          <span data-i18n="fullName">Full name</span>
-          <input id="authName" autocomplete="name" placeholder="Your name" data-i18n-placeholder="phName">
-        </label>
-        <label>
-          <span data-i18n="mobileNumber">Mobile number</span>
-          <input id="authMobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" data-i18n-placeholder="phMobile" required>
-        </label>
-        <label>
-          <span data-i18n="password">Password</span>
-          <input id="authPassword" type="password" minlength="4" autocomplete="current-password" placeholder="At least 4 characters" data-i18n-placeholder="phPassword" required>
-        </label>
-        <button class="primary-button full" type="submit" id="authSubmit" data-i18n="login">Login</button>
-        <button class="text-button" type="button" id="logoutButton" hidden data-i18n="logout">Log out</button>
-      </form>
-      <p class="footnote warning-note" data-i18n="authWarning">Demo only: profile details are stored in this browser. Do not use a real password or sensitive personal information. This is not secure production authentication.</p>
-      <p class="form-message" id="authMessage" aria-live="polite"></p>
-    </div>
-  </div>
-  <!-- Machinery Demo Preview Modal -->
-  <div class="modal-backdrop" id="machineryModal" hidden>
-    <div class="modal machinery-modal" role="dialog" aria-modal="true" aria-labelledby="machineryModalTitle">
-      <button class="modal-close" id="closeMachineryModal" aria-label="Close">×</button>
-      <div class="machinery-modal-media">
-        <img id="machineryModalImg" alt="">
-        <span class="machinery-demo-tag" data-i18n="demoPreviewBadge">DEMO ILLUSTRATION</span>
-      </div>
-      <div class="machinery-modal-body">
-        <p class="eyebrow" id="machineryModalStage"></p>
-        <h2 id="machineryModalTitle"></h2>
-        <p class="muted small" id="machineryModalDesc"></p>
-        <ul class="machinery-modal-tips" id="machineryModalTips"></ul>
-        <p class="footnote warning-note" id="machineryModalDisclaimer" data-i18n="machineryDemoDisclaimer">Demo purpose only: this illustrative preview shows typical machinery usage. Compare local models, rental rates, and KVK guidance before hiring or buying.</p>
-        <div class="machinery-modal-nav">
-          <button class="plant-image-button secondary" type="button" id="machineryPrevBtn" data-i18n="prevMachine">← Previous</button>
-          <button class="plant-image-button" type="button" id="machineryNextBtn" data-i18n="nextMachine">Next →</button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <!-- Bilingual Voice Agent Widget (English & Telugu) -->
-  <aside class="va-widget" id="voiceAgentWidget" aria-label="Bilingual voice assistant">
-    <section class="va-drawer" id="vaDrawer" role="dialog" aria-label="Voice assistant transcript and chat" hidden>
-      <header class="va-header">
-        <div class="va-header-top">
-          <div class="va-title-wrap">
-            <div class="va-avatar" aria-hidden="true">🎙️</div>
-            <div>
-              <h3 id="vaTitle">RythuMitra Voice Guide</h3>
-              <span class="va-state-label" id="vaHeaderState">Ready · Ask in English or Telugu</span>
-            </div>
-          </div>
-          <div class="va-header-controls">
-            <button type="button" class="va-icon-btn" id="vaMuteBtn" aria-label="Mute spoken replies" aria-pressed="false" title="Mute / Unmute voice">🔊</button>
-            <button type="button" class="va-icon-btn" id="vaClearBtn" aria-label="Clear transcript" title="Clear transcript">↺</button>
-            <button type="button" class="va-icon-btn" id="vaCloseBtn" aria-label="Close voice panel" title="Close">×</button>
-          </div>
-        </div>
-        <div class="va-header-bar">
-          <div class="va-lang-group" role="radiogroup" aria-label="Voice assistant language">
-            <button type="button" class="va-lang-btn active" data-va-lang="auto" role="radio" aria-checked="true">Auto</button>
-            <button type="button" class="va-lang-btn" data-va-lang="en" role="radio" aria-checked="false">EN</button>
-            <button type="button" class="va-lang-btn" data-va-lang="te" role="radio" aria-checked="false">TE</button>
-          </div>
-          <button type="button" class="va-stop-inline" id="vaStopInlineBtn" hidden>■ Stop</button>
-        </div>
-      </header>
-
-      <div class="va-banner" id="vaBanner" role="status" aria-live="polite" hidden></div>
-
-      <div class="va-messages" id="vaMessages" aria-live="polite">
-        <div class="va-welcome" id="vaWelcome">
-          <p id="vaWelcomeText">Ask me about this website, its farming tools, or its creator in English or Telugu. Speak with the microphone or type below.</p>
-          <div class="va-chips" id="vaQuickChips">
-            <button type="button" class="va-chip" data-va-prompt="What does this website do?">What does this website do?</button>
-            <button type="button" class="va-chip" data-va-prompt="ఈ వెబ్‌సైట్ ఏమి చేస్తుంది?">ఈ వెబ్‌సైట్ ఏమి చేస్తుంది?</button>
-            <button type="button" class="va-chip" data-va-prompt="Who built this website?">Who built this website?</button>
-            <button type="button" class="va-chip" data-va-prompt="నేల ఆరోగ్యం మరియు ధరలు ఎలా చూడాలి?">నేల ఆరోగ్యం, ధరలు ఎలా చూడాలి?</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="va-interim" id="vaInterim" hidden></div>
-
-      <form class="va-composer" id="vaComposer">
-        <input class="va-input" id="vaTextInput" type="text" maxlength="500" placeholder="Ask in English or Telugu…" aria-label="Type your question in English or Telugu" autocomplete="off" />
-        <button type="button" class="va-inline-mic" id="vaInlineMicBtn" aria-label="Start voice input" title="Speak">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="9" y="2" width="6" height="11" rx="3"></rect>
-            <path d="M5 10a7 7 0 0 0 14 0"></path>
-            <line x1="12" y1="17" x2="12" y2="21"></line>
-            <line x1="8" y1="21" x2="16" y2="21"></line>
-          </svg>
-        </button>
-        <button type="submit" class="va-send-btn" id="vaSendBtn" aria-label="Send message" title="Send">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="22" y1="2" x2="11" y2="13"></line>
-            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-          </svg>
-        </button>
-      </form>
     </section>
 
-    <div class="va-dock">
-      <div class="va-status-pill" id="vaStatusPill" data-state="idle" hidden>
-        <span class="va-status-dot" aria-hidden="true"></span>
-        <span id="vaStatusText">Ready</span>
-      </div>
-      <button type="button" class="va-dock-btn va-stop-fab" id="vaStopFabBtn" aria-label="Stop listening or speaking" title="Stop" hidden>
-        <span aria-hidden="true">■</span>
-        <span id="vaStopFabLabel">Stop</span>
-      </button>
-      <button type="button" class="va-dock-btn" id="vaDockMuteBtn" aria-label="Mute spoken replies" aria-pressed="false" title="Mute / Unmute">🔊</button>
-      <button type="button" class="va-dock-btn" id="vaToggleDrawerBtn" aria-expanded="false" aria-controls="vaDrawer" aria-label="Open voice transcript panel" title="Open transcript & chat">💬</button>
-      <button type="button" class="va-mic-fab" id="vaMicFab" data-state="idle" aria-label="Start voice assistant" title="Tap to speak">
-        <svg class="va-mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="9" y="2" width="6" height="11" rx="3"></rect>
-          <path d="M5 10a7 7 0 0 0 14 0"></path>
-          <line x1="12" y1="17" x2="12" y2="21"></line>
-          <line x1="8" y1="21" x2="16" y2="21"></line>
-        </svg>
-        <div class="va-think-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="va-wave-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-      </button>
-    </div>
-  </aside>
+    <section class="page trust" aria-label="RythuMitra capabilities">
+      <span class="trust-label">YOUR FARM, ONE WORKSPACE</span>
+      <div class="trust-items"><span>Local weather</span><span>Mandi prices</span><span>Crop planning</span><span>Farm calculations</span></div>
+    </section>
 
-  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-  <script src="script.js"></script>
-  <script src="voice-agent.js"></script>
+    <section class="page features" id="features">
+      <div class="section-heading">
+        <div><span class="eyebrow">Helpful at every stage</span><h2>Useful farm information, all in one place.</h2></div>
+        <p>Explore simple tools for day-to-day planning, from checking conditions to understanding costs and available resources.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon" aria-hidden="true">☀️</span><h3>Weather at a glance</h3><p>Look up local forecasts to help plan upcoming farm work.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">₹</span><h3>Mandi prices</h3><p>Explore reported wholesale prices by state and crop.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">🌱</span><h3>Crop and soil tools</h3><p>Review crop ideas, soil basics and seasonal planning guidance.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">📊</span><h3>Farm planning</h3><p>Estimate costs and returns, and find links to farmer resources.</p></article>
+      </div>
+    </section>
+
+    <section class="page closing" id="about">
+      <div class="closing-copy"><span class="eyebrow">RythuMitra · రైతు మిత్ర</span><h2>Ready to explore your farm workspace?</h2></div>
+      <a class="button button-light" href="dashboard.html">Open RythuMitra <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="page footer">
+    <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">🌱</span><span class="brand-copy"><strong>RythuMitra</strong><small>YOUR FARMING FRIEND</small></span></a>
+    <span>© <span id="year"></span> RythuMitra</span>
+    <nav class="footer-links" aria-label="Footer navigation"><a href="#features">Farm tools</a><a href="dashboard.html">Open workspace ↗</a><a href="#home">Back to top ↑</a></nav>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
-

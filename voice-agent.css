@@ -15,7 +15,7 @@
   --va-danger-soft: #fef3f2;
   position: fixed;
   right: 22px;
-  bottom: 22px;
+  bottom: 38px;
   z-index: 38;
   font-family: var(--font-sans, "DM Sans", "Manrope", system-ui, sans-serif);
   color: var(--va-ink);
@@ -33,6 +33,12 @@
   align-items: center;
   gap: 10px;
   justify-content: flex-end;
+}
+
+/* Keep the floating launcher minimal; the drawer contains the other controls. */
+.va-dock > .va-status-pill,
+.va-dock > .va-dock-btn {
+  display: none !important;
 }
 
 .va-status-pill {

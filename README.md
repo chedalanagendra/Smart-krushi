@@ -1,6 +1,6 @@
 # RythuMitra - Smart Farming Dashboard
 
-A responsive, front-end smart farming dashboard built with plain HTML, CSS and JavaScript.
+A responsive farming website with a video landing page and a multilingual smart farming dashboard. Open `index.html` for the landing page; its workspace buttons lead to `dashboard.html`.
 
 ## Features
 - English, Telugu and Hindi interface (language selector at top right)
@@ -16,16 +16,14 @@ A responsive, front-end smart farming dashboard built with plain HTML, CSS and J
 - Responsive desktop and mobile layout
 
 ## Run the website
-1. Extract `smart-krushi.zip`.
-2. Open the `smart-krushi` folder.
-3. Double-click `index.html` to open it in Chrome or Edge.
-4. For the best development workflow, open the folder in Visual Studio Code and use the **Live Server** extension:
-   - Open `index.html`.
-   - Right-click and choose **Open with Live Server**.
-5. Internet access is needed for live weather data and the optional Google Fonts. The rest of the dashboard works locally.
+1. Open this folder in Visual Studio Code.
+2. Run `node server.js` in a terminal.
+3. Open `http://127.0.0.1:3000` to view the landing page. Select **Open farm workspace** to continue to the dashboard.
+4. Internet access is needed for live weather data and optional Google Fonts. The rest of the dashboard works locally.
 
 ## Files
-- `index.html` — page structure
+- `index.html` -- video landing page
+- `dashboard.html` -- farming dashboard and tools
 - `style.css` — dashboard styling and responsive layout
 - `script.js` — interactions, translations and calculations
 - `voice-agent.css` — scoped floating voice widget and transcript drawer styles

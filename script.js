@@ -14,6 +14,8 @@ const translations = {
   }
 };
 let currentLanguage = "en";
+const footerYear = $("footerYear");
+if (footerYear) footerYear.textContent = new Date().getFullYear();
 const droneTranslations = {
   en: {
     droneFeatures:"AI Agriculture Drone Features",droneEyebrow:"SMART FIELD OPERATIONS",droneIntro:"Explore ways aerial imagery and AI can help farmers inspect fields and plan targeted action.",
@@ -1741,6 +1743,7 @@ $("removePesticideImage")?.addEventListener("click", () => {
 
 // Local-only demo account. Not secure authentication; never use for production.
 let authMode="login";
+let authRequired=false;
 function setAuthMode(mode){
  authMode=mode;
  document.querySelectorAll(".auth-tab").forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));
@@ -1760,9 +1763,11 @@ function updateAccount(){
  $("logoutButton").hidden=!user;
 }
 function openAuth(){const user=getUser();$("authModal").hidden=false;$("authMobile").value=user?.mobile||"";$("authPassword").value="";$("authMessage").textContent="";setAuthMode("login");}
+function updateAuthExit(){const button=$("closeModal");button.hidden=false;button.setAttribute("aria-label",authRequired?"Back to landing page":"Close");button.title=authRequired?"Back to landing page":"Close";}
+function closeAuth(){if(authRequired){window.location.assign("index.html");return;}$("authModal").hidden=true;}
 $("accountButton").addEventListener("click",openAuth);$("accountTop").addEventListener("click",openAuth);
-$("closeModal").addEventListener("click",()=>$("authModal").hidden=true);
-$("authModal").addEventListener("click",e=>{if(e.target===$("authModal"))$("authModal").hidden=true;});
+$("closeModal").addEventListener("click",closeAuth);
+$("authModal").addEventListener("click",e=>{if(e.target===$("authModal"))closeAuth();});
 $("authForm").addEventListener("submit",e=>{
  e.preventDefault();const mobile=$("authMobile").value.trim(),password=$("authPassword").value;
  let users={};try{users=JSON.parse(localStorage.getItem("smartKrushiUsers")||"{}");}catch{}
@@ -1775,9 +1780,9 @@ $("authForm").addEventListener("submit",e=>{
   const user=users[mobile];if(!user||user.password!==password){$("authMessage").textContent=currentLanguage==="te"?"మొబైల్ నంబర్ లేదా పాస్‌వర్డ్ తప్పుగా ఉంది.":"Mobile number or password is incorrect.";return;}
   localStorage.setItem("smartKrushiUser",JSON.stringify({name:user.name,mobile:user.mobile}));$("authMessage").textContent=currentLanguage==="te"?"మీరు ఈ పరికరంలో సైన్ ఇన్ అయ్యారు.":"You are signed in on this device.";showToast(currentLanguage==="te"?`మళ్లీ స్వాగతం, ${user.name}!`:"Welcome back, "+user.name+"!");
  }
- updateAccount();setTimeout(()=>$("authModal").hidden=true,700);
+ authRequired=false;updateAuthExit();updateAccount();setTimeout(()=>$("authModal").hidden=true,700);
 });
-$("logoutButton").addEventListener("click",()=>{localStorage.removeItem("smartKrushiUser");updateAccount();$("authMessage").textContent=currentLanguage==="te"?"మీరు లాగ్ అవుట్ అయ్యారు.":"You have logged out.";showToast(currentLanguage==="te"?"లాగ్ అవుట్ పూర్తయింది.":"Logged out.");});
+$("logoutButton").addEventListener("click",()=>{localStorage.removeItem("smartKrushiUser");authRequired=true;updateAuthExit();setAuthMode("login");updateAccount();$("authMessage").textContent=currentLanguage==="te"?"మీరు లాగ్ అవుట్ అయ్యారు.":"You have logged out.";showToast(currentLanguage==="te"?"లాగ్ అవుట్ పూర్తయింది.":"Logged out.");});
 updateAccount();
 
 // Latest daily mandi observations sourced from AGMARKNET via a public API mirror.
@@ -2115,3 +2120,12 @@ try {
   }
 } catch {}
 
+
+if (!getUser()) {
+  let savedUsers = {};
+  try { savedUsers = JSON.parse(localStorage.getItem("smartKrushiUsers") || "{}"); } catch {}
+  authRequired = true;
+  updateAuthExit();
+  $('authModal').hidden = false;
+  setAuthMode(Object.keys(savedUsers).length ? "login" : "register");
+}
